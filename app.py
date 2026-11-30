@@ -58,12 +58,8 @@ def load_database():
 
     # Fallback to sample text if PDF is missing or unreadable
     if not raw_text.strip():
-        raw_text = (
-            "The company's Q3 revenue grew by 15% year-over-year.\n"
-            "The CEO stepped down in November due to health reasons.\n"
-            "We reduced headcount by 500 employees to cut operational costs.\n"
-            "Our primary server farms are located in Virginia."
-        )
+    	st.error("No financial data could be extracted from the PDF.")
+    	st.stop()
 
     # Chunk text into larger overlapping segments to preserve financial tables
     text_splitter = RecursiveCharacterTextSplitter(
@@ -137,7 +133,8 @@ if submitted:
                     )
                 
                 st.success("Analysis Complete!")
-                st.write(f"**Gemini's Answer:** {response.text}")
+                safe_answer = response.text.replace("$", r"\$")
+                st.markdown(f"**Gemini's Answer:** {safe_answer}")
                 
                 with st.expander("🔍 View Behind-the-Scenes (Extracted Excerpts)"):
                     st.write("The Cross-Encoder selected these exact chunks from the PDF:")
