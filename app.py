@@ -83,10 +83,15 @@ def load_database():
 embed_model, reranker, faiss_index, docs = load_database()
 
 # --- 2. USER INTERFACE ---
-user_query = st.text_input("Ask a question (e.g., 'What was Google Cloud revenue?'):")
+with st.form("search_form"):
+    user_query = st.text_input(
+        "Ask a question (e.g., 'What was Google Cloud revenue?'):"
+    )
+    submitted = st.form_submit_button(
+        "Search", type="primary"
+    )
 
-# --- 3. THE RAG LOGIC ---
-if st.button("Search", type="primary"):
+if submitted:
     if user_query:
         with st.spinner("Executing Two-Stage Retrieval and Analyzing..."):
             # Stage 1: FAISS Search (retrieve top 10 candidates)
