@@ -8,7 +8,7 @@ from rag.validation import validate_citations
 
 from rag.financial_tables import (
     detect_metrics,
-    retrieve_financial_tables
+    retrieve_metric_evidence
 )
 
 
@@ -79,7 +79,7 @@ class RAGPipeline:
 
                 for metric in metrics:
 
-                    tables = retrieve_financial_tables(
+                    tables = retrieve_metric_evidence(
                         self.documents,
                         ticker,
                         year,
@@ -132,6 +132,10 @@ class RAGPipeline:
             "they correspond to the selected fiscal years. "
             "Do not assume missing units or year headings. "
             "Clearly mark any unsupported figures. "
+            "Gross profit may be calculated as revenue minus cost of revenue. "
+            "Use operands from the same company, fiscal year and units. "
+            "Explicitly distinguish calculated figures from reported figures. "
+            "Cite the evidence for every operand. "
             "Use plain-text arithmetic for calculations. "
             "Do not use LaTeX, math delimiters or backslash commands. "
             "Use ordinary Markdown tables and readable equations."

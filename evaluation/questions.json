@@ -358,5 +358,327 @@
     "unit": "USD millions",
     "split": "additional_evaluation",
     "verified": false
+  },
+  {
+    "id": "AAPL-2024-gross_profit",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "question": "What was Apple's consolidated gross profit for fiscal year 2024?",
+    "expected_value": 180683,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      180683
+    ]
+  },
+  {
+    "id": "AAPL-2024-operating_income",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "question": "What was Apple's consolidated operating income for fiscal year 2024?",
+    "expected_value": 123216,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      123216
+    ]
+  },
+  {
+    "id": "AAPL-2024-operating_cash_flow",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "question": "What was Apple's operating cash flow for fiscal year 2024?",
+    "expected_value": 118254,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      118254
+    ]
+  },
+  {
+    "id": "AAPL-2024-total_assets",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "question": "What was Apple's total assets at fiscal year-end for fiscal year 2024?",
+    "expected_value": 364980,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      364980
+    ]
+  },
+  {
+    "id": "GOOGL-2024-gross_profit",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "question": "What was Alphabet's consolidated gross profit for fiscal year 2024?",
+    "expected_value": 203712,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "calculated",
+    "required_values": [
+      350018,
+      146306
+    ]
+  },
+  {
+    "id": "GOOGL-2024-operating_income",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "question": "What was Alphabet's consolidated operating income for fiscal year 2024?",
+    "expected_value": 112390,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      112390
+    ]
+  },
+  {
+    "id": "GOOGL-2024-operating_cash_flow",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "question": "What was Alphabet's operating cash flow for fiscal year 2024?",
+    "expected_value": 125299,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      125299
+    ]
+  },
+  {
+    "id": "GOOGL-2024-total_assets",
+    "ticker": "GOOGL",
+    "company": "Alphabet",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "question": "What was Alphabet's total assets at fiscal year-end for fiscal year 2024?",
+    "expected_value": 450256,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      450256
+    ]
+  },
+  {
+    "id": "MSFT-2024-gross_profit",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "question": "What was Microsoft's consolidated gross profit for fiscal year 2024?",
+    "expected_value": 171008,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      171008
+    ]
+  },
+  {
+    "id": "MSFT-2024-operating_income",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "question": "What was Microsoft's consolidated operating income for fiscal year 2024?",
+    "expected_value": 109433,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      109433
+    ]
+  },
+  {
+    "id": "MSFT-2024-operating_cash_flow",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "question": "What was Microsoft's operating cash flow for fiscal year 2024?",
+    "expected_value": 118548,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      118548
+    ]
+  },
+  {
+    "id": "MSFT-2024-total_assets",
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "question": "What was Microsoft's total assets at fiscal year-end for fiscal year 2024?",
+    "expected_value": 512163,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      512163
+    ]
+  },
+  {
+    "id": "NVDA-2024-gross_profit",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "question": "What was NVIDIA's consolidated gross profit for fiscal year 2024?",
+    "expected_value": 44301,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      44301
+    ]
+  },
+  {
+    "id": "NVDA-2024-operating_income",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "question": "What was NVIDIA's consolidated operating income for fiscal year 2024?",
+    "expected_value": 32972,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      32972
+    ]
+  },
+  {
+    "id": "NVDA-2024-operating_cash_flow",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "question": "What was NVIDIA's operating cash flow for fiscal year 2024?",
+    "expected_value": 28090,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      28090
+    ]
+  },
+  {
+    "id": "NVDA-2024-total_assets",
+    "ticker": "NVDA",
+    "company": "NVIDIA",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "question": "What was NVIDIA's total assets at fiscal year-end for fiscal year 2024?",
+    "expected_value": 65728,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      65728
+    ]
+  },
+  {
+    "id": "META-2024-gross_profit",
+    "ticker": "META",
+    "company": "Meta",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "question": "What was Meta's consolidated gross profit for fiscal year 2024?",
+    "expected_value": 134340,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "calculated",
+    "required_values": [
+      164501,
+      30161
+    ]
+  },
+  {
+    "id": "META-2024-operating_income",
+    "ticker": "META",
+    "company": "Meta",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "question": "What was Meta's consolidated operating income for fiscal year 2024?",
+    "expected_value": 69380,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      69380
+    ]
+  },
+  {
+    "id": "META-2024-operating_cash_flow",
+    "ticker": "META",
+    "company": "Meta",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "question": "What was Meta's operating cash flow for fiscal year 2024?",
+    "expected_value": 91328,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      91328
+    ]
+  },
+  {
+    "id": "META-2024-total_assets",
+    "ticker": "META",
+    "company": "Meta",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "question": "What was Meta's total assets at fiscal year-end for fiscal year 2024?",
+    "expected_value": 276054,
+    "unit": "USD millions",
+    "split": "expanded_evaluation",
+    "verified": false,
+    "reference_type": "reported",
+    "required_values": [
+      276054
+    ]
   }
 ]

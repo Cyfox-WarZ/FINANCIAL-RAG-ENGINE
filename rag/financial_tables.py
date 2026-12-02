@@ -6,8 +6,9 @@ METRIC_PATTERNS = {
     "net_income": r"^(net\s+income|net\s+earnings|net\s+profit)\b",
     "gross_profit": r"^(gross\s+profit|gross\s+margin)\b",
     "operating_income": r"^(income\s+from\s+operations|operating\s+income|operating\s+profit)\b",
-    "operating_cash_flow": r"^(net\s+cash\s+provided\s+by\s+operating\s+activities|cash\s+from\s+operations)\b",
-    "total_assets": r"^total\s+assets\b"
+    "operating_cash_flow": r"^(?:net\s+)?cash\s+(?:(?:provided|generated)\s+by\s+)?(?:from\s+)?(?:operating\s+activities|operations)\b",
+    "total_assets": r"^total\s+assets\b",
+    "cost_of_revenue": r"^(?:total\s+)?cost\s+of\s+(?:revenues?|sales)\b"
 }
 
 
@@ -103,7 +104,7 @@ def extract_financial_numbers(text):
         normalized = value.replace(",", "")
 
         # Exclude bare calendar/fiscal years.
-        if re.fullmatch(r"(?:19|20)\d{2}", normalized):
+        if re.fullmatch(r"(?:19|20)\d{2}", value):
             continue
 
         numbers.append(value)
@@ -212,3 +213,55 @@ def retrieve_financial_tables(
         key=lambda d: d["financial_score"],
         reverse=True
     )[:top_k]
+
+
+def retrieve_metric_evidence(
+    documents,
+    ticker,
+    fiscal_year,
+    metric,
+    top_k=3
+):
+
+    if metric != "gross_profit":
+        return retrieve_financial_tables(
+            documents,
+            ticker,
+            fiscal_year,
+            metric,
+            top_k=top_k
+        )
+
+    direct = retrieve_financial_tables(
+        documents, ticker, fiscal_year,
+        "gross_profit", top_k=top_k
+    )
+
+    revenue = retrieve_financial_tables(
+        documents, ticker, fiscal_year,
+        "revenue", top_k=top_k
+    )
+
+    costs = retrieve_financial_tables(
+        documents, ticker, fiscal_year,
+        "cost_of_revenue", top_k=top_k
+    )
+
+    combined = []
+    seen = set()
+
+    for rank in range(top_k):
+        for group in [direct, revenue, costs]:
+
+            if rank >= len(group):
+                continue
+
+            doc = group[rank]
+
+            if doc["chunk_id"] in seen:
+                continue
+
+            seen.add(doc["chunk_id"])
+            combined.append(doc)
+
+    return combined

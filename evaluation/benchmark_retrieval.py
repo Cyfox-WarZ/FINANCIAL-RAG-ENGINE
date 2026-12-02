@@ -8,19 +8,35 @@ from rag.embeddings import load_embedding_model
 from rag.vector_store import load_index
 from rag.retriever_baseline import Retriever as BaselineRetriever
 from rag.retriever import Retriever as HybridRetriever
-from rag.financial_tables import retrieve_financial_tables
+from rag.financial_tables import retrieve_metric_evidence
 from rag.query import enrich_query
 
 
-def matching_rank(results, expected):
+def matching_rank(results, question):
 
-    pattern = rf"(?<!\d){expected}(?!\d)"
+    required = question.get(
+        "required_values",
+        [question["expected_value"]]
+    )
+
+    remaining = set(required)
 
     for rank, doc in enumerate(results, 1):
 
-        text = doc["text"].replace(",", "")
+        normalized = doc["text"].replace(",", "")
 
-        if re.search(pattern, text):
+        for value in list(remaining):
+
+            pattern = (
+                rf"(?<![\d.])"
+                rf"{re.escape(str(value))}"
+                rf"(?![\d.])"
+            )
+
+            if re.search(pattern, normalized):
+                remaining.remove(value)
+
+        if not remaining:
             return rank
 
     return 0
@@ -107,7 +123,7 @@ for q in questions:
 
     start = time.perf_counter()
 
-    table_results = retrieve_financial_tables(
+    table_results = retrieve_metric_evidence(
         documents,
         ticker,
         year,
@@ -136,7 +152,7 @@ for q in questions:
 
     for method, results, elapsed in methods:
 
-        rank = matching_rank(results, expected)
+        rank = matching_rank(results, q)
         ranks.append(rank)
 
         rows.append({
@@ -158,7 +174,7 @@ for q in questions:
     )
 
 
-output = Path("evaluation/retrieval_results_v21_enriched.csv")
+output = Path("evaluation/retrieval_results_v21_expanded.csv")
 
 with output.open(
     "w",
@@ -182,7 +198,8 @@ print("=" * 65)
 for split in [
     "all",
     "development",
-    "additional_evaluation"
+    "additional_evaluation",
+    "expanded_evaluation"
 ]:
 
     print(f"\nDataset: {split}")
