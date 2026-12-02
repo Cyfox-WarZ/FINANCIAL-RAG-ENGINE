@@ -22,3 +22,4 @@ google.genai.errors*.txt
 
 # Pytest temporary files
 pytest-cache-files-*/
+evaluation/end_to_end_results.json
