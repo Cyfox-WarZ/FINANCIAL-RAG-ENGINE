@@ -2,6 +2,8 @@ from rag.embeddings import load_embedding_model
 from rag.vector_store import load_index
 from rag.retriever import Retriever
 from rag.generator import generate_answer
+from rag.context import ContextExpander
+from rag.validation import validate_citations
 
 from rag.financial_tables import (
     detect_metrics,
@@ -15,6 +17,7 @@ class RAGPipeline:
 
         self.index, self.documents, self.info = load_index()
         self.model = load_embedding_model()
+        self.context_expander = ContextExpander(self.documents)
 
         self.retriever = Retriever(
             self.model,
@@ -152,6 +155,7 @@ class RAGPipeline:
             "Use ordinary Markdown tables and readable equations."
         )
 
+        evidence = self.context_expander.expand(evidence)
         answer = generate_answer(
             scoped_question,
             evidence
@@ -164,7 +168,12 @@ class RAGPipeline:
                 + ", ".join(missing)
             )
 
+        citation_report = validate_citations(
+            answer, evidence
+        )
+
         return {
+            "citation_report": citation_report,
             "question": question,
             "answer": answer,
             "sources": evidence,

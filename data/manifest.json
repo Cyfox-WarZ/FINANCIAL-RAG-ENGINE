@@ -1,0 +1,92 @@
+[
+  {
+    "company": "Apple",
+    "ticker": "AAPL",
+    "fiscal_year": 2023,
+    "filename": "APPLE'S SEC FILING/faab4555-c69b-438a-aaf7-e09305f87ca3.pdf"
+  },
+  {
+    "company": "Apple",
+    "ticker": "AAPL",
+    "fiscal_year": 2024,
+    "filename": "APPLE'S SEC FILING/c87043b9-5d89-4717-9f49-c4f9663d0061.pdf"
+  },
+  {
+    "company": "Apple",
+    "ticker": "AAPL",
+    "fiscal_year": 2025,
+    "filename": "APPLE'S SEC FILING/c24e7a28-5254-4dfa-9447-62aaa3c24bb1.pdf"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "fiscal_year": 2023,
+    "filename": "GOOGLE'S SEC FILINGS/goog-10-k-2023-final.pdf"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "fiscal_year": 2024,
+    "filename": "GOOGLE'S SEC FILINGS/goog-10-k-2024.pdf"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "fiscal_year": 2025,
+    "filename": "GOOGLE'S SEC FILINGS/GOOGL-FY2025.pdf"
+  },
+  {
+    "company": "Meta",
+    "ticker": "META",
+    "fiscal_year": 2023,
+    "filename": "META'S SEC FILINGS/Meta-12-31-2023-10K-ARS.pdf"
+  },
+  {
+    "company": "Meta",
+    "ticker": "META",
+    "fiscal_year": 2024,
+    "filename": "META'S SEC FILINGS/Meta-12-31-2024-10K-ARS.pdf"
+  },
+  {
+    "company": "Meta",
+    "ticker": "META",
+    "fiscal_year": 2025,
+    "filename": "META'S SEC FILINGS/b919eb05-86d9-4412-a8ff-308be1afb070.pdf"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "fiscal_year": 2023,
+    "filename": "MICROSOFT'S SEC FILINGS/MSFT_FY23Q4_10K.pdf"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "fiscal_year": 2024,
+    "filename": "MICROSOFT'S SEC FILINGS/MSFT_FY24Q4_10K.pdf"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "fiscal_year": 2025,
+    "filename": "MICROSOFT'S SEC FILINGS/MSFT_FY25q4_10K.pdf"
+  },
+  {
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "fiscal_year": 2023,
+    "filename": "NVIDIA'S SEC FILING/4e9abe7b-fdc7-4cd2-8487-dc3a99f30e98.pdf"
+  },
+  {
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "fiscal_year": 2024,
+    "filename": "NVIDIA'S SEC FILING/1cbe8fe7-e08a-46e3-8dcc-b429fc06c1a4.pdf"
+  },
+  {
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "fiscal_year": 2025,
+    "filename": "NVIDIA'S SEC FILING/177440d5-3b32-4185-8cc8-95500a9dc783.pdf"
+  }
+]
