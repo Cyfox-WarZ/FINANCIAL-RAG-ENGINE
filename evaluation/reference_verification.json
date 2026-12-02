@@ -1,0 +1,1781 @@
+[
+  {
+    "id": "AAPL-2023-revenue",
+    "ticker": "AAPL",
+    "fiscal_year": 2023,
+    "metric": "revenue",
+    "expected_value": 383285,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 383285,
+        "found": true,
+        "match_count": 5,
+        "pages": [
+          24,
+          25,
+          31,
+          38,
+          51
+        ],
+        "sources": [
+          "faab4555-c69b-438a-aaf7-e09305f87ca3.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2023-p24-c0",
+          "AAPL-2023-p25-c0",
+          "AAPL-2023-p31-c0",
+          "AAPL-2023-p38-c0",
+          "AAPL-2023-p51-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2024-revenue",
+    "ticker": "AAPL",
+    "fiscal_year": 2024,
+    "metric": "revenue",
+    "expected_value": 391035,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 391035,
+        "found": true,
+        "match_count": 5,
+        "pages": [
+          25,
+          26,
+          32,
+          38,
+          50
+        ],
+        "sources": [
+          "c87043b9-5d89-4717-9f49-c4f9663d0061.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2024-p25-c0",
+          "AAPL-2024-p26-c0",
+          "AAPL-2024-p32-c0",
+          "AAPL-2024-p38-c5",
+          "AAPL-2024-p50-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2025-revenue",
+    "ticker": "AAPL",
+    "fiscal_year": 2025,
+    "metric": "revenue",
+    "expected_value": 416161,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 416161,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          25,
+          26,
+          32,
+          39,
+          50,
+          51
+        ],
+        "sources": [
+          "c24e7a28-5254-4dfa-9447-62aaa3c24bb1.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2025-p25-c3",
+          "AAPL-2025-p26-c0",
+          "AAPL-2025-p32-c0",
+          "AAPL-2025-p39-c0",
+          "AAPL-2025-p50-c2",
+          "AAPL-2025-p51-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2023-net_income",
+    "ticker": "AAPL",
+    "fiscal_year": 2023,
+    "metric": "net_income",
+    "expected_value": 96995,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 96995,
+        "found": true,
+        "match_count": 5,
+        "pages": [
+          31,
+          32,
+          34,
+          35,
+          38
+        ],
+        "sources": [
+          "faab4555-c69b-438a-aaf7-e09305f87ca3.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2023-p31-c2",
+          "AAPL-2023-p32-c0",
+          "AAPL-2023-p34-c2",
+          "AAPL-2023-p35-c1",
+          "AAPL-2023-p38-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2024-net_income",
+    "ticker": "AAPL",
+    "fiscal_year": 2024,
+    "metric": "net_income",
+    "expected_value": 93736,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 93736,
+        "found": true,
+        "match_count": 5,
+        "pages": [
+          32,
+          33,
+          35,
+          36,
+          39
+        ],
+        "sources": [
+          "c87043b9-5d89-4717-9f49-c4f9663d0061.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2024-p32-c2",
+          "AAPL-2024-p33-c0",
+          "AAPL-2024-p35-c2",
+          "AAPL-2024-p36-c1",
+          "AAPL-2024-p39-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2025-net_income",
+    "ticker": "AAPL",
+    "fiscal_year": 2025,
+    "metric": "net_income",
+    "expected_value": 112010,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 112010,
+        "found": true,
+        "match_count": 5,
+        "pages": [
+          32,
+          33,
+          35,
+          36,
+          39
+        ],
+        "sources": [
+          "c24e7a28-5254-4dfa-9447-62aaa3c24bb1.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2025-p32-c2",
+          "AAPL-2025-p33-c0",
+          "AAPL-2025-p35-c2",
+          "AAPL-2025-p36-c1",
+          "AAPL-2025-p39-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2023-revenue",
+    "ticker": "GOOGL",
+    "fiscal_year": 2023,
+    "metric": "revenue",
+    "expected_value": 307394,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 307394,
+        "found": true,
+        "match_count": 8,
+        "pages": [
+          35,
+          36,
+          38,
+          53,
+          64,
+          71,
+          87
+        ],
+        "sources": [
+          "goog-10-k-2023-final.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2023-p35-c0",
+          "GOOGL-2023-p36-c3",
+          "GOOGL-2023-p38-c4",
+          "GOOGL-2023-p53-c1",
+          "GOOGL-2023-p64-c2",
+          "GOOGL-2023-p64-c3",
+          "GOOGL-2023-p71-c0",
+          "GOOGL-2023-p87-c4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2024-revenue",
+    "ticker": "GOOGL",
+    "fiscal_year": 2024,
+    "metric": "revenue",
+    "expected_value": 350018,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 350018,
+        "found": true,
+        "match_count": 8,
+        "pages": [
+          36,
+          37,
+          39,
+          54,
+          65,
+          72,
+          89
+        ],
+        "sources": [
+          "goog-10-k-2024.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2024-p36-c0",
+          "GOOGL-2024-p37-c2",
+          "GOOGL-2024-p39-c2",
+          "GOOGL-2024-p54-c1",
+          "GOOGL-2024-p65-c2",
+          "GOOGL-2024-p65-c3",
+          "GOOGL-2024-p72-c0",
+          "GOOGL-2024-p89-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2025-revenue",
+    "ticker": "GOOGL",
+    "fiscal_year": 2025,
+    "metric": "revenue",
+    "expected_value": 402836,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 402836,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          33,
+          34,
+          50,
+          61,
+          68,
+          88
+        ],
+        "sources": [
+          "GOOGL-FY2025.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2025-p33-c1",
+          "GOOGL-2025-p34-c4",
+          "GOOGL-2025-p50-c1",
+          "GOOGL-2025-p61-c2",
+          "GOOGL-2025-p61-c4",
+          "GOOGL-2025-p68-c3",
+          "GOOGL-2025-p88-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2023-net_income",
+    "ticker": "GOOGL",
+    "fiscal_year": 2023,
+    "metric": "net_income",
+    "expected_value": 73795,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 73795,
+        "found": true,
+        "match_count": 5,
+        "pages": [
+          35,
+          53,
+          54,
+          55,
+          56
+        ],
+        "sources": [
+          "goog-10-k-2023-final.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2023-p35-c1",
+          "GOOGL-2023-p53-c2",
+          "GOOGL-2023-p54-c1",
+          "GOOGL-2023-p55-c3",
+          "GOOGL-2023-p56-c1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2024-net_income",
+    "ticker": "GOOGL",
+    "fiscal_year": 2024,
+    "metric": "net_income",
+    "expected_value": 100118,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 100118,
+        "found": true,
+        "match_count": 8,
+        "pages": [
+          36,
+          54,
+          55,
+          56,
+          57,
+          84
+        ],
+        "sources": [
+          "goog-10-k-2024.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2024-p36-c1",
+          "GOOGL-2024-p54-c2",
+          "GOOGL-2024-p55-c1",
+          "GOOGL-2024-p56-c3",
+          "GOOGL-2024-p56-c4",
+          "GOOGL-2024-p57-c1",
+          "GOOGL-2024-p84-c4",
+          "GOOGL-2024-p84-c5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2025-net_income",
+    "ticker": "GOOGL",
+    "fiscal_year": 2025,
+    "metric": "net_income",
+    "expected_value": 132170,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 132170,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          33,
+          50,
+          51,
+          52,
+          53,
+          83
+        ],
+        "sources": [
+          "GOOGL-FY2025.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2025-p33-c2",
+          "GOOGL-2025-p50-c2",
+          "GOOGL-2025-p51-c1",
+          "GOOGL-2025-p52-c4",
+          "GOOGL-2025-p53-c1",
+          "GOOGL-2025-p83-c1",
+          "GOOGL-2025-p83-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2023-revenue",
+    "ticker": "MSFT",
+    "fiscal_year": 2023,
+    "metric": "revenue",
+    "expected_value": 211915,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 211915,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          110,
+          119,
+          176,
+          631,
+          639,
+          647
+        ],
+        "sources": [
+          "MSFT_FY23Q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2023-p110-c0",
+          "MSFT-2023-p119-c0",
+          "MSFT-2023-p176-c0",
+          "MSFT-2023-p631-c0",
+          "MSFT-2023-p639-c0",
+          "MSFT-2023-p647-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2024-revenue",
+    "ticker": "MSFT",
+    "fiscal_year": 2024,
+    "metric": "revenue",
+    "expected_value": 245122,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 245122,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          114,
+          122,
+          178,
+          639,
+          646,
+          654
+        ],
+        "sources": [
+          "MSFT_FY24Q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2024-p114-c0",
+          "MSFT-2024-p122-c0",
+          "MSFT-2024-p178-c0",
+          "MSFT-2024-p639-c0",
+          "MSFT-2024-p646-c0",
+          "MSFT-2024-p654-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2025-revenue",
+    "ticker": "MSFT",
+    "fiscal_year": 2025,
+    "metric": "revenue",
+    "expected_value": 281724,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 281724,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          102,
+          116,
+          160,
+          603,
+          608,
+          616
+        ],
+        "sources": [
+          "MSFT_FY25q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2025-p102-c0",
+          "MSFT-2025-p116-c0",
+          "MSFT-2025-p160-c0",
+          "MSFT-2025-p603-c0",
+          "MSFT-2025-p608-c0",
+          "MSFT-2025-p616-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2023-net_income",
+    "ticker": "MSFT",
+    "fiscal_year": 2023,
+    "metric": "net_income",
+    "expected_value": 72361,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 72361,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          111,
+          144,
+          186,
+          193,
+          221,
+          254,
+          289
+        ],
+        "sources": [
+          "MSFT_FY23Q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2023-p111-c0",
+          "MSFT-2023-p144-c0",
+          "MSFT-2023-p186-c0",
+          "MSFT-2023-p193-c0",
+          "MSFT-2023-p221-c0",
+          "MSFT-2023-p254-c0",
+          "MSFT-2023-p289-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2024-net_income",
+    "ticker": "MSFT",
+    "fiscal_year": 2024,
+    "metric": "net_income",
+    "expected_value": 88136,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 88136,
+        "found": true,
+        "match_count": 9,
+        "pages": [
+          116,
+          117,
+          147,
+          148,
+          189,
+          195,
+          223,
+          257,
+          291
+        ],
+        "sources": [
+          "MSFT_FY24Q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2024-p116-c0",
+          "MSFT-2024-p117-c0",
+          "MSFT-2024-p147-c0",
+          "MSFT-2024-p148-c0",
+          "MSFT-2024-p189-c0",
+          "MSFT-2024-p195-c0",
+          "MSFT-2024-p223-c0",
+          "MSFT-2024-p257-c0",
+          "MSFT-2024-p291-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2025-net_income",
+    "ticker": "MSFT",
+    "fiscal_year": 2025,
+    "metric": "net_income",
+    "expected_value": 101832,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 101832,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          104,
+          170,
+          177,
+          205,
+          239,
+          265
+        ],
+        "sources": [
+          "MSFT_FY25q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2025-p104-c0",
+          "MSFT-2025-p170-c0",
+          "MSFT-2025-p177-c0",
+          "MSFT-2025-p205-c0",
+          "MSFT-2025-p239-c0",
+          "MSFT-2025-p265-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2023-revenue",
+    "ticker": "NVDA",
+    "fiscal_year": 2023,
+    "metric": "revenue",
+    "expected_value": 26974,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 26974,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          37,
+          42,
+          54,
+          85,
+          86
+        ],
+        "sources": [
+          "4e9abe7b-fdc7-4cd2-8487-dc3a99f30e98.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2023-p37-c3",
+          "NVDA-2023-p42-c0",
+          "NVDA-2023-p54-c1",
+          "NVDA-2023-p85-c0",
+          "NVDA-2023-p85-c5",
+          "NVDA-2023-p86-c1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2024-revenue",
+    "ticker": "NVDA",
+    "fiscal_year": 2024,
+    "metric": "revenue",
+    "expected_value": 60922,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 60922,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          36,
+          39,
+          50,
+          78,
+          79
+        ],
+        "sources": [
+          "1cbe8fe7-e08a-46e3-8dcc-b429fc06c1a4.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2024-p36-c1",
+          "NVDA-2024-p39-c4",
+          "NVDA-2024-p50-c1",
+          "NVDA-2024-p78-c3",
+          "NVDA-2024-p79-c4",
+          "NVDA-2024-p79-c6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2025-revenue",
+    "ticker": "NVDA",
+    "fiscal_year": 2025,
+    "metric": "revenue",
+    "expected_value": 130497,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 130497,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          38,
+          41,
+          52,
+          78,
+          79,
+          80
+        ],
+        "sources": [
+          "177440d5-3b32-4185-8cc8-95500a9dc783.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2025-p38-c1",
+          "NVDA-2025-p41-c0",
+          "NVDA-2025-p52-c1",
+          "NVDA-2025-p78-c3",
+          "NVDA-2025-p79-c4",
+          "NVDA-2025-p80-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2023-net_income",
+    "ticker": "NVDA",
+    "fiscal_year": 2023,
+    "metric": "net_income",
+    "expected_value": 4368,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 4368,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          37,
+          54,
+          55,
+          57,
+          58,
+          71
+        ],
+        "sources": [
+          "4e9abe7b-fdc7-4cd2-8487-dc3a99f30e98.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2023-p37-c3",
+          "NVDA-2023-p54-c3",
+          "NVDA-2023-p55-c1",
+          "NVDA-2023-p57-c4",
+          "NVDA-2023-p58-c1",
+          "NVDA-2023-p71-c1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2024-net_income",
+    "ticker": "NVDA",
+    "fiscal_year": 2024,
+    "metric": "net_income",
+    "expected_value": 29760,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 29760,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          36,
+          50,
+          51,
+          53,
+          54,
+          63
+        ],
+        "sources": [
+          "1cbe8fe7-e08a-46e3-8dcc-b429fc06c1a4.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2024-p36-c1",
+          "NVDA-2024-p50-c3",
+          "NVDA-2024-p51-c1",
+          "NVDA-2024-p53-c4",
+          "NVDA-2024-p54-c1",
+          "NVDA-2024-p63-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2025-net_income",
+    "ticker": "NVDA",
+    "fiscal_year": 2025,
+    "metric": "net_income",
+    "expected_value": 72880,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 72880,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          38,
+          52,
+          53,
+          55,
+          56,
+          65
+        ],
+        "sources": [
+          "177440d5-3b32-4185-8cc8-95500a9dc783.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2025-p38-c1",
+          "NVDA-2025-p52-c3",
+          "NVDA-2025-p53-c1",
+          "NVDA-2025-p55-c3",
+          "NVDA-2025-p55-c4",
+          "NVDA-2025-p56-c1",
+          "NVDA-2025-p65-c1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2023-revenue",
+    "ticker": "META",
+    "fiscal_year": 2023,
+    "metric": "revenue",
+    "expected_value": 134902,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 134902,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          62,
+          76,
+          77,
+          92,
+          105,
+          127
+        ],
+        "sources": [
+          "Meta-12-31-2023-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2023-p62-c1",
+          "META-2023-p76-c1",
+          "META-2023-p77-c0",
+          "META-2023-p92-c1",
+          "META-2023-p105-c0",
+          "META-2023-p105-c1",
+          "META-2023-p127-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2024-revenue",
+    "ticker": "META",
+    "fiscal_year": 2024,
+    "metric": "revenue",
+    "expected_value": 164501,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 164501,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          62,
+          73,
+          74,
+          89,
+          102,
+          123
+        ],
+        "sources": [
+          "Meta-12-31-2024-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2024-p62-c1",
+          "META-2024-p73-c1",
+          "META-2024-p74-c0",
+          "META-2024-p89-c1",
+          "META-2024-p102-c0",
+          "META-2024-p102-c1",
+          "META-2024-p123-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2025-revenue",
+    "ticker": "META",
+    "fiscal_year": 2025,
+    "metric": "revenue",
+    "expected_value": 200966,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 200966,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          62,
+          73,
+          74,
+          90,
+          103,
+          127
+        ],
+        "sources": [
+          "b919eb05-86d9-4412-a8ff-308be1afb070.pdf"
+        ],
+        "chunk_ids": [
+          "META-2025-p62-c1",
+          "META-2025-p73-c1",
+          "META-2025-p74-c1",
+          "META-2025-p90-c1",
+          "META-2025-p103-c1",
+          "META-2025-p103-c2",
+          "META-2025-p127-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2023-net_income",
+    "ticker": "META",
+    "fiscal_year": 2023,
+    "metric": "net_income",
+    "expected_value": 39098,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 39098,
+        "found": true,
+        "match_count": 8,
+        "pages": [
+          76,
+          92,
+          93,
+          94,
+          95,
+          108
+        ],
+        "sources": [
+          "Meta-12-31-2023-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2023-p76-c2",
+          "META-2023-p92-c2",
+          "META-2023-p93-c0",
+          "META-2023-p94-c3",
+          "META-2023-p94-c4",
+          "META-2023-p95-c1",
+          "META-2023-p108-c2",
+          "META-2023-p108-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2024-net_income",
+    "ticker": "META",
+    "fiscal_year": 2024,
+    "metric": "net_income",
+    "expected_value": 62360,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 62360,
+        "found": true,
+        "match_count": 6,
+        "pages": [
+          73,
+          89,
+          90,
+          91,
+          92,
+          104
+        ],
+        "sources": [
+          "Meta-12-31-2024-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2024-p73-c2",
+          "META-2024-p89-c2",
+          "META-2024-p90-c0",
+          "META-2024-p91-c4",
+          "META-2024-p92-c1",
+          "META-2024-p104-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2025-net_income",
+    "ticker": "META",
+    "fiscal_year": 2025,
+    "metric": "net_income",
+    "expected_value": 60458,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 60458,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          73,
+          90,
+          91,
+          92,
+          93,
+          104
+        ],
+        "sources": [
+          "b919eb05-86d9-4412-a8ff-308be1afb070.pdf"
+        ],
+        "chunk_ids": [
+          "META-2025-p73-c2",
+          "META-2025-p90-c2",
+          "META-2025-p91-c0",
+          "META-2025-p92-c3",
+          "META-2025-p93-c0",
+          "META-2025-p104-c1",
+          "META-2025-p104-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2024-gross_profit",
+    "ticker": "AAPL",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "expected_value": 180683,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 180683,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          27,
+          32
+        ],
+        "sources": [
+          "c87043b9-5d89-4717-9f49-c4f9663d0061.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2024-p27-c0",
+          "AAPL-2024-p32-c1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2024-operating_income",
+    "ticker": "AAPL",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "expected_value": 123216,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 123216,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          32,
+          50
+        ],
+        "sources": [
+          "c87043b9-5d89-4717-9f49-c4f9663d0061.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2024-p32-c2",
+          "AAPL-2024-p50-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2024-operating_cash_flow",
+    "ticker": "AAPL",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "expected_value": 118254,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 118254,
+        "found": true,
+        "match_count": 1,
+        "pages": [
+          36
+        ],
+        "sources": [
+          "c87043b9-5d89-4717-9f49-c4f9663d0061.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2024-p36-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AAPL-2024-total_assets",
+    "ticker": "AAPL",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "expected_value": 364980,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 364980,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          34
+        ],
+        "sources": [
+          "c87043b9-5d89-4717-9f49-c4f9663d0061.pdf"
+        ],
+        "chunk_ids": [
+          "AAPL-2024-p34-c3",
+          "AAPL-2024-p34-c6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2024-gross_profit",
+    "ticker": "GOOGL",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "expected_value": 203712,
+    "unit": "USD millions",
+    "reference_type": "calculated",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 350018,
+        "found": true,
+        "match_count": 8,
+        "pages": [
+          36,
+          37,
+          39,
+          54,
+          65,
+          72,
+          89
+        ],
+        "sources": [
+          "goog-10-k-2024.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2024-p36-c0",
+          "GOOGL-2024-p37-c2",
+          "GOOGL-2024-p39-c2",
+          "GOOGL-2024-p54-c1",
+          "GOOGL-2024-p65-c2",
+          "GOOGL-2024-p65-c3",
+          "GOOGL-2024-p72-c0",
+          "GOOGL-2024-p89-c2"
+        ]
+      },
+      {
+        "value": 146306,
+        "found": true,
+        "match_count": 3,
+        "pages": [
+          36,
+          39,
+          54
+        ],
+        "sources": [
+          "goog-10-k-2024.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2024-p36-c0",
+          "GOOGL-2024-p39-c4",
+          "GOOGL-2024-p54-c1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2024-operating_income",
+    "ticker": "GOOGL",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "expected_value": 112390,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 112390,
+        "found": true,
+        "match_count": 4,
+        "pages": [
+          36,
+          40,
+          54,
+          89
+        ],
+        "sources": [
+          "goog-10-k-2024.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2024-p36-c0",
+          "GOOGL-2024-p40-c5",
+          "GOOGL-2024-p54-c1",
+          "GOOGL-2024-p89-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2024-operating_cash_flow",
+    "ticker": "GOOGL",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "expected_value": 125299,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 125299,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          42,
+          57
+        ],
+        "sources": [
+          "goog-10-k-2024.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2024-p42-c2",
+          "GOOGL-2024-p57-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GOOGL-2024-total_assets",
+    "ticker": "GOOGL",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "expected_value": 450256,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 450256,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          53
+        ],
+        "sources": [
+          "goog-10-k-2024.pdf"
+        ],
+        "chunk_ids": [
+          "GOOGL-2024-p53-c2",
+          "GOOGL-2024-p53-c4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2024-gross_profit",
+    "ticker": "MSFT",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "expected_value": 171008,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 171008,
+        "found": true,
+        "match_count": 5,
+        "pages": [
+          115,
+          117,
+          143,
+          144,
+          182
+        ],
+        "sources": [
+          "MSFT_FY24Q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2024-p115-c0",
+          "MSFT-2024-p117-c0",
+          "MSFT-2024-p143-c0",
+          "MSFT-2024-p144-c0",
+          "MSFT-2024-p182-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2024-operating_income",
+    "ticker": "MSFT",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "expected_value": 109433,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 109433,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          115,
+          117,
+          125,
+          145,
+          146,
+          185,
+          642
+        ],
+        "sources": [
+          "MSFT_FY24Q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2024-p115-c0",
+          "MSFT-2024-p117-c0",
+          "MSFT-2024-p125-c0",
+          "MSFT-2024-p145-c0",
+          "MSFT-2024-p146-c0",
+          "MSFT-2024-p185-c0",
+          "MSFT-2024-p642-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2024-operating_cash_flow",
+    "ticker": "MSFT",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "expected_value": 118548,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 118548,
+        "found": true,
+        "match_count": 1,
+        "pages": [
+          232
+        ],
+        "sources": [
+          "MSFT_FY24Q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2024-p232-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MSFT-2024-total_assets",
+    "ticker": "MSFT",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "expected_value": 512163,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 512163,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          209,
+          220
+        ],
+        "sources": [
+          "MSFT_FY24Q4_10K.pdf"
+        ],
+        "chunk_ids": [
+          "MSFT-2024-p209-c0",
+          "MSFT-2024-p220-c0"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2024-gross_profit",
+    "ticker": "NVDA",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "expected_value": 44301,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 44301,
+        "found": true,
+        "match_count": 1,
+        "pages": [
+          50
+        ],
+        "sources": [
+          "1cbe8fe7-e08a-46e3-8dcc-b429fc06c1a4.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2024-p50-c1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2024-operating_income",
+    "ticker": "NVDA",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "expected_value": 32972,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 32972,
+        "found": true,
+        "match_count": 4,
+        "pages": [
+          36,
+          39,
+          50,
+          78
+        ],
+        "sources": [
+          "1cbe8fe7-e08a-46e3-8dcc-b429fc06c1a4.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2024-p36-c1",
+          "NVDA-2024-p39-c5",
+          "NVDA-2024-p50-c2",
+          "NVDA-2024-p78-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2024-operating_cash_flow",
+    "ticker": "NVDA",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "expected_value": 28090,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 28090,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          42,
+          54
+        ],
+        "sources": [
+          "1cbe8fe7-e08a-46e3-8dcc-b429fc06c1a4.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2024-p42-c1",
+          "NVDA-2024-p54-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NVDA-2024-total_assets",
+    "ticker": "NVDA",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "expected_value": 65728,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 65728,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          52
+        ],
+        "sources": [
+          "1cbe8fe7-e08a-46e3-8dcc-b429fc06c1a4.pdf"
+        ],
+        "chunk_ids": [
+          "NVDA-2024-p52-c3",
+          "NVDA-2024-p52-c6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2024-gross_profit",
+    "ticker": "META",
+    "fiscal_year": 2024,
+    "metric": "gross_profit",
+    "expected_value": 134340,
+    "unit": "USD millions",
+    "reference_type": "calculated",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 164501,
+        "found": true,
+        "match_count": 7,
+        "pages": [
+          62,
+          73,
+          74,
+          89,
+          102,
+          123
+        ],
+        "sources": [
+          "Meta-12-31-2024-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2024-p62-c1",
+          "META-2024-p73-c1",
+          "META-2024-p74-c0",
+          "META-2024-p89-c1",
+          "META-2024-p102-c0",
+          "META-2024-p102-c1",
+          "META-2024-p123-c3"
+        ]
+      },
+      {
+        "value": 30161,
+        "found": true,
+        "match_count": 3,
+        "pages": [
+          73,
+          75,
+          89
+        ],
+        "sources": [
+          "Meta-12-31-2024-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2024-p73-c1",
+          "META-2024-p75-c1",
+          "META-2024-p89-c1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2024-operating_income",
+    "ticker": "META",
+    "fiscal_year": 2024,
+    "metric": "operating_income",
+    "expected_value": 69380,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 69380,
+        "found": true,
+        "match_count": 5,
+        "pages": [
+          62,
+          73,
+          76,
+          89,
+          123
+        ],
+        "sources": [
+          "Meta-12-31-2024-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2024-p62-c1",
+          "META-2024-p73-c1",
+          "META-2024-p76-c2",
+          "META-2024-p89-c1",
+          "META-2024-p123-c3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2024-operating_cash_flow",
+    "ticker": "META",
+    "fiscal_year": 2024,
+    "metric": "operating_cash_flow",
+    "expected_value": 91328,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 91328,
+        "found": true,
+        "match_count": 3,
+        "pages": [
+          78,
+          79,
+          92
+        ],
+        "sources": [
+          "Meta-12-31-2024-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2024-p78-c3",
+          "META-2024-p79-c2",
+          "META-2024-p92-c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "META-2024-total_assets",
+    "ticker": "META",
+    "fiscal_year": 2024,
+    "metric": "total_assets",
+    "expected_value": 276054,
+    "unit": "USD millions",
+    "reference_type": "reported",
+    "numerical_presence_verified": true,
+    "semantic_verification": "pending",
+    "evidence": [
+      {
+        "value": 276054,
+        "found": true,
+        "match_count": 2,
+        "pages": [
+          88
+        ],
+        "sources": [
+          "Meta-12-31-2024-10K-ARS.pdf"
+        ],
+        "chunk_ids": [
+          "META-2024-p88-c2",
+          "META-2024-p88-c4"
+        ]
+      }
+    ]
+  }
+]

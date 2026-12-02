@@ -3,7 +3,21 @@ import re
 from pathlib import Path
 from rag.vector_store import load_index
 
-index, documents, info = load_index()
+
+def contains_number(text, value):
+
+    pattern = (
+        rf"(?<![\d.])"
+        rf"{re.escape(str(value))}"
+        rf"(?![\d.])"
+    )
+
+    return bool(
+        re.search(pattern, text.replace(",", ""))
+    )
+
+
+_, documents, _ = load_index()
 
 questions = json.loads(
     Path("evaluation/questions.json").read_text(
@@ -11,37 +25,90 @@ questions = json.loads(
     )
 )
 
-found_count = 0
+report = []
 
 for q in questions:
 
-    expected = str(q["expected_value"])
-    pattern = rf"(?<!\d){expected}(?!\d)"
+    required = q.get(
+        "required_values",
+        [q["expected_value"]]
+    )
 
-    matches = [
+    filing = [
         d for d in documents
         if d["ticker"] == q["ticker"]
         and d["fiscal_year"] == q["fiscal_year"]
-        and re.search(
-            pattern,
-            d["text"].replace(",", "")
-        )
     ]
 
-    pages = sorted({
-        d["page"] for d in matches
-    })
+    evidence = []
 
-    found_count += bool(matches)
+    for value in required:
 
-    print(
-        f"{q['id']:30} | "
-        f"{q['expected_value']:>8,} | "
-        f"Matches: {len(matches):3} | "
-        f"Pages: {pages}"
+        matches = [
+            d for d in filing
+            if contains_number(d["text"], value)
+        ]
+
+        evidence.append({
+            "value": value,
+            "found": bool(matches),
+            "match_count": len(matches),
+            "pages": sorted({
+                d["page"] for d in matches
+            }),
+            "sources": sorted({
+                d["source"] for d in matches
+            }),
+            "chunk_ids": [
+                d["chunk_id"] for d in matches
+            ]
+        })
+
+    complete = all(
+        item["found"] for item in evidence
     )
 
-print(
-    f"\nReference values located: "
-    f"{found_count}/{len(questions)}"
+    row = {
+        "id": q["id"],
+        "ticker": q["ticker"],
+        "fiscal_year": q["fiscal_year"],
+        "metric": q["metric"],
+        "expected_value": q["expected_value"],
+        "unit": q["unit"],
+        "reference_type": q.get(
+            "reference_type", "reported"
+        ),
+        "numerical_presence_verified": complete,
+        "semantic_verification": "pending",
+        "evidence": evidence
+    }
+
+    report.append(row)
+
+    print(
+        f"{q['id']:32} | "
+        f"Required: {required} | "
+        f"Located: {complete}"
+    )
+
+output = Path(
+    "evaluation/reference_verification.json"
 )
+
+output.write_text(
+    json.dumps(report, indent=2),
+    encoding="utf-8"
+)
+
+count = sum(
+    row["numerical_presence_verified"]
+    for row in report
+)
+
+print(
+    f"\nNumerical reference coverage: "
+    f"{count}/{len(questions)}"
+)
+
+print("Semantic verification remains separate.")
+print(f"Report saved to {output}")

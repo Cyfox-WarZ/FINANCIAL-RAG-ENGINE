@@ -12,7 +12,7 @@ def contains_number(text, expected):
     normalized = text.replace(",", "")
 
     return bool(re.search(
-        rf"(?<!\d){expected}(?!\d)",
+        rf"(?<![\d.]){re.escape(str(expected))}(?![\d.])",
         normalized
     ))
 
@@ -67,7 +67,7 @@ pipeline = RAGPipeline()
 results = []
 
 output = Path(
-    "evaluation/end_to_end_results.json"
+    "evaluation/end_to_end_v21_expanded.json"
 )
 
 for i, q in enumerate(questions, 1):
@@ -100,26 +100,40 @@ for i, q in enumerate(questions, 1):
             answer, expected
         )
 
+        required = q.get(
+            "required_values", [expected]
+        )
+
+        remaining = set(required)
         cited_matches = []
 
         for source_id in citations["valid_ids"]:
 
             source = sources[source_id - 1]
 
-            if contains_number(
-                source["text"], expected
-            ):
+            matched = [
+                value for value in required
+                if contains_number(source["text"], value)
+            ]
+
+            if matched:
+
+                remaining.difference_update(matched)
 
                 cited_matches.append({
                     "source_id": source_id,
                     "page": source["page"],
                     "chunk_id": source["chunk_id"],
+                    "matched_values": matched,
                     "text": source["text"]
                 })
 
+        evidence_complete = not remaining
+
         passed = (
             value_found
-            and bool(cited_matches)
+            and evidence_complete
+            and citations["has_citations"]
             and citations["all_citations_valid"]
         )
 
@@ -129,7 +143,10 @@ for i, q in enumerate(questions, 1):
             "expected_value": expected,
             "answer": answer,
             "value_found": value_found,
-            "citation_number_match": bool(cited_matches),
+            "citation_number_match": evidence_complete,
+            "required_values": required,
+            "missing_cited_values": sorted(remaining),
+            "reference_type": q.get("reference_type", "reported"),
             "citation_report": citations,
             "matching_cited_sources": cited_matches,
             "source_count": len(sources),
@@ -140,7 +157,7 @@ for i, q in enumerate(questions, 1):
 
         print(
             f"Value: {value_found} | "
-            f"Cited evidence: {bool(cited_matches)} | "
+            f"Cited evidence: {evidence_complete} | "
             f"Pass: {passed} | "
             f"Time: {elapsed:.2f}s"
         )
@@ -176,7 +193,8 @@ print("=" * 60)
 for split in [
     "all",
     "development",
-    "additional_evaluation"
+    "additional_evaluation",
+    "expanded_evaluation"
 ]:
 
     subset = [
