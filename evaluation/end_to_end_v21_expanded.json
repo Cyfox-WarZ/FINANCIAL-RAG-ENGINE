@@ -3,7 +3,7 @@
     "id": "AAPL-2023-revenue",
     "split": "development",
     "expected_value": 383285,
-    "answer": "Based on Apple's 2023 Form 10-K, Apple's total net sales (revenue) in fiscal year 2023 was **$383,285 million** (or $383.3 billion) [S4, S5, S12]. \n\n### Sources:\n* **Total Net Sales (2023):** $383,285 million [S4, S12] (reported as $383.3 billion in [S5]).",
+    "answer": "Based on Apple's 2023 Form 10-K filing, Apple's total net sales (revenue) in fiscal year 2023 was **$383,285 million** (or $383.3 billion) [S4, S5, S12]. \n\n### Summary Table\n\n| Company | Fiscal Year | Total Revenue (in USD millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- |\n| Apple | 2023 | $383,285 | [S4], [S5], [S12] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -20,6 +20,7 @@
         12
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -45,14 +46,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.513,
+    "latency_seconds": 2.371,
     "error": null
   },
   {
     "id": "AAPL-2024-revenue",
     "split": "development",
     "expected_value": 391035,
-    "answer": "Based on Apple's 2024 Form 10-K, Apple's total net sales (revenue) for fiscal year 2024 was **$391,035 million** (or $391.035 billion) [S6]. \n\n**Summary Table:**\n\n| Company | Fiscal Year | Total Net Sales (in USD millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- |\n| Apple | 2024 | $391,035 | [S6] |",
+    "answer": "Based on Apple Inc.'s 2024 Form 10-K, Apple's total net sales (revenue) in fiscal year 2024 was **$391,035 million** [S6].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -61,12 +62,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
+      "citation_count": 1,
       "unique_citations": 1,
       "valid_ids": [
         6
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -83,14 +85,14 @@
     ],
     "source_count": 10,
     "automated_pass": true,
-    "latency_seconds": 2.236,
+    "latency_seconds": 2.177,
     "error": null
   },
   {
     "id": "AAPL-2025-revenue",
     "split": "development",
     "expected_value": 416161,
-    "answer": "Based on Apple's 2025 Form 10-K filing, Apple's total net sales (revenue) in fiscal year 2025 was **$416,161 million** [S2]. \n\n### Summary Table\n\n| Company | Fiscal Year | Total Net Sales (in USD millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- |\n| Apple (AAPL) | 2025 | $416,161 | [S2] |",
+    "answer": "Based on Apple's 2025 Form 10-K, Apple's total net sales (revenue) in fiscal year 2025 was **$416,161 million** [S2].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -99,12 +101,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
+      "citation_count": 1,
       "unique_citations": 1,
       "valid_ids": [
         2
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -121,7 +124,7 @@
     ],
     "source_count": 11,
     "automated_pass": true,
-    "latency_seconds": 2.394,
+    "latency_seconds": 2.354,
     "error": null
   },
   {
@@ -145,6 +148,7 @@
         9
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -170,14 +174,14 @@
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.152,
+    "latency_seconds": 2.202,
     "error": null
   },
   {
     "id": "AAPL-2024-net_income",
     "split": "development",
     "expected_value": 93736,
-    "answer": "Based on Apple's 2024 Form 10-K filing, Apple's total annual net income for fiscal year 2024 was **$93,736 million** [S2, S4, S8]. \n\n### Summary Table\n\n| Company | Fiscal Year | Net Income (USD Millions) | Citation |\n| :--- | :--- | :--- | :--- |\n| Apple | 2024 | $93,736 | [S2, S4, S8] |",
+    "answer": "Based on Apple's 2024 Form 10-K filing, Apple's total net income in fiscal year 2024 was **$93,736 million** [S2, S4, S8].\n\n### Summary of Net Income (Fiscal Year 2024)\n* **Reported Net Income:** $93,736 million [S2, S4, S8]",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -194,6 +198,7 @@
         8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -228,14 +233,14 @@
     ],
     "source_count": 11,
     "automated_pass": true,
-    "latency_seconds": 2.03,
+    "latency_seconds": 2.185,
     "error": null
   },
   {
     "id": "AAPL-2025-net_income",
     "split": "additional_evaluation",
     "expected_value": 112010,
-    "answer": "Based on Apple's 2025 Form 10-K filing, Apple's total annual net income for fiscal year 2025 was **$112,010 million** (or $112.01 billion) [S2].\n\n### Summary Table\n\n| Company | Fiscal Year | Reported Net Income (USD Millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- |\n| Apple (AAPL) | 2025 | $112,010 | [S2] |",
+    "answer": "Based on Apple's 2025 Form 10-K filing, Apple's total annual net income in fiscal year 2025 was **$112,010 million** ($112.01 billion) [S2, S4, S8].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -244,12 +249,15 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
-      "unique_citations": 1,
+      "citation_count": 3,
+      "unique_citations": 3,
       "valid_ids": [
-        2
+        2,
+        4,
+        8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -262,18 +270,36 @@
           112010
         ],
         "text": "Operating income                                                                            133,050            123,216            114,301\nOther income/(expense), net                                                                              (321)              269                 (565)\nIncome before provision for income taxes                                                        132,729            123,485            113,736\nProvision for income taxes                                                                       20,719             29,749             16,741\nNet income                                                                   $         112,010  $          93,736  $          96,995\n\n\nEarnings per share:\n    Basic                                                                    $            7.49  $             6.11  $            6.16\n    Diluted                                                                   $            7.46  $            6.08  $            6.13"
+      },
+      {
+        "source_id": 4,
+        "page": 33,
+        "chunk_id": "AAPL-2025-p33-c0",
+        "matched_values": [
+          112010
+        ],
+        "text": "Apple Inc.\n\n                               CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME\n                                                                                     (In millions)\n\n\n                                                                                                                  Years ended\n                                                                                      September 27,       September 28,       September 30,\n                                                                                             2025                2024                2023\nNet income                                                                   $         112,010  $          93,736  $          96,995\nOther comprehensive income/(loss):\n   Change in foreign currency translation, net of tax                                                      (267)              395                 (765)"
+      },
+      {
+        "source_id": 8,
+        "page": 39,
+        "chunk_id": "AAPL-2025-p39-c2",
+        "matched_values": [
+          112010
+        ],
+        "text": "Note 3 \u2013 Earnings Per Share\n\nThe following table shows the computation of basic and diluted earnings per share for 2025, 2024 and 2023 (net income in millions and shares in thousands):\n\n                                                                                             2025                2024                2023\nNumerator:\n    Net income                                                               $         112,010  $          93,736  $          96,995\n\n\nDenominator:\n    Weighted-average basic shares outstanding                                                 14,948,500          15,343,783          15,744,231\n     Effect of dilutive share-based awards                                                          56,197             64,312             68,316\n    Weighted-average diluted shares                                                          15,004,697          15,408,095          15,812,547\n\n\nBasic earnings per share                                                        $            7.49  $             6.11  $            6.16\nDiluted earnings per share                                                       $            7.46  $            6.08  $            6.13"
       }
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.165,
+    "latency_seconds": 2.238,
     "error": null
   },
   {
     "id": "GOOGL-2023-revenue",
     "split": "development",
     "expected_value": 307394,
-    "answer": "Based on Alphabet's Form 10-K for the fiscal year ended December 31, 2023 [S1], Alphabet's total annual revenue (reported as \"Revenues\" in the Consolidated Statements of Income) for fiscal year 2023 was **$307,394 million** [S3].",
+    "answer": "Based on Alphabet's 2023 Form 10-K filing (for the fiscal year ended December 31, 2023), Alphabet's total annual revenue for 2023 was **$307,394 million** [S3].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -282,13 +308,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
-      "unique_citations": 2,
+      "citation_count": 1,
+      "unique_citations": 1,
       "valid_ids": [
-        1,
         3
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -305,14 +331,14 @@
     ],
     "source_count": 5,
     "automated_pass": true,
-    "latency_seconds": 2.207,
+    "latency_seconds": 2.29,
     "error": null
   },
   {
     "id": "GOOGL-2024-revenue",
     "split": "development",
     "expected_value": 350018,
-    "answer": "Based on Alphabet Inc.'s Form 10-K for the fiscal year ended December 31, 2024, Alphabet's total annual revenue for fiscal year 2024 was **$350,018 million** [S4]. \n\n*(Note: The Consolidated Statements of Income line items in [S4] show total amounts included in the Consolidated Statements of Income under the \"Revenues\" column for the year ended December 31, 2024 as $350,018 million).*",
+    "answer": "Based on Alphabet's filing for the fiscal year 2024, the total annual revenue for the year ended December 31, 2024, was **$350,018 million** [S4]. \n\n*(Note: The table of derivative gains and losses included in the Consolidated Statements of Income reports total revenues of $350,018 million for 2024) [S4].*",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -327,6 +353,7 @@
         4
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -343,14 +370,14 @@
     ],
     "source_count": 5,
     "automated_pass": true,
-    "latency_seconds": 2.13,
+    "latency_seconds": 2.059,
     "error": null
   },
   {
     "id": "GOOGL-2025-revenue",
     "split": "development",
     "expected_value": 402836,
-    "answer": "Based on Alphabet's Form 10-K for the fiscal year ended December 31, 2025 [S5], Alphabet's total annual revenue for fiscal year 2025 was **$402,836 million** [S1].\n\n### Summary Table\n\n| Company | Fiscal Year | Metric | Reported Figure (USD Millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- | :--- |\n| Alphabet | 2025 | Total Revenues | $402,836 | [S1] |",
+    "answer": "Based on Alphabet's Form 10-K for the fiscal year ended December 31, 2025 [S5], Alphabet's total annual revenue for fiscal year 2025 was **$402,836 million** (or $402.836 billion) [S1].\n\n### Summary Table\n\n| Company | Filing Fiscal Year | Year Ended December 31 | Total Annual Revenue (in millions USD) | Citation |\n| :--- | :--- | :--- | :--- | :--- |\n| Alphabet | 2025 | 2025 | $402,836 | [S1], [S5] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -359,13 +386,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 3,
+      "citation_count": 4,
       "unique_citations": 2,
       "valid_ids": [
         1,
         5
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -382,14 +410,14 @@
     ],
     "source_count": 5,
     "automated_pass": true,
-    "latency_seconds": 2.443,
+    "latency_seconds": 2.382,
     "error": null
   },
   {
     "id": "GOOGL-2023-net_income",
     "split": "additional_evaluation",
     "expected_value": 73795,
-    "answer": "Based on Alphabet's 2023 Form 10-K filing, Alphabet's total annual net income for the fiscal year ended December 31, 2023, was **$73,795 million** [S2]. \n\n**Evidence Sources:**\n* Net income figure of $73,795 million for 2023: [S2] (from the Consolidated Statements of Income / Comprehensive Income table spanning PDF pages 53\u201354) and [S8].",
+    "answer": "Based on Alphabet's 2023 Form 10-K filing, Alphabet's total annual net income for the fiscal year ended December 31, 2023, was **$73,795 million** [S2, S8]. \n\n### Summary of Net Income by Year (Reported Figures)\n*Units: USD in millions* [S2, S8]\n\n| Company | Fiscal Year | Net Income ($ in millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- |\n| Alphabet | 2021 | $76,033 | [S2], [S8] |\n| Alphabet | 2022 | $59,972 | [S2], [S8] |\n| Alphabet | 2023 | $73,795 | [S2], [S8] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -398,13 +426,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 3,
+      "citation_count": 10,
       "unique_citations": 2,
       "valid_ids": [
         2,
         8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -430,14 +459,14 @@
     ],
     "source_count": 14,
     "automated_pass": true,
-    "latency_seconds": 2.496,
+    "latency_seconds": 2.542,
     "error": null
   },
   {
     "id": "GOOGL-2024-net_income",
     "split": "additional_evaluation",
     "expected_value": 100118,
-    "answer": "Based on Alphabet's 2024 Form 10-K filing, Alphabet's total annual net income for fiscal year 2024 was **$100,118 million** (or $100.118 billion) [S2, S6, S8].",
+    "answer": "Based on Alphabet's 2024 Form 10-K filing, Alphabet's total annual net income for fiscal year 2024 was **$100,118 million** (or approximately $100.12 billion) [S2], [S6], [S8]. \n\n### Supporting Evidence:\n* **Net Income (2024):** $100,118 million [S2], [S6], [S8].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -446,7 +475,7 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 3,
+      "citation_count": 6,
       "unique_citations": 3,
       "valid_ids": [
         2,
@@ -454,6 +483,7 @@
         8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -488,14 +518,14 @@
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.379,
+    "latency_seconds": 2.424,
     "error": null
   },
   {
     "id": "GOOGL-2025-net_income",
     "split": "additional_evaluation",
     "expected_value": 132170,
-    "answer": "Based on Alphabet Inc.'s filing for the fiscal year ended December 31, 2025, Alphabet's total annual net income in fiscal year 2025 was **$132,170 million** [S1, S3].",
+    "answer": "Based on Alphabet's financial evidence for the fiscal year ended December 31, 2025, Alphabet's total annual net income was **$132,170 million** [S3].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -504,13 +534,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
-      "unique_citations": 2,
+      "citation_count": 1,
+      "unique_citations": 1,
       "valid_ids": [
-        1,
         3
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -527,14 +557,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.348,
+    "latency_seconds": 2.037,
     "error": null
   },
   {
     "id": "MSFT-2023-revenue",
     "split": "development",
     "expected_value": 211915,
-    "answer": "Based on Microsoft's fiscal year 2023 Form 10-K filing, Microsoft's total annual revenue in fiscal year 2023 was **$211,915 million** (or $211.915 billion) [S2, S6]. \n\n### Summary of Financial Results for FY 2023\n\n| Company | Fiscal Year | Total Revenue (in USD millions) | Source Citation |\n| :--- | :--- | :--- | :--- |\n| Microsoft | 2023 | $211,915 | [S2], [S6] |",
+    "answer": "Based on Microsoft's fiscal year 2023 Form 10-K filing, Microsoft's total revenue for fiscal year 2023 was **$211,915 million** (or $211.915 billion) [S2, S6]. \n\n### Summary of Total Revenue\n\n| Company | Fiscal Year | Total Revenue (in millions USD) | Citation |\n| :--- | :--- | :--- | :--- |\n| Microsoft | 2023 | $211,915 | [S2], [S6] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -550,6 +580,7 @@
         6
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -575,14 +606,14 @@
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.452,
+    "latency_seconds": 2.634,
     "error": null
   },
   {
     "id": "MSFT-2024-revenue",
     "split": "development",
     "expected_value": 245122,
-    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K, Microsoft's total annual revenue in fiscal year 2024 was **$245,122 million** (or $245.122 billion) [S3, S4].\n\n### Summary of Results of Operations (FY 2024 vs. FY 2023)\n* **Filing Fiscal Year:** 2024 [S4]\n* **Units:** In millions [S3]\n\n| Metric | Fiscal Year 2024 (in millions) | Fiscal Year 2023 (in millions) | Percentage Change |\n| :--- | :--- | :--- | :--- |\n| **Revenue** | $245,122 [S4] | $211,915 [S4] | 16% [S4] |\n| **Gross Margin** | $171,008 [S5] | $146,052 [S5] | 17% [S5] |\n| **Operating Income** | $109,433 [S5] | $88,523 [S5] | 24% [S5] |",
+    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K filing, Microsoft's total reported annual revenue in fiscal year 2024 was **$245,122 million** [S3, S4].\n\n### Summary of Results of Operations (Fiscal Year 2024 vs. 2023)\n*(In millions, except percentages)* [S3]\n\n| Metric | Fiscal Year 2024 | Fiscal Year 2023 | Percentage Change |\n| :--- | :--- | :--- | :--- |\n| **Revenue** | $245,122 [S4] | $211,915 [S4] | 16% [S4] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -591,14 +622,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 13,
-      "unique_citations": 3,
+      "citation_count": 6,
+      "unique_citations": 2,
       "valid_ids": [
         3,
-        4,
-        5
+        4
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -615,14 +646,14 @@
     ],
     "source_count": 10,
     "automated_pass": true,
-    "latency_seconds": 2.696,
+    "latency_seconds": 2.639,
     "error": null
   },
   {
     "id": "MSFT-2025-revenue",
     "split": "development",
     "expected_value": 281724,
-    "answer": "Based on Microsoft's fiscal year 2025 Form 10-K, Microsoft's total revenue in fiscal year 2025 was **$281,724 million** (or $281.724 billion) [S2, S8, S10]. \n\n### Supporting Evidence:\n* **Total Revenue (FY 2025):** $281,724 million [S2, S8]\n* **Microsoft Cloud Revenue (FY 2025):** $168.9 billion [S10]",
+    "answer": "Based on Microsoft's fiscal year 2025 Form 10-K, Microsoft's total revenue in fiscal year 2025 was **$281,724 million** (or $281.724 billion) [S2], [S8], [S10]. \n\n### Summary of Total Revenue Evidence\n* **Total Revenue (FY 2025):** $281,724 million [S2], [S8]\n* **Microsoft Cloud Revenue (FY 2025):** $168.9 billion [S10]",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -639,6 +670,7 @@
         10
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -664,14 +696,14 @@
     ],
     "source_count": 14,
     "automated_pass": true,
-    "latency_seconds": 2.603,
+    "latency_seconds": 2.231,
     "error": null
   },
   {
     "id": "MSFT-2023-net_income",
     "split": "additional_evaluation",
     "expected_value": 72361,
-    "answer": "Based on Microsoft's fiscal year 2023 SEC filing, Microsoft's total annual net income for fiscal year 2023 was **$72,361 million** (or $72.361 billion) [S2, S8]. \n\nHere are the relevant details from the financial evidence:\n* **Reported Figure:** Net income available for common shareholders for the year ended June 30, 2023, was **$72,361 million** [S8]. \n* **Additional Context:** Net income before adjustments for the same period was reported as **$72,361 million** [S2].",
+    "answer": "Based on Microsoft's fiscal year 2023 SEC filing, Microsoft's net income for the year ended June 30, 2023, was **$72,361 million** (or $72.361 billion) [S2], [S8].\n\n### Summary Table\n\n| Company | Filing Fiscal Year | Metric | Reported Figure | Evidence Citation |\n| :--- | :--- | :--- | :--- | :--- |\n| Microsoft | 2023 | Net Income (Year Ended June 30, 2023) | $72,361 million | [S2], [S8] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -687,6 +719,7 @@
         8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -712,14 +745,14 @@
     ],
     "source_count": 14,
     "automated_pass": true,
-    "latency_seconds": 2.755,
+    "latency_seconds": 2.499,
     "error": null
   },
   {
     "id": "MSFT-2024-net_income",
     "split": "additional_evaluation",
     "expected_value": 88136,
-    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K, Microsoft's total annual net income for fiscal year 2024 was **$88,136 million** ($88.136 billion) [S8].\n\n**Summary Table:**\n\n| Company | Filing Fiscal Year | Metric | Fiscal Year 2024 (USD Millions) | Citation |\n| :--- | :--- | :--- | :--- | :--- |\n| Microsoft | 2024 | Net Income | $88,136 | [S8] |",
+    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K, the total annual net income for fiscal year 2024 was **$88,136 million** (or $88.136 billion) [S8]. \n\n### Summary Table for Microsoft Net Income (Fiscal Year 2024)\n\n| Company | Filing Fiscal Year | Metric | Fiscal Year 2024 (USD Millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- | :--- |\n| Microsoft | 2024 | Net Income | $88,136 | [S8] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -734,6 +767,7 @@
         8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -750,14 +784,14 @@
     ],
     "source_count": 14,
     "automated_pass": true,
-    "latency_seconds": 9.649,
+    "latency_seconds": 2.615,
     "error": null
   },
   {
     "id": "MSFT-2025-net_income",
     "split": "additional_evaluation",
     "expected_value": 101832,
-    "answer": "Based on Microsoft's fiscal year 2025 Form 10-K filing, Microsoft's total annual net income in fiscal year 2025 was **$101,832 million** (or $101.832 billion) [S2, S5].\n\n### Summary Table\n\n| Company | Filing Fiscal Year | Metric | Reported Figure (USD Millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- | :--- |\n| Microsoft | 2025 | Net Income | $101,832 | [S2], [S5] |",
+    "answer": "Based on Microsoft's fiscal year 2025 Form 10-K filing, Microsoft's total annual net income in fiscal year 2025 was **$101,832 million** (or $101.832 billion) [S2, S5].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -766,13 +800,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 4,
+      "citation_count": 2,
       "unique_citations": 2,
       "valid_ids": [
         2,
         5
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -798,14 +833,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.275,
+    "latency_seconds": 2.273,
     "error": null
   },
   {
     "id": "NVDA-2023-revenue",
     "split": "development",
     "expected_value": 26974,
-    "answer": "Based on NVIDIA's fiscal year 2023 SEC filing, NVIDIA's total annual revenue for fiscal year 2023 (ended January 29, 2023) was **$26,974 million** [S3, S6, S8].\n\n### Supporting Evidence\n* **Reported Total Revenue (Fiscal Year 2023):** $26,974 million [S3, S6, S8]",
+    "answer": "Based on NVIDIA's financial disclosures for fiscal year 2023 (ended January 29, 2023), the company's total annual revenue was **$26,974 million** [S3, S6, S8]. \n\n### Summary Table: NVIDIA Total Revenue (Fiscal Year 2023)\n\n| Metric | Fiscal Year 2023 (USD Millions) | Supporting Evidence |\n| :--- | :--- | :--- |\n| **Total Revenue** | $26,974 | [S3], [S6], [S8] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -822,6 +857,7 @@
         8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -856,14 +892,14 @@
     ],
     "source_count": 11,
     "automated_pass": true,
-    "latency_seconds": 2.303,
+    "latency_seconds": 2.484,
     "error": null
   },
   {
     "id": "NVDA-2024-revenue",
     "split": "development",
     "expected_value": 60922,
-    "answer": "Based on NVIDIA's fiscal year 2024 SEC filing, NVIDIA's total annual revenue for the fiscal year ended January 28, 2024, was **$60,922 million** [S2, S5, S7, S9].",
+    "answer": "Based on NVIDIA's fiscal year 2024 SEC filing, NVIDIA's total annual revenue for fiscal year 2024 (ended January 28, 2024) was **$60,922 million** [S2, S5, S7, S9].\n\n### Supporting Evidence:\n* Segment and consolidated revenue table: Total revenue for the year ended Jan 28, 2024, is reported as $60,922 million [S2].\n* Geographic revenue table: Total revenue for the year ended Jan 28, 2024, is reported as $60,922 million [S5].\n* Specialized markets revenue table: Total revenue for the year ended Jan 28, 2024, is reported as $60,922 million [S7].\n* Consolidated Statements of Income: Revenue for the year ended Jan 28, 2024, is reported as $60,922 million [S9].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -872,7 +908,7 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 4,
+      "citation_count": 8,
       "unique_citations": 4,
       "valid_ids": [
         2,
@@ -881,6 +917,7 @@
         9
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -924,14 +961,14 @@
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.129,
+    "latency_seconds": 2.637,
     "error": null
   },
   {
     "id": "NVDA-2025-revenue",
     "split": "development",
     "expected_value": 130497,
-    "answer": "Based on NVIDIA's SEC filing for fiscal year 2025, the total annual revenue for the year ended January 26, 2025, was **$130,497 million** [S3, S6, S10].\n\n### Supporting Evidence\n* **Total Revenue (Fiscal Year 2025 / Year Ended Jan 26, 2025):** $130,497 million [S3, S6, S10]",
+    "answer": "Based on NVIDIA's financial filings for fiscal year 2025, the total annual revenue was **$130,497 million** [S3, S6, S10].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -940,7 +977,7 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 6,
+      "citation_count": 3,
       "unique_citations": 3,
       "valid_ids": [
         3,
@@ -948,6 +985,7 @@
         10
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -982,14 +1020,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.269,
+    "latency_seconds": 2.456,
     "error": null
   },
   {
     "id": "NVDA-2023-net_income",
     "split": "additional_evaluation",
     "expected_value": 4368,
-    "answer": "Based on NVIDIA's SEC filing for the fiscal year ended January 29, 2023, NVIDIA's total annual net income was **$4,368 million** [S2, S9].\n\n### Summary Table: Net Income (Fiscal Year 2023)\n\n| Company | Filing Fiscal Year | Period Ended | Reported Net Income (USD Millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- | :--- |\n| NVIDIA | 2023 | January 29, 2023 | $4,368 | [S2, S9] |",
+    "answer": "Based on NVIDIA's Consolidated Statements of Income in the supplied SEC filing, NVIDIA's total annual net income for fiscal year 2023 (ended January 29, 2023) was **$4,368 million** [S2, S8].\n\n| Metric | Fiscal Year 2023 (USD Millions) | Citation |\n| :--- | :--- | :--- |\n| **Net Income** | $4,368 | [S2], [S8] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1002,9 +1040,10 @@
       "unique_citations": 2,
       "valid_ids": [
         2,
-        9
+        8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1017,27 +1056,18 @@
           4368
         ],
         "text": "Year Ended\n                                                                        January 29,      January 30,      January 31,\n                                                                          2023            2022            2021\n                                                                                                               (In millions, except per share data)\nNumerator:\n  Net income                                                         $         4,368  $         9,752  $         4,332\nDenominator:\n   Basic weighted average shares                                                        2,487             2,496             2,467\n   Dilutive impact of outstanding equity awards                                           20              39              43\n   Diluted weighted average shares                                                       2,507             2,535             2,510\nNet income per share:\n   Basic (1)                                                           $           1.76  $           3.91  $           1.76"
-      },
-      {
-        "source_id": 9,
-        "page": 54,
-        "chunk_id": "NVDA-2023-p54-c3",
-        "matched_values": [
-          4368
-        ],
-        "text": "Other income (expense), net                                                               (43)              (100)              (123)\nIncome before income tax                                                               4,181             9,941             4,409\nIncome tax expense (benefit)                                                                  (187)            189              77\nNet income                                                           $         4,368  $         9,752  $         4,332"
       }
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.093,
+    "latency_seconds": 2.209,
     "error": null
   },
   {
     "id": "NVDA-2024-net_income",
     "split": "development",
     "expected_value": 29760,
-    "answer": "Based on NVIDIA's Consolidated Statements of Income for fiscal year 2024 (ended January 28, 2024), the reported total annual net income was **$29,760 million** [S2, S8, S9].",
+    "answer": "Based on NVIDIA's Consolidated Statements of Income for the fiscal year ended January 28, 2024, NVIDIA's total annual net income was **$29,760 million** [S8, S9].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1046,27 +1076,18 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 3,
-      "unique_citations": 3,
+      "citation_count": 2,
+      "unique_citations": 2,
       "valid_ids": [
-        2,
         8,
         9
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
     "matching_cited_sources": [
-      {
-        "source_id": 2,
-        "page": 63,
-        "chunk_id": "NVDA-2024-p63-c3",
-        "matched_values": [
-          29760
-        ],
-        "text": "Year Ended\n                                                                             Jan 28, 2024       Jan 29, 2023       Jan 30, 2022\n                                                                                                                              (In millions, except per share data)\nNumerator:\n   Net income                                                                 $          29,760  $           4,368  $           9,752\nDenominator:\n   Basic weighted average shares                                                                  2,469               2,487               2,496\n   Dilutive impact of outstanding equity awards                                                    25                20                39\n   Diluted weighted average shares                                                                 2,494               2,507               2,535\nNet income per share:\n   Basic (1)                                                                   $           12.05  $            1.76  $            3.91"
-      },
       {
         "source_id": 9,
         "page": 50,
@@ -1079,14 +1100,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.025,
+    "latency_seconds": 2.156,
     "error": null
   },
   {
     "id": "NVDA-2025-net_income",
     "split": "additional_evaluation",
     "expected_value": 72880,
-    "answer": "Based on NVIDIA's fiscal year 2025 SEC filing, NVIDIA's total annual net income in fiscal year 2025 was **$72,880 million** (or $72.88 billion) [S2]. \n\n### Supporting Evidence\n* **Net Income (FY 2025):** $72,880 million for the year ended January 26, 2025 [S2].",
+    "answer": "Based on NVIDIA's financial evidence, NVIDIA's total annual net income in fiscal year 2025 (year ended January 26, 2025) was **$72,880 million** [S2, S5].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1096,11 +1117,13 @@
     "reference_type": "reported",
     "citation_report": {
       "citation_count": 2,
-      "unique_citations": 1,
+      "unique_citations": 2,
       "valid_ids": [
-        2
+        2,
+        5
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1113,18 +1136,27 @@
           72880
         ],
         "text": "Year Ended\n                                                                             Jan 26, 2025       Jan 28, 2024       Jan 29, 2023\n                                                                                                                              (In millions, except per share data)\nNumerator:\n   Net income                                                                 $          72,880  $          29,760  $           4,368\nDenominator:\n   Basic weighted average shares                                                                24,555             24,690             24,870\n   Dilutive impact of outstanding equity awards                                                   249               250               200\n   Diluted weighted average shares                                                               24,804             24,940             25,070\nNet income per share:\n   Basic (1)                                                                   $            2.97  $            1.21  $            0.18"
+      },
+      {
+        "source_id": 5,
+        "page": 53,
+        "chunk_id": "NVDA-2025-p53-c1",
+        "matched_values": [
+          72880
+        ],
+        "text": "Year Ended\n                                                                             Jan 26, 2025       Jan 28, 2024       Jan 29, 2023\nNet income                                                                   $          72,880  $          29,760  $           4,368\nOther comprehensive income (loss), net of tax\nAvailable-for-sale securities:\n   Net change in unrealized gain (loss)                                                            1                80                   (31)\n   Reclassification adjustments for net realized gain included in net income                 \u2014         \u2014                 1\n   Net change in unrealized gain (loss)                                                            1                80                   (30)\nCash flow hedges:\n   Net change in unrealized gain                                                               21                38                47\n   Reclassification adjustments for net realized loss included in net income                                     (21)                  (48)                  (49)"
       }
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 3.032,
+    "latency_seconds": 2.108,
     "error": null
   },
   {
     "id": "META-2023-revenue",
     "split": "development",
     "expected_value": 134902,
-    "answer": "Based on Meta's 2023 Form 10-K, Meta's total annual revenue for the fiscal year ended December 31, 2023, was **$134,902 million** (or $134.902 billion) [S2, S5, S10].\n\n### Summary Table\n\n| Company | Fiscal Year | Total Revenue ($ in millions) | Source |\n| :--- | :--- | :--- | :--- |\n| Meta | 2023 | $134,902 | [S2], [S5], [S10] |",
+    "answer": "Based on Meta's 2023 Form 10-K, Meta's total annual revenue for fiscal year 2023 was **$134,902 million** (or $134.90 billion) [S2, S5, S13]. \n\n### Summary Table: Total Revenue (in USD millions)\n\n| Company | Fiscal Year | Total Revenue (in millions) |\n| :--- | :--- | :--- |\n| Meta | 2023 | $134,902 [S2, S5, S10] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1134,13 +1166,15 @@
     "reference_type": "reported",
     "citation_report": {
       "citation_count": 6,
-      "unique_citations": 3,
+      "unique_citations": 4,
       "valid_ids": [
         2,
         5,
-        10
+        10,
+        13
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1175,14 +1209,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.556,
+    "latency_seconds": 2.891,
     "error": null
   },
   {
     "id": "META-2024-revenue",
     "split": "development",
     "expected_value": 164501,
-    "answer": "Based on Meta's 2024 SEC filing, Meta's total annual revenue for fiscal year 2024 was **$164,501 million** (or $164.50 billion) [S5, S8, S12]. \n\n**Evidence Cites:**\n* Total revenue reported for the Year Ended December 31, 2024: $164,501 million [S5, S8]\n* Executive Overview confirmation: $164.50 billion [S12]",
+    "answer": "Based on Meta's 2024 Form 10-K filing, Meta's total annual revenue for fiscal year 2024 was **$164,501 million** (or $164.50 billion) [S5, S8, S12]. \n\n### Supporting Evidence:\n* **Total Revenue (2024):** $164,501 million [S5, S8]",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1191,7 +1225,7 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 6,
+      "citation_count": 5,
       "unique_citations": 3,
       "valid_ids": [
         5,
@@ -1199,6 +1233,7 @@
         12
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1224,14 +1259,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.79,
+    "latency_seconds": 2.364,
     "error": null
   },
   {
     "id": "META-2025-revenue",
     "split": "development",
     "expected_value": 200966,
-    "answer": "Based on Meta's filing for fiscal year 2025, Meta's total annual revenue for the year ended December 31, 2025, was **$200,966 million** (or $200.97 billion) [S5, S12]. \n\n### Supporting Evidence\n* **Total Revenue (2025):** $200,966 million [S5]",
+    "answer": "Based on Meta's fiscal year 2025 filing, Meta's total annual revenue in fiscal year 2025 was **$200,966 million** (or approximately $200.97 billion) [S2, S5, S12].\n\n### Supporting Evidence\n* **Total Revenue (2025):** $200,966 million [S2, S5]",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1240,17 +1275,28 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 3,
-      "unique_citations": 2,
+      "citation_count": 5,
+      "unique_citations": 3,
       "valid_ids": [
+        2,
         5,
         12
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
     "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 127,
+        "chunk_id": "META-2025-p127-c3",
+        "matched_values": [
+          200966
+        ],
+        "text": "Reality Labs:\n  Revenue                                                            $              2,207  $              2,146  $              1,896\n  Employee compensation (1)                                                                   (10,759)                (10,211)                 (8,942)\n  Other costs and expenses (3)                                                                  (10,641)                 (9,664)                 (9,074)\n    Loss from operations                                                $             (19,193)  $             (17,729)  $             (16,120)\n\n\nTotal:\n  Revenue                                                            $           200,966  $           164,501  $           134,902\n  Employee compensation (1)                                                                   (50,702)                (41,327)                (37,820)\n  Other costs and expenses                                                                    (66,988)                (53,794)                (50,331)\n    Income from operations                                              $             83,276  $             69,380  $             46,751"
+      },
       {
         "source_id": 5,
         "page": 103,
@@ -1263,14 +1309,14 @@
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.351,
+    "latency_seconds": 2.199,
     "error": null
   },
   {
     "id": "META-2023-net_income",
     "split": "additional_evaluation",
     "expected_value": 39098,
-    "answer": "Based on Meta's 2023 Form 10-K filing, Meta's total annual net income for the fiscal year ended December 31, 2023, was **$39,098 million** [S6].\n\n**References:**\n* **Net Income (2023):** $39,098 million [S6]",
+    "answer": "Based on Meta's 2023 Form 10-K, Meta's total annual net income for fiscal year 2023 was **$39,098 million** [S6].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1279,12 +1325,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
+      "citation_count": 1,
       "unique_citations": 1,
       "valid_ids": [
         6
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1301,14 +1348,14 @@
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.503,
+    "latency_seconds": 2.428,
     "error": null
   },
   {
     "id": "META-2024-net_income",
     "split": "additional_evaluation",
     "expected_value": 62360,
-    "answer": "Based on Meta's 2024 SEC filing, Meta's total annual net income for fiscal year 2024 was **$62,360 million** [S3].",
+    "answer": "Based on Meta's 2024 filing, Meta's total annual net income for fiscal year 2024 was **$62,360 million** [S3].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1323,6 +1370,7 @@
         3
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1339,14 +1387,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.572,
+    "latency_seconds": 2.174,
     "error": null
   },
   {
     "id": "META-2025-net_income",
     "split": "additional_evaluation",
     "expected_value": 60458,
-    "answer": "Based on Meta's filing for fiscal year 2025, Meta's total annual net income for the year ended December 31, 2025, was **$60,458 million** [S2, S5, S9].",
+    "answer": "Based on Meta's filing for the fiscal year 2025, Meta's total annual net income for the year ended December 31, 2025, was **$60,458 million** [S2, S5, S9].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1363,6 +1411,7 @@
         9
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1397,14 +1446,14 @@
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.163,
+    "latency_seconds": 14.201,
     "error": null
   },
   {
     "id": "AAPL-2024-gross_profit",
     "split": "expanded_evaluation",
     "expected_value": 180683,
-    "answer": "Based on Apple Inc.'s 2024 Form 10-K, here is the information regarding Apple's consolidated gross profit for fiscal year 2024:\n\n### Reported Figure\n* **Gross Margin (Gross Profit):** **$180,683 million** for the year ended September 28, 2024 [S2, S3, S10]. \n\n*(Note: In Apple's Consolidated Statements of Operations, this metric is reported under the heading \"Gross margin\" [S2, S3].)*\n\n---\n\n### Calculation (Revenue minus Cost of Sales)\nAlternatively, gross profit can be calculated by subtracting Total Cost of Sales from Total Net Sales for fiscal year 2024:\n\n* **Total Net Sales (Revenue):** $391,035 million (for the year ended September 28, 2024) [S2]\n* **Total Cost of Sales:** $210,352 million (for the year ended September 28, 2024) [S3]\n\n**Calculation:**\n$391,035 million - $210,352 million = **$180,683 million** (Calculated Gross Profit) [S2, S3]",
+    "answer": "Based on Apple Inc.'s 2024 Form 10-K, the directly reported gross margin (gross profit) for fiscal year 2024 is **$180,683 million** [S3, S10].\n\n### Financial Breakdown for Fiscal Year 2024\n* **Total Net Sales (Revenue):** $391,035 million [S2]\n* **Total Cost of Sales:** $210,352 million [S3]\n* **Reported Gross Margin:** $180,683 million [S3, S10]\n\n### Calculation Check (Revenue minus Cost of Sales)\n* Calculation: $391,035 million (Total net sales) - $210,352 million (Total cost of sales) = $180,683 million [S2, S3]",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1413,7 +1462,7 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 9,
+      "citation_count": 8,
       "unique_citations": 3,
       "valid_ids": [
         2,
@@ -1421,6 +1470,7 @@
         10
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1446,14 +1496,14 @@
     ],
     "source_count": 14,
     "automated_pass": true,
-    "latency_seconds": 2.626,
+    "latency_seconds": 2.318,
     "error": null
   },
   {
     "id": "AAPL-2024-operating_income",
     "split": "expanded_evaluation",
     "expected_value": 123216,
-    "answer": "Based on Apple Inc.'s 2024 Form 10-K filing, Apple's consolidated operating income for the fiscal year ended September 28, 2024, was **$123,216 million** [S6, S7].\n\n### Summary Table\n\n| Company | Fiscal Year | Consolidated Operating Income (USD Millions) | Evidence |\n| :--- | :--- | :--- | :--- |\n| Apple | 2024 | $123,216 | [S6, S7] |",
+    "answer": "Based on Apple Inc.'s 2024 Form 10-K filing, Apple's consolidated operating income for the fiscal year ended September 28, 2024 (fiscal year 2024) was **$123,216 million** [S6, S7].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1462,13 +1512,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 4,
+      "citation_count": 2,
       "unique_citations": 2,
       "valid_ids": [
         6,
         7
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1485,14 +1536,14 @@
     ],
     "source_count": 11,
     "automated_pass": true,
-    "latency_seconds": 2.3,
+    "latency_seconds": 2.147,
     "error": null
   },
   {
     "id": "AAPL-2024-operating_cash_flow",
     "split": "expanded_evaluation",
     "expected_value": 118254,
-    "answer": "Based on Apple's 2024 Form 10-K filing, Apple's cash generated by operating activities (operating cash flow) for the fiscal year ended September 28, 2024, was **$118,254 million** [S3].",
+    "answer": "Based on Apple's 2024 Form 10-K, Apple's cash generated by operating activities (operating cash flow) for fiscal year 2024 was **$118,254 million** [S3].\n\n### Summary Table\n\n| Company | Fiscal Year | Operating Cash Flow (in USD millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- |\n| Apple (AAPL) | 2024 | $118,254 | [S3] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1501,12 +1552,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 1,
+      "citation_count": 2,
       "unique_citations": 1,
       "valid_ids": [
         3
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1523,14 +1575,14 @@
     ],
     "source_count": 8,
     "automated_pass": true,
-    "latency_seconds": 26.381,
+    "latency_seconds": 2.301,
     "error": null
   },
   {
     "id": "AAPL-2024-total_assets",
     "split": "expanded_evaluation",
     "expected_value": 364980,
-    "answer": "Based on Apple's 2024 Form 10-K filing (for the fiscal year ended September 28, 2024), Apple's total assets at fiscal year-end for fiscal year 2024 were **$364,980 million** (or $364,980,000,000) [S2]. \n\n### Summary Table\n\n| Company | Fiscal Year | Total Assets (USD Millions) | Citation |\n| :--- | :--- | :--- | :--- |\n| Apple | 2024 | $364,980 | [S2] |",
+    "answer": "Based on Apple's 2024 Form 10-K filing (fiscal year 2024), Apple's total assets at fiscal year-end for fiscal year 2024 were **$364,980 million** (or $364.98 billion) [S2]. \n\n### Summary Table\n\n| Company | Filing Fiscal Year | Fiscal Year-End Date | Total Assets (in USD millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- | :--- |\n| Apple (AAPL) | 2024 | September 28, 2024 | $364,980 | [S2] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1545,6 +1597,7 @@
         2
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1561,14 +1614,14 @@
     ],
     "source_count": 7,
     "automated_pass": true,
-    "latency_seconds": 2.253,
+    "latency_seconds": 2.24,
     "error": null
   },
   {
     "id": "GOOGL-2024-gross_profit",
     "split": "expanded_evaluation",
     "expected_value": 203712,
-    "answer": "Based on Alphabet's 2024 Form 10-K filing, gross profit can be calculated by subtracting total cost of revenues from consolidated revenues [S2, S5, S9]. \n\n### **Financial Data for Fiscal Year 2024 (in millions)**\n* **Consolidated Revenues:** $350,018 [S2, S9]\n* **Total Cost of Revenues:** $146,306 [S2, S5, S9]\n\n---\n\n### **Calculation**\n$$\\text{Gross Profit} = \\text{Consolidated Revenues} - \\text{Total Cost of Revenues}$$\n$$\\text{Gross Profit} = \\$350,018 - \\$146,306 = \\$203,712$$\n\n* **Calculated Consolidated Gross Profit (2024):** **$203,712 million** (Note: This is a calculated figure, not a directly reported line item in the filing).",
+    "answer": "Based on Alphabet's 2024 Form 10-K filing, Alphabet does not explicitly report a single line item for \"gross profit\" in its consolidated financial statements. However, following the instruction that gross profit may be calculated as revenue minus cost of revenue using operands from the same company, fiscal year, and units [User Question], we can calculate it using the reported Consolidated revenues and Total cost of revenues for fiscal year 2024 [S2, S5, S9]:\n\n* **Consolidated Revenues (2024):** $350,018 million [S2, S9]\n* **Total Cost of Revenues (2024):** $146,306 million [S2, S5, S9]\n\n### Calculation\n* $350,018 million - $146,306 million = $203,712 million\n\n### Summary Table for Alphabet (2024)\n\n| Metric | Amount (in USD millions) | Citation |\n| :--- | :--- | :--- |\n| Consolidated Revenues | $350,018 | [S2], [S9] |\n| Total Cost of Revenues | $146,306 | [S2], [S5], [S9] |\n| **Calculated Gross Profit** | **$203,712** | Calculated from [S2], [S5], [S9] |\n\n*Note: The gross profit figure of **$203,712 million** is a calculated figure rather than a directly reported figure [User Question].*",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1578,7 +1631,7 @@
     "missing_cited_values": [],
     "reference_type": "calculated",
     "citation_report": {
-      "citation_count": 8,
+      "citation_count": 16,
       "unique_citations": 3,
       "valid_ids": [
         2,
@@ -1586,6 +1639,7 @@
         9
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1622,14 +1676,14 @@
     ],
     "source_count": 13,
     "automated_pass": true,
-    "latency_seconds": 2.388,
+    "latency_seconds": 2.71,
     "error": null
   },
   {
     "id": "GOOGL-2024-operating_income",
     "split": "expanded_evaluation",
     "expected_value": 112390,
-    "answer": "Based on Alphabet's 2024 Form 10-K, Alphabet's consolidated operating income for fiscal year 2024 was **$112,390 million** [S2, S5].",
+    "answer": "Based on Alphabet's 2024 Form 10-K filing, Alphabet's consolidated operating income for the fiscal year 2024 was **$112,390 million** [S2, S5, S8]. \n\n### Summary Table\n\n| Company | Fiscal Year | Consolidated Operating Income (USD Millions) | Citation |\n| :--- | :--- | :--- | :--- |\n| Alphabet | 2024 | $112,390 | [S2], [S5], [S8] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1638,13 +1692,15 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
-      "unique_citations": 2,
+      "citation_count": 6,
+      "unique_citations": 3,
       "valid_ids": [
         2,
-        5
+        5,
+        8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1666,18 +1722,27 @@
           112390
         ],
         "text": "Year Ended December 31,\n                                                                                2022          2023          2024\nRevenues                                                     $  282,836  $  307,394  $  350,018\nCosts and expenses:\n    Cost of revenues                                                   126,203     133,332     146,306\n   Research and development                                           39,500       45,427       49,326\n    Sales and marketing                                                 26,567       27,917       27,808\n    General and administrative                                            15,724       16,425       14,188\nTotal costs and expenses                                               207,994     223,101     237,628\nIncome from operations                                                  74,842       84,293     112,390\nOther income (expense), net                                                    (3,514)       1,424        7,425\nIncome before income taxes                                              71,328       85,717     119,815"
+      },
+      {
+        "source_id": 8,
+        "page": 40,
+        "chunk_id": "GOOGL-2024-p40-c5",
+        "matched_values": [
+          112390
+        ],
+        "text": "The following table presents segment operating income (loss) (in millions).\n\n                                                                                           Year Ended December 31,\n                                                                                        2023               2024\n Operating income (loss):\n   Google Services                                                 $       95,858  $      121,263\n   Google Cloud                                                                  1,716            6,112\n    Other Bets                                                                            (4,095)            (4,444)\n    Alphabet-level activities(1)                                                             (9,186)          (10,541)\n         Total income from operations                                    $       84,293  $      112,390"
       }
     ],
     "source_count": 10,
     "automated_pass": true,
-    "latency_seconds": 2.038,
+    "latency_seconds": 2.115,
     "error": null
   },
   {
     "id": "GOOGL-2024-operating_cash_flow",
     "split": "expanded_evaluation",
     "expected_value": 125299,
-    "answer": "Based on Alphabet's 2024 Form 10-K filing, Alphabet's net cash provided by operating activities (operating cash flow) for fiscal year 2024 was **$125,299 million** [S3, S7].\n\n**Sources:**\n* Operating cash flow table: [S3]\n* Consolidated Statements of Cash Flows: [S7]",
+    "answer": "Based on Alphabet's filing for the fiscal year ended December 31, 2024, Alphabet's net cash provided by operating activities (operating cash flow) was **$125,299 million** [S3, S7].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1686,13 +1751,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 4,
+      "citation_count": 2,
       "unique_citations": 2,
       "valid_ids": [
         3,
         7
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1718,14 +1784,14 @@
     ],
     "source_count": 10,
     "automated_pass": true,
-    "latency_seconds": 2.123,
+    "latency_seconds": 2.524,
     "error": null
   },
   {
     "id": "GOOGL-2024-total_assets",
     "split": "expanded_evaluation",
     "expected_value": 450256,
-    "answer": "Based on Alphabet's 2024 Form 10-K filing, Alphabet's total assets at fiscal year-end for fiscal year 2024 were **$450,256 million** [S2]. \n\n*(Note: The financial table in [S2] lists total assets for two dates, showing $402,392 million for the prior period and $450,256 million for the period ending December 31, 2024).*",
+    "answer": "Based on Alphabet Inc.'s 2024 Form 10-K, Alphabet's total assets at fiscal year-end for fiscal year 2024 (as of December 31, 2024) were **$450,256 million** [S2].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1734,12 +1800,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
+      "citation_count": 1,
       "unique_citations": 1,
       "valid_ids": [
         2
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1756,14 +1823,14 @@
     ],
     "source_count": 8,
     "automated_pass": true,
-    "latency_seconds": 2.223,
+    "latency_seconds": 2.029,
     "error": null
   },
   {
     "id": "MSFT-2024-gross_profit",
     "split": "expanded_evaluation",
     "expected_value": 171008,
-    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K, the consolidated gross profit (reported as gross margin) for fiscal year 2024 is **$171,008 million** [S5, S9].\n\n### Summary Results of Operations (in millions)\n* **Revenue (2024):** $245,122 [S4]\n* **Total Cost of Revenue (2024):** $74,114 [S8]\n* **Reported Gross Margin / Gross Profit (2024):** $171,008 [S5, S9]\n\n### Calculation\nGross profit can also be verified by subtracting total cost of revenue from total revenue:\n* Calculation: $245,122 million (Revenue) - $74,114 million (Total cost of revenue) = $171,008 million [S4, S8, S9]",
+    "answer": "Based on Microsoft's FY 2024 Form 10-K, here is the consolidated gross profit (reported as gross margin) for fiscal year 2024:\n\n* **Reported Gross Profit (Gross Margin):** $171,008 million [S5, S9]\n\n### Supporting Financial Data (FY 2024)\n* **Revenue:** $245,122 million [S4]\n* **Total Cost of Revenue:** $74,114 million [S8]\n\n### Calculation Check (Revenue minus Cost of Revenue)\n* $245,122 million - $74,114 million = $171,008 million [S4, S8]\n\nThe directly reported gross margin of **$171,008 million** matches the calculated result [S5, S9].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1772,7 +1839,7 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 9,
+      "citation_count": 8,
       "unique_citations": 4,
       "valid_ids": [
         4,
@@ -1781,6 +1848,7 @@
         9
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1806,14 +1874,14 @@
     ],
     "source_count": 14,
     "automated_pass": true,
-    "latency_seconds": 2.342,
+    "latency_seconds": 2.429,
     "error": null
   },
   {
     "id": "MSFT-2024-operating_income",
     "split": "expanded_evaluation",
     "expected_value": 109433,
-    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K, the consolidated operating income was **$109,433 million** [S2, S5, S8].",
+    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K filing, Microsoft's reported consolidated operating income for fiscal year 2024 was **$109,433 million** [S2, S5, S8].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1830,6 +1898,7 @@
         8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1864,14 +1933,14 @@
     ],
     "source_count": 14,
     "automated_pass": true,
-    "latency_seconds": 2.193,
+    "latency_seconds": 2.552,
     "error": null
   },
   {
     "id": "MSFT-2024-operating_cash_flow",
     "split": "expanded_evaluation",
     "expected_value": 118548,
-    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K, Microsoft's net cash from operations (operating cash flow) for fiscal year 2024 was **$118,548 million** [S2]. \n\n* **Reported Figure:** $118,548 million [S2]\n* **Filing Fiscal Year:** 2024 [S2]\n* **Source Citation:** [S2]",
+    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K filing, Microsoft's net cash from operations (operating cash flow) was **$118,548 million** [S2].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1880,12 +1949,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 4,
+      "citation_count": 1,
       "unique_citations": 1,
       "valid_ids": [
         2
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1902,14 +1972,14 @@
     ],
     "source_count": 8,
     "automated_pass": true,
-    "latency_seconds": 2.057,
+    "latency_seconds": 1.89,
     "error": null
   },
   {
     "id": "MSFT-2024-total_assets",
     "split": "expanded_evaluation",
     "expected_value": 512163,
-    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K, Microsoft's total assets at fiscal year-end for fiscal year 2024 were **$512,163 million** (or $512.163 billion) [S2]. \n\n**Citation:**\n- Total Assets: $512,163 million [S2]",
+    "answer": "Based on Microsoft's fiscal year 2024 Form 10-K, Microsoft's total assets at fiscal year-end for fiscal year 2024 were **$512,163 million** [S2].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1918,12 +1988,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
+      "citation_count": 1,
       "unique_citations": 1,
       "valid_ids": [
         2
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1940,14 +2011,14 @@
     ],
     "source_count": 7,
     "automated_pass": true,
-    "latency_seconds": 1.955,
+    "latency_seconds": 2.081,
     "error": null
   },
   {
     "id": "NVDA-2024-gross_profit",
     "split": "expanded_evaluation",
     "expected_value": 44301,
-    "answer": "Based on NVIDIA's Consolidated Statements of Income for fiscal year 2024 (Year Ended Jan 28, 2024), the reported consolidated gross profit was **$44,301 million** [S2]. \n\n### Calculation and Verification\n* **Reported Gross Profit:** $44,301 million [S2]\n* **Revenue:** $60,922 million [S2]\n* **Cost of Revenue:** $16,621 million [S2]\n\n**Calculation Check (Revenue minus Cost of Revenue):**\n$60,922 million - $16,621 million = $44,301 million\n\nThe calculated figure matches the reported consolidated gross profit of $44,301 million [S2].",
+    "answer": "Based on NVIDIA's Consolidated Statements of Income from its fiscal year 2024 filing, NVIDIA's reported consolidated gross profit for the fiscal year ended January 28, 2024, was **$44,301 million** [S2].\n\n### Calculation Verification (Gross Profit = Revenue - Cost of Revenue)\n* **Revenue (Year Ended Jan 28, 2024):** $60,922 million [S2]\n* **Cost of Revenue (Year Ended Jan 28, 2024):** $16,621 million [S2]\n* **Calculated Gross Profit:** $60,922 - $16,621 = $44,301 million",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1956,12 +2027,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 5,
+      "citation_count": 3,
       "unique_citations": 1,
       "valid_ids": [
         2
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -1978,14 +2050,14 @@
     ],
     "source_count": 20,
     "automated_pass": true,
-    "latency_seconds": 2.149,
+    "latency_seconds": 2.21,
     "error": null
   },
   {
     "id": "NVDA-2024-operating_income",
     "split": "expanded_evaluation",
     "expected_value": 32972,
-    "answer": "Based on NVIDIA's Consolidated Statements of Income in the fiscal year 2024 filing, NVIDIA's reported consolidated operating income for fiscal year 2024 (Year Ended Jan 28, 2024) was **$32,972 million** [S2, S3].\n\n**Reported Figure Summary:**\n* **Company:** NVIDIA\n* **Fiscal Year:** 2024 (Year Ended January 28, 2024)\n* **Consolidated Operating Income:** $32,972 million [S3]",
+    "answer": "NVIDIA's consolidated operating income for fiscal year 2024 (reported for the year ended January 28, 2024) was **$32,972 million** [S3, S10].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -1994,13 +2066,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 3,
+      "citation_count": 2,
       "unique_citations": 2,
       "valid_ids": [
-        2,
-        3
+        3,
+        10
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -2013,18 +2086,27 @@
           32972
         ],
         "text": "Research and development                                                                8,675               7,339               5,268\n        Sales, general and administrative                                                           2,654               2,440               2,166\n        Acquisition termination cost                                  \u2014               1,353         \u2014\n           Total operating expenses                                                                11,329              11,132               7,434\n  Operating income                                                                            32,972               4,224             10,041\n        Interest income                                                                     866               267                29\n        Interest expense                                                                                (257)                (262)                (236)\n        Other, net                                                                          237                   (48)              107"
+      },
+      {
+        "source_id": 10,
+        "page": 78,
+        "chunk_id": "NVDA-2024-p78-c3",
+        "matched_values": [
+          32972
+        ],
+        "text": "Compute &\n                                                        Networking           Graphics                All Other           Consolidated\n\n                                                                                                                         (In millions)\nYear Ended Jan 28, 2024:\nRevenue                                           $            47,405  $            13,517  $        \u2014  $            60,922\nOperating income (loss)                               $            32,016  $             5,846  $              (4,890)  $            32,972\n\n\nYear Ended Jan 29, 2023:\nRevenue                                           $            15,068  $            11,906  $        \u2014  $            26,974\nOperating income (loss)                               $             5,083  $             4,552  $              (5,411)  $              4,224"
       }
     ],
     "source_count": 14,
     "automated_pass": true,
-    "latency_seconds": 2.127,
+    "latency_seconds": 1.978,
     "error": null
   },
   {
     "id": "NVDA-2024-operating_cash_flow",
     "split": "expanded_evaluation",
     "expected_value": 28090,
-    "answer": "Based on NVIDIA's Consolidated Statements of Cash Flows for fiscal year 2024 (Year Ended Jan 28, 2024), NVIDIA's net cash provided by operating activities (operating cash flow) was **$28,090 million** [S2, S5].",
+    "answer": "Based on NVIDIA's Consolidated Statements of Cash Flows from its 2024 Form 10-K, NVIDIA's net cash provided by operating activities (operating cash flow) for fiscal year 2024 was **$28,090 million** [S2, S5].\n\n### Summary of Operating Cash Flow (Fiscal Year 2024)\n* **Reported Operating Cash Flow:** $28,090 million [S2, S5]\n* **Filing Period:** Fiscal Year ended January 28, 2024 [S5]",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -2033,13 +2115,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 2,
+      "citation_count": 5,
       "unique_citations": 2,
       "valid_ids": [
         2,
         5
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -2056,14 +2139,14 @@
     ],
     "source_count": 11,
     "automated_pass": true,
-    "latency_seconds": 1.938,
+    "latency_seconds": 2.295,
     "error": null
   },
   {
     "id": "NVDA-2024-total_assets",
     "split": "expanded_evaluation",
     "expected_value": 65728,
-    "answer": "Based on NVIDIA's Form 10-K filing for fiscal year 2024 (with the fiscal year ended January 28, 2024), NVIDIA's reported total assets were **$65,728 million** [S3, S4].\n\n### Summary Table\n\n| Company | Filing Fiscal Year | Fiscal Year-End Date | Total Assets (In millions) |\n| :--- | :--- | :--- | :--- |\n| NVIDIA (NVDA) | 2024 | January 28, 2024 | $65,728 [S3, S4] |",
+    "answer": "Based on NVIDIA's fiscal year 2024 SEC filing, NVIDIA's total assets at the fiscal year-end for fiscal year 2024 (as of January 28, 2024) were **$65,728 million** [S4].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -2072,13 +2155,13 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 4,
-      "unique_citations": 2,
+      "citation_count": 1,
+      "unique_citations": 1,
       "valid_ids": [
-        3,
         4
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -2095,14 +2178,14 @@
     ],
     "source_count": 8,
     "automated_pass": true,
-    "latency_seconds": 2.205,
+    "latency_seconds": 2.107,
     "error": null
   },
   {
     "id": "META-2024-gross_profit",
     "split": "expanded_evaluation",
     "expected_value": 134340,
-    "answer": "Based on the financial evidence provided for Meta (fiscal year 2024), gross profit is calculated as total revenue minus cost of revenue [S5, S8]. \n\n### Financial Operands (in USD millions) for Fiscal Year 2024:\n* **Total Revenue:** $164,501 [S5]\n* **Cost of Revenue:** $30,161 [S8]\n\n### Calculation:\nCalculated Gross Profit = Total Revenue - Cost of Revenue  \nCalculated Gross Profit = 164,501 - 30,161 = 134,340\n\n### Summary Table\n\n| Company | Fiscal Year | Total Revenue (in millions) | Cost of Revenue (in millions) | Calculated Gross Profit (in millions) |\n| :--- | :--- | :--- | :--- | :--- |\n| Meta | 2024 | $164,501 [S5] | $30,161 [S8] | $134,340 |\n\n**Answer:** Meta's calculated consolidated gross profit for fiscal year 2024 was **$134,340 million** ($134.34 billion).",
+    "answer": "Based on the supplied financial evidence, Meta's consolidated gross profit for fiscal year 2024 is not directly reported as a single line item in the filing. However, following the instruction that gross profit may be calculated as revenue minus cost of revenue using operands from the same company, fiscal year, and units [User Question], we can calculate it using Total Revenue and Cost of Revenue.\n\n### Operands for Fiscal Year 2024 (in millions):\n* **Total Revenue:** $164,501 [S5, S11]\n* **Cost of Revenue:** $30,161 [S8]\n\n### Calculation:\n* Calculated Gross Profit = Total Revenue - Cost of Revenue [User Question]\n* Calculated Gross Profit = 164,501 - 30,161 = $134,340 million [S5, S8, S11]\n\n### Summary Table\n\n| Metric | 2024 (in USD millions) | Evidence Citations |\n| :--- | :--- | :--- |\n| **Total Revenue** | $164,501 | [S5], [S11] |\n| **Cost of Revenue** | $30,161 | [S8] |\n| **Calculated Gross Profit** | $134,340 | [S5], [S8], [S11] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -2112,13 +2195,15 @@
     "missing_cited_values": [],
     "reference_type": "calculated",
     "citation_report": {
-      "citation_count": 6,
-      "unique_citations": 2,
+      "citation_count": 12,
+      "unique_citations": 3,
       "valid_ids": [
         5,
-        8
+        8,
+        11
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -2140,18 +2225,27 @@
           30161
         ],
         "text": "(in millions, except percentages)\n\n Cost of revenue                       $    30,161    $    25,959    $    25,249          16 %         3 %\n Percentage of revenue                          18 %         19 %         22 %\n\n      Cost of revenue in 2024 increased $4.20 billion, or 16%, compared to 2023. The increase was primarily due to higher\noperational expenses related to our data centers and technical infrastructure, mostly from higher depreciation expense.\n\n      See Note 7 \u2014 Property and Equipment in the notes to the consolidated financial statements included in Part II, Item 8,\n\"Financial Statements and Supplementary Data\" of this Annual Report on Form 10-K for additional information regarding\ndepreciation expense.\n\nResearch and development\n\n                                                       Year Ended December 31,\n\n                                                                                                  2024 vs 2023     2023 vs 2022\n                                                  2024             2023             2022     % change   % change"
+      },
+      {
+        "source_id": 11,
+        "page": 102,
+        "chunk_id": "META-2024-p102-c0",
+        "matched_values": [
+          164501
+        ],
+        "text": "Note 2. Revenue\n\n     Revenue disaggregated by revenue source and by segment consists of the following (in millions):\n\n\n                                                                                    Year Ended December 31,\n\n                                                                                 2024             2023             2022\n   Advertising                                                 $     160,633  $     131,948  $     113,642\n   Other revenue                                                            1,722          1,058           808\n Family of Apps                                                         162,355        133,006        114,450\n Reality Labs                                                                2,146          1,896          2,159\n     Total revenue                                              $     164,501  $     134,902  $     116,609\n\n     Revenue disaggregated by geography, based on the addresses of our customers, consists of the following (in millions):\n\n\n                                                                                    Year Ended December 31,"
       }
     ],
     "source_count": 23,
     "automated_pass": true,
-    "latency_seconds": 2.672,
+    "latency_seconds": 2.812,
     "error": null
   },
   {
     "id": "META-2024-operating_income",
     "split": "expanded_evaluation",
     "expected_value": 69380,
-    "answer": "Based on Meta's 2024 SEC filing (Form 10-K for the fiscal year ended December 31, 2024), Meta's consolidated income from operations (operating income) for fiscal year 2024 was **$69,380 million** [S3, S8].\n\n### Summary Table\n\n| Company | Fiscal Year | Reported Income from Operations (USD Millions) | Evidence Citation |\n| :--- | :--- | :--- | :--- |\n| Meta | 2024 | $69,380 | [S3], [S8] |",
+    "answer": "Based on Meta's 2024 filing, the reported consolidated income from operations (operating income) for fiscal year 2024 was **$69,380 million** [S3, S8].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -2160,13 +2254,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 4,
+      "citation_count": 2,
       "unique_citations": 2,
       "valid_ids": [
         3,
         8
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -2192,14 +2287,14 @@
     ],
     "source_count": 11,
     "automated_pass": true,
-    "latency_seconds": 2.61,
+    "latency_seconds": 1.962,
     "error": null
   },
   {
     "id": "META-2024-operating_cash_flow",
     "split": "expanded_evaluation",
     "expected_value": 91328,
-    "answer": "Based on Meta's 2024 filing, the net cash provided by operating activities (operating cash flow) for fiscal year 2024 was **$91,328 million** [S2, S6, S10].\n\n| Company | Fiscal Year | Net Cash Provided by Operating Activities (in USD millions) |\n| :--- | :--- | :--- |\n| Meta | 2024 | $91,328 [S2, S6, S10] |",
+    "answer": "Based on Meta's 2024 filing, the net cash provided by operating activities (operating cash flow) for fiscal year 2024 was **$91,328 million** (or $91.328 billion) [S2], [S6].\n\n### Summary Table\n\n| Company | Fiscal Year | Net Cash Provided by Operating Activities (in USD millions) |\n| :--- | :--- | :--- |\n| Meta | 2024 | $91,328 [S2], [S6] |",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -2208,14 +2303,14 @@
     "missing_cited_values": [],
     "reference_type": "reported",
     "citation_report": {
-      "citation_count": 6,
-      "unique_citations": 3,
+      "citation_count": 4,
+      "unique_citations": 2,
       "valid_ids": [
         2,
-        6,
-        10
+        6
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -2237,27 +2332,18 @@
           91328
         ],
         "text": "Management compensates for the inherent limitations associated with using the FCF measure through disclosure of\nsuch limitations, presentation of our financial statements in accordance with GAAP, and reconciliation of FCF to the most\ndirectly comparable GAAP measure, net cash provided by operating activities, as presented below.\n\n     The following is a reconciliation of FCF to the most comparable GAAP measure, net cash provided by operating\nactivities (in millions):\n\n                                                                                     Year Ended December 31,\n\n                                                                                 2024             2023             2022\n Net cash provided by operating activities                           $      91,328  $      71,113  $      50,475\n   Purchases of property and equipment                                        (37,256)        (27,045)        (31,186)\n   Principal payments on finance leases                                          (1,969)          (1,058)           (850)\n     Free cash flow                                             $      52,103  $      43,010  $      18,439"
-      },
-      {
-        "source_id": 10,
-        "page": 92,
-        "chunk_id": "META-2024-p92-c2",
-        "matched_values": [
-          91328
-        ],
-        "text": "Accounts receivable                                                        (1,485)          (2,399)          231\n    Prepaid expenses and other current assets                                    (698)          559           162\n    Other assets                                                               (270)             (80)           (106)\n    Accounts payable                                                   373            51           210\n    Accrued expenses and other current liabilities                             323          5,081          4,300\n    Other liabilities                                                         2,805           624           886\n     Net cash provided by operating activities                            91,328         71,113         50,475\nCash flows from investing activities\n  Purchases of property and equipment                                        (37,256)        (27,045)        (31,186)\n  Purchases of marketable securities                                          (25,542)          (2,982)          (9,626)\n  Sales and maturities of marketable securities                               15,789          6,184         13,158"
       }
     ],
     "source_count": 12,
     "automated_pass": true,
-    "latency_seconds": 2.336,
+    "latency_seconds": 2.393,
     "error": null
   },
   {
     "id": "META-2024-total_assets",
     "split": "expanded_evaluation",
     "expected_value": 276054,
-    "answer": "Based on Meta's 2024 Form 10-K filing, Meta's total assets at fiscal year-end for fiscal year 2024 were **$276,054 million** [S2].",
+    "answer": "Based on Meta's 2024 filing (fiscal year 2024), Meta's total assets at fiscal year-end for December 31, 2024, was **$276,054 million** [S2].",
     "value_found": true,
     "citation_number_match": true,
     "required_values": [
@@ -2272,6 +2358,7 @@
         2
       ],
       "invalid_ids": [],
+      "malformed_citations": [],
       "has_citations": true,
       "all_citations_valid": true
     },
@@ -2288,7 +2375,7 @@
     ],
     "source_count": 8,
     "automated_pass": true,
-    "latency_seconds": 2.213,
+    "latency_seconds": 2.197,
     "error": null
   }
 ]

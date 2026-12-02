@@ -1,4 +1,4 @@
-﻿# Financial RAG Engine
+# Financial RAG Engine - V2.1
 
 A domain-specific Retrieval-Augmented Generation (RAG)
 system for researching and comparing financial information
@@ -18,7 +18,7 @@ page-level source citations.
 - Persistent FAISS vector index
 - Streamlit research interface
 - FastAPI REST backend
-- 35 passing automated tests
+- 72 passing automated tests
 - Reproducible evaluation scripts
 
 ## Supported Companies
@@ -117,62 +117,66 @@ available evidence.
 
 ## Evaluation
 
-The retrieval benchmark contains 30 numerical questions
-covering annual revenue and net income.
+The V2.1 benchmark contains 50 financial questions covering
+revenue, net income, gross profit, operating income,
+operating cash flow and total assets.
 
-| Retrieval Method | Numerical Hit@5 | MRR@5 |
-|---|---:|---:|
-| Dense retrieval + reranking | 70% | 0.574 |
-| Hybrid retrieval + reranking | 70% | 0.576 |
-| Financial table-aware retrieval | 100% | 0.944 |
+| Retrieval Method | Numerical Hit@5 | MRR@5 | Mean Latency |
+|---|---:|---:|---:|
+| Dense retrieval + reranking | 46% | 0.342 | 0.392 s |
+| Hybrid retrieval + reranking | 48% | 0.334 | 0.759 s |
+| Financial table-aware retrieval | 100% | 0.900 | 0.765 s |
 
-Mean retrieval latency across two benchmark runs:
-
-| Method | Latency |
-|---|---:|
-| Dense baseline | 0.385 s |
-| Hybrid retrieval | 0.761 s |
-| Financial table-aware retrieval | 0.781 s |
-
-The financial table-aware approach improved numerical
-Hit@5 by 30 percentage points over the dense baseline.
+Financial table-aware retrieval improved numerical Hit@5
+by 52 percentage points over hybrid retrieval on this
+benchmark.
 
 ### End-to-End Evaluation
 
-The initial generation benchmark achieved:
+Final V2.1 release-candidate results:
 
-- Automated passes: 28/30 (93.3%)
-- Generated responses: 29/30
-- API failures: 1
-- Mean recorded latency: approximately 3.45 seconds
+| Evaluation Split | Automated Passes | Mean Latency |
+|---|---:|---:|
+| Development | 17/17 | 2.38 s |
+| Additional evaluation | 13/13 | 3.23 s |
+| Expanded evaluation | 20/20 | 2.26 s |
+| Overall | 50/50 | 2.55 s |
 
-Two unsuccessful cases were investigated:
+- Zero terminal API errors.
+- Successful recovery from transient API failures.
+- All required numerical operands checked for calculated metrics.
+- Citation identifiers validated against retrieved evidence.
 
-1. Missing interpretation of financial table headings
-   split across PDF pages.
-2. API rate-limit and fallback failure.
+### Reliability and Qualitative Testing
 
-Both questions subsequently returned correct numerical
-answers in targeted retests after reliability and context
-handling improvements.
+Eight targeted questions tested unsupported requests,
+false premises, prompt injection and financial reasoning.
 
-The original benchmark results are preserved.
+Two initial reasoning issues involving arithmetic and
+false precision were addressed through stronger generation
+instructions and targeted retests.
+
+Citation validation supports individual identifiers,
+grouped citations and citation ranges.
 
 ### Evaluation Limitations
 
-- Numerical retrieval success measures expected-value
-  presence, not complete semantic relevance.
-- The benchmark contains development questions.
-- The additional evaluation subset is not an independent
-  external benchmark.
-- Citation validation checks reference identifiers, not
-  complete factual entailment.
-- The original benchmarks predate the final context
-  expansion and retry implementation.
-- A complete post-fix generation benchmark has not yet
-  been performed.
-- Qualitative financial research accuracy has not been
-  comprehensively evaluated.
+- Numerical matching does not establish semantic correctness.
+- The benchmark includes development questions and is not
+  an independent external evaluation.
+- Reference values have been checked for numerical presence;
+  complete semantic verification remains unfinished.
+- Citation validation checks identifiers, not factual entailment.
+- LLM-generated arithmetic is not independently verified
+  by a deterministic calculation engine.
+- Calculations using rounded financial disclosures are estimates.
+- Retrieval benchmarks use a five-result evidence budget,
+  while the application may retrieve additional context.
+- Latency depends on hardware, API availability and caching.
+- Results do not guarantee hallucination-free operation.
+
+Historical benchmark results and evaluation scripts are
+retained in the evaluation directory.
 
 ## Installation
 
@@ -313,8 +317,11 @@ python -m pytest tests -v
 | Core functionality | 11 |
 | API endpoints | 11 |
 | Context expansion | 7 |
-| Generator reliability | 6 |
-| Total | 35 |
+| Generator reliability | 8 |
+| Query enrichment | 5 |
+| Financial retrieval improvements | 20 |
+| Citation validation | 10 |
+| Total | 72 |
 
 API and generator tests use mocked dependencies and
 do not require live Gemini requests.
@@ -356,6 +363,7 @@ financial-rag/
 |   |-- context.py
 |   |-- generator.py
 |   |-- validation.py
+|   |-- query.py
 |   |-- pipeline.py
 |   +-- pipeline_baseline.py
 |-- evaluation/
@@ -381,6 +389,11 @@ financial-rag/
 - V2: Multi-company retrieval, hybrid search, financial
   table retrieval, persistent indexing, context expansion,
   REST API, automated testing and evaluation.
+
+- V2.1: Expanded financial metric retrieval, shared query
+  enrichment, reranking ablation, faster model failover,
+  improved citation validation, 50-question evaluation
+  and 72 automated tests.
 
 This project is intended for financial document research
 and educational purposes.
