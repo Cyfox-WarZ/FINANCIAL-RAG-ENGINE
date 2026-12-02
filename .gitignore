@@ -6,3 +6,20 @@ venv/
 __pycache__/
 *.pyc
 .pytest_cache/
+storage/
+
+# Downloaded financial filings
+data/**/*.pdf
+
+# Temporary diagnostic scripts
+diagnose_*.py
+inspect_chunks.py
+/test_*.py
+
+# Temporary error logs
+google.genai.errors*.txt
+*.log
+
+# Pytest temporary files
+pytest-cache-files-*/
+evaluation/end_to_end_results.json

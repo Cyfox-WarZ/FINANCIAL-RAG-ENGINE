@@ -1,0 +1,137 @@
+[
+  {
+    "company": "Apple",
+    "ticker": "AAPL",
+    "fiscal_year": 2023,
+    "filename": "APPLE'S SEC FILING/faab4555-c69b-438a-aaf7-e09305f87ca3.pdf",
+    "pages": 80,
+    "size_bytes": 807316,
+    "sha256": "068176ab665682096a79859d73b805c7b2fda05331e503f26d893b582353464e"
+  },
+  {
+    "company": "Apple",
+    "ticker": "AAPL",
+    "fiscal_year": 2024,
+    "filename": "APPLE'S SEC FILING/c87043b9-5d89-4717-9f49-c4f9663d0061.pdf",
+    "pages": 121,
+    "size_bytes": 1093835,
+    "sha256": "ec74758cd767465362c641cf2fd5d8fedd477aed2bf7f62117e67610435dcb88"
+  },
+  {
+    "company": "Apple",
+    "ticker": "AAPL",
+    "fiscal_year": 2025,
+    "filename": "APPLE'S SEC FILING/c24e7a28-5254-4dfa-9447-62aaa3c24bb1.pdf",
+    "pages": 80,
+    "size_bytes": 816938,
+    "sha256": "108590052c3ba5400c63660d787fe7ed4e43868292946d7a7facebe9ab7d1aab"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "fiscal_year": 2023,
+    "filename": "GOOGLE'S SEC FILINGS/goog-10-k-2023-final.pdf",
+    "pages": 97,
+    "size_bytes": 926655,
+    "sha256": "1950a82ce1d443a9c8fc10e051acbed517bf5c0bbbab584be1812f5eb79c06e4"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "fiscal_year": 2024,
+    "filename": "GOOGLE'S SEC FILINGS/goog-10-k-2024.pdf",
+    "pages": 99,
+    "size_bytes": 973387,
+    "sha256": "3a2de615984a4fa9fd382fdb1fb3a40dfd17d21b51486f2e03015214b68454a9"
+  },
+  {
+    "company": "Alphabet",
+    "ticker": "GOOGL",
+    "fiscal_year": 2025,
+    "filename": "GOOGLE'S SEC FILINGS/GOOGL-FY2025.pdf",
+    "pages": 104,
+    "size_bytes": 1262804,
+    "sha256": "090e61ecab8be567475c7d2ebb948c27f9da2f941ab02f6640db13ff7287b9c3"
+  },
+  {
+    "company": "Meta",
+    "ticker": "META",
+    "fiscal_year": 2023,
+    "filename": "META'S SEC FILINGS/Meta-12-31-2023-10K-ARS.pdf",
+    "pages": 136,
+    "size_bytes": 1910865,
+    "sha256": "ad17afa37246768fa5aba235fa42638fca1213345d3010ed36551ed11aa20ca1"
+  },
+  {
+    "company": "Meta",
+    "ticker": "META",
+    "fiscal_year": 2024,
+    "filename": "META'S SEC FILINGS/Meta-12-31-2024-10K-ARS.pdf",
+    "pages": 134,
+    "size_bytes": 1892145,
+    "sha256": "9b81ad9b6ecb9e23b1d810b9cecabcad05e00386d24dd64b4cd44a5bab54a13f"
+  },
+  {
+    "company": "Meta",
+    "ticker": "META",
+    "fiscal_year": 2025,
+    "filename": "META'S SEC FILINGS/b919eb05-86d9-4412-a8ff-308be1afb070.pdf",
+    "pages": 145,
+    "size_bytes": 2383807,
+    "sha256": "457ef30095d64b668da6e00ac2b3f4142f2fa1c201497f46b645491a78cb273f"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "fiscal_year": 2023,
+    "filename": "MICROSOFT'S SEC FILINGS/MSFT_FY23Q4_10K.pdf",
+    "pages": 730,
+    "size_bytes": 1108967,
+    "sha256": "6cdaa2e9710b930ce5f1ddb186753b82e6b1d659734b7d5e5c8fc69b72a2f17c"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "fiscal_year": 2024,
+    "filename": "MICROSOFT'S SEC FILINGS/MSFT_FY24Q4_10K.pdf",
+    "pages": 821,
+    "size_bytes": 1240696,
+    "sha256": "d2634a95701e31734089f6f8f7e080e1fb3ceb44c7a9e7442bd28744d8ec7ab0"
+  },
+  {
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "fiscal_year": 2025,
+    "filename": "MICROSOFT'S SEC FILINGS/MSFT_FY25q4_10K.pdf",
+    "pages": 786,
+    "size_bytes": 1239623,
+    "sha256": "777ed663455c01710aaf9235a74ad5044cc0ade639baeb9bda20889e0994b22f"
+  },
+  {
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "fiscal_year": 2023,
+    "filename": "NVIDIA'S SEC FILING/4e9abe7b-fdc7-4cd2-8487-dc3a99f30e98.pdf",
+    "pages": 169,
+    "size_bytes": 1578179,
+    "sha256": "89981bbfcd91e20498c1060d7efb39022ac8f85e639f2841091695885aa9f8a8"
+  },
+  {
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "fiscal_year": 2024,
+    "filename": "NVIDIA'S SEC FILING/1cbe8fe7-e08a-46e3-8dcc-b429fc06c1a4.pdf",
+    "pages": 96,
+    "size_bytes": 1074533,
+    "sha256": "536f66d7f1c3413abbf643e0a02bd0aab65639116fe630225f3f93529244658b"
+  },
+  {
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "fiscal_year": 2025,
+    "filename": "NVIDIA'S SEC FILING/177440d5-3b32-4185-8cc8-95500a9dc783.pdf",
+    "pages": 130,
+    "size_bytes": 1274715,
+    "sha256": "b67bd67a64488a54886de001c788bc5059a965fc6ef5b4d8b71624951e13df8e"
+  }
+]

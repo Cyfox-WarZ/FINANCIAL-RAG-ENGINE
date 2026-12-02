@@ -58,12 +58,8 @@ def load_database():
 
     # Fallback to sample text if PDF is missing or unreadable
     if not raw_text.strip():
-        raw_text = (
-            "The company's Q3 revenue grew by 15% year-over-year.\n"
-            "The CEO stepped down in November due to health reasons.\n"
-            "We reduced headcount by 500 employees to cut operational costs.\n"
-            "Our primary server farms are located in Virginia."
-        )
+    	st.error("No financial data could be extracted from the PDF.")
+    	st.stop()
 
     # Chunk text into larger overlapping segments to preserve financial tables
     text_splitter = RecursiveCharacterTextSplitter(
@@ -83,10 +79,15 @@ def load_database():
 embed_model, reranker, faiss_index, docs = load_database()
 
 # --- 2. USER INTERFACE ---
-user_query = st.text_input("Ask a question (e.g., 'What was Google Cloud revenue?'):")
+with st.form("search_form"):
+    user_query = st.text_input(
+        "Ask a question (e.g., 'What was Google Cloud revenue?'):"
+    )
+    submitted = st.form_submit_button(
+        "Search", type="primary"
+    )
 
-# --- 3. THE RAG LOGIC ---
-if st.button("Search", type="primary"):
+if submitted:
     if user_query:
         with st.spinner("Executing Two-Stage Retrieval and Analyzing..."):
             # Stage 1: FAISS Search (retrieve top 10 candidates)
@@ -132,7 +133,8 @@ if st.button("Search", type="primary"):
                     )
                 
                 st.success("Analysis Complete!")
-                st.write(f"**Gemini's Answer:** {response.text}")
+                safe_answer = response.text.replace("$", r"\$")
+                st.markdown(f"**Gemini's Answer:** {safe_answer}")
                 
                 with st.expander("🔍 View Behind-the-Scenes (Extracted Excerpts)"):
                     st.write("The Cross-Encoder selected these exact chunks from the PDF:")
