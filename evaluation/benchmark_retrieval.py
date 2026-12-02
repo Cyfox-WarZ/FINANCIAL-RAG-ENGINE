@@ -9,6 +9,7 @@ from rag.vector_store import load_index
 from rag.retriever_baseline import Retriever as BaselineRetriever
 from rag.retriever import Retriever as HybridRetriever
 from rag.financial_tables import retrieve_financial_tables
+from rag.query import enrich_query
 
 
 def matching_rank(results, expected):
@@ -71,16 +72,14 @@ for q in questions:
 
     ticker = q["ticker"]
     year = q["fiscal_year"]
-    query = q["question"]
+    query = enrich_query(
+        q["question"],
+        q["company"],
+        ticker,
+        year
+    )
     metric = q["metric"]
     expected = q["expected_value"]
-
-    if metric == "revenue":
-        query += (
-            " Total annual revenue, total net sales, "
-            "consolidated statements of income "
-            "or statements of operations."
-        )
 
     start = time.perf_counter()
 
@@ -159,7 +158,7 @@ for q in questions:
     )
 
 
-output = Path("evaluation/retrieval_results.csv")
+output = Path("evaluation/retrieval_results_v21_enriched.csv")
 
 with output.open(
     "w",

@@ -1,3 +1,4 @@
+from rag.query import enrich_query
 from rag.embeddings import load_embedding_model
 from rag.vector_store import load_index
 from rag.retriever import Retriever
@@ -37,31 +38,12 @@ class RAGPipeline:
 
     def enrich_query(self, question, ticker, year):
 
-        company = self.companies[ticker]
-
-        query = (
-            f"{question}\n"
-            f"Focus on {company} ({ticker}) "
-            f"for fiscal year {year}."
+        return enrich_query(
+            question,
+            self.companies[ticker],
+            ticker,
+            year
         )
-
-        if "revenue" in question.lower():
-
-            query += (
-                " Total annual revenue, total net sales, "
-                "consolidated statements of income "
-                "or statements of operations."
-            )
-
-        if "risk" in question.lower():
-            query += (
-                " Item 1A Risk Factors. "
-                "Material business risks, competition, "
-                "regulatory risks, operational risks, "
-                "economic risks and cybersecurity."
-            )
-
-        return query
 
     def ask(self, question, tickers, years):
 

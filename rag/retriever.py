@@ -63,7 +63,8 @@ class Retriever:
         ticker=None,
         fiscal_year=None,
         top_k=RETRIEVAL_TOP_K,
-        rerank_k=RERANK_TOP_K
+        rerank_k=RERANK_TOP_K,
+        selection_mode="mixed"
     ):
 
         candidate_k = max(40, top_k)
@@ -165,22 +166,39 @@ class Retriever:
             for idx, score in zip(candidate_ids, scores)
         }
 
-        # Stage 5: Diversified evidence selection
+        # Stage 5: Evidence selection
 
-        cross_encoder_count = max(1, rerank_k - 2)
+        if rerank_k < 1:
+            raise ValueError("rerank_k must be positive.")
 
-        selected = [
-            candidate_ids[int(i)]
-            for i in ranked[:cross_encoder_count]
-        ]
+        if selection_mode == "pure":
 
-        for idx in candidate_ids:
+            selected = [
+                candidate_ids[int(i)]
+                for i in ranked[:rerank_k]
+            ]
 
-            if len(selected) >= rerank_k:
-                break
+        elif selection_mode == "mixed":
 
-            if idx not in selected:
-                selected.append(idx)
+            cross_encoder_count = max(1, rerank_k - 2)
+
+            selected = [
+                candidate_ids[int(i)]
+                for i in ranked[:cross_encoder_count]
+            ]
+
+            for idx in candidate_ids:
+
+                if len(selected) >= rerank_k:
+                    break
+
+                if idx not in selected:
+                    selected.append(idx)
+
+        else:
+            raise ValueError(
+                f"Unknown selection mode: {selection_mode}"
+            )
 
         results = []
 
