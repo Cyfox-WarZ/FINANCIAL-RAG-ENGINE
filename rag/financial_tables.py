@@ -11,30 +11,104 @@ METRIC_PATTERNS = {
 }
 
 
+METRIC_ALIASES = {
+    "revenue": [
+        "revenue", "revenues", "sales",
+        "net sales", "turnover", "top line"
+    ],
+    "net_income": [
+        "net income", "net profit", "net earnings",
+        "net loss", "net margin", "net profit margin",
+        "bottom line"
+    ],
+    "gross_profit": [
+        "gross profit", "gross margin"
+    ],
+    "operating_income": [
+        "operating income", "operating profit",
+        "operating margin", "operating loss",
+        "income from operations"
+    ],
+    "operating_cash_flow": [
+        "operating cash flow",
+        "cash from operations",
+        "cash flow from operations",
+        "cash from operating activities",
+        "cash provided by operating activities",
+        "cash generated from operations"
+    ],
+    "total_assets": [
+        "total assets", "total asset value"
+    ]
+}
+
+
 def detect_metrics(question):
 
     question = question.lower()
     metrics = []
 
-    aliases = {
-        "revenue": ["revenue", "sales", "turnover"],
-        "net_income": ["net income", "net profit", "net earnings"],
-        "gross_profit": ["gross profit", "gross margin"],
-        "operating_income": ["operating income", "operating profit", "operating margin"],
-        "operating_cash_flow": ["operating cash flow", "cash from operations"],
-        "total_assets": ["total assets"]
-    }
+    for metric, terms in METRIC_ALIASES.items():
 
-    for metric, terms in aliases.items():
-
-        if any(term in question for term in terms):
+        if any(
+            re.search(
+                r"\b" + re.escape(term) + r"\b",
+                question
+            )
+            for term in terms
+        ):
             metrics.append(metric)
 
-    if "margin" in question:
-        if "revenue" not in metrics:
-            metrics.append("revenue")
+    margin_patterns = {
+        "gross_profit": r"\bgross\s+(?:profit\s+)?margin\b",
+        "net_income": r"\bnet\s+(?:profit\s+)?margin\b",
+        "operating_income": r"\boperating\s+(?:profit\s+)?margin\b"
+    }
+
+    for metric, pattern in margin_patterns.items():
+
+        if re.search(pattern, question):
+
+            if metric not in metrics:
+                metrics.append(metric)
+
+            if "revenue" not in metrics:
+                metrics.append("revenue")
 
     return metrics
+
+
+FINANCIAL_NUMBER_PATTERN = re.compile(
+    r"(?<![\w.,])"
+    r"\(?[-+]?\s*\$?\s*"
+    r"(?:\d{1,3}(?:,\d{3})+|\d+)"
+    r"(?:\.\d+)?"
+    r"\s*%?\)?"
+    r"(?![\w.,])"
+)
+
+NUMERIC_ROW_PATTERN = re.compile(
+    r"[\d,.$%()\s+\-\u2212\u2013\u2014]+"
+)
+
+
+def extract_financial_numbers(text):
+
+    numbers = []
+
+    for match in FINANCIAL_NUMBER_PATTERN.finditer(text):
+
+        value = match.group().strip()
+
+        normalized = value.replace(",", "")
+
+        # Exclude bare calendar/fiscal years.
+        if re.fullmatch(r"(?:19|20)\d{2}", normalized):
+            continue
+
+        numbers.append(value)
+
+    return numbers
 
 
 def financial_score(text, metric):
@@ -48,35 +122,37 @@ def financial_score(text, metric):
     ]
 
     score = 0
+    metric_found = False
 
     for i, line in enumerate(lines):
 
-        if not re.match(pattern, line, re.I):
+        match = re.match(pattern, line, re.I)
+
+        if not match:
             continue
 
+        metric_found = True
         score += 3
 
         if line.lower().startswith("total"):
             score += 4
 
-        numbers = re.findall(
-            r"\b\d{1,3}(?:,\d{3})+\b",
-            line
-        )
+        tail = line[match.end():].strip()
+
+        numbers = []
+
+        if tail and NUMERIC_ROW_PATTERN.fullmatch(tail):
+            numbers.extend(
+                extract_financial_numbers(tail)
+            )
 
         for following in lines[i+1:i+10]:
 
-            if not re.fullmatch(
-                r"[\d,.$%()\s-]+",
-                following
-            ):
+            if not NUMERIC_ROW_PATTERN.fullmatch(following):
                 break
 
             numbers.extend(
-                re.findall(
-                    r"\b\d{1,3}(?:,\d{3})+\b",
-                    following
-                )
+                extract_financial_numbers(following)
             )
 
         if len(numbers) >= 2:
@@ -84,6 +160,9 @@ def financial_score(text, metric):
 
         if len(numbers) >= 3:
             score += 3
+
+    if not metric_found:
+        return 0
 
     if re.search(r"in millions", text, re.I):
         score += 2
