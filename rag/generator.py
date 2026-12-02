@@ -72,15 +72,21 @@ USER QUESTION:
 Provide a concise, accurate and cited answer.
 """
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+        api_key=api_key,
+        http_options={
+            "timeout": 20000,
+            "retry_options": {"attempts": 1}
+        }
+    )
 
     logger = logging.getLogger(__name__)
     last_error = None
 
     try:
-        for model in [PRIMARY_LLM, FALLBACK_LLM]:
+        for round_num in range(2):
 
-            for attempt in range(3):
+            for model in [PRIMARY_LLM, FALLBACK_LLM]:
 
                 try:
                     response = client.models.generate_content(
@@ -89,9 +95,10 @@ Provide a concise, accurate and cited answer.
                     )
 
                     if not response.text:
-                        raise RuntimeError(
+                        last_error = RuntimeError(
                             "Gemini returned an empty answer."
                         )
+                        continue
 
                     return response.text
 
@@ -105,21 +112,14 @@ Provide a concise, accurate and cited answer.
                     last_error = error
 
                     logger.warning(
-                        "Gemini transient error: model=%s code=%s attempt=%s",
+                        "Gemini transient error: model=%s code=%s round=%s",
                         model,
                         code,
-                        attempt + 1
+                        round_num + 1
                     )
 
-                    if attempt < 2:
-
-                        delay = (
-                            30 * (attempt + 1)
-                            if code == 429
-                            else 2 ** (attempt + 1)
-                        )
-
-                        time.sleep(delay)
+            if round_num == 0:
+                time.sleep(5)
 
         raise RuntimeError(
             "Gemini is temporarily unavailable after retries."

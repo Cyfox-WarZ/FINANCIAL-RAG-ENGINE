@@ -175,6 +175,39 @@ if "research_result" in st.session_state:
 
     st.markdown(safe_answer)
 
+    report = result.get("citation_report", {})
+
+    if not report.get("has_citations"):
+        st.caption("No source citations in this response.")
+
+    elif report.get("all_citations_valid"):
+        cited = ", ".join(
+            f"[S{i}]" for i in report["valid_ids"]
+        )
+        st.caption(f"Citation IDs validated: {cited}")
+
+    else:
+        st.warning(
+            f"Invalid citation IDs: "
+            f"{report['invalid_ids']}"
+        )
+
+    st.caption(
+        "Citation validation checks source identifiers, "
+        "not factual accuracy."
+    )
+
+    metrics = result.get("detected_metrics", [])
+
+    if metrics:
+        st.caption(
+            "Detected financial metrics: "
+            + ", ".join(
+                metric.replace("_", " ")
+                for metric in metrics
+            )
+        )
+
     st.divider()
 
     st.subheader("Supporting Evidence")
@@ -206,13 +239,24 @@ if "research_result" in st.session_state:
                     f"Financial table score: "
                     f"{source['financial_score']}"
                 )
-            else:
+            elif source.get("retrieval_method") == "page_context":
+                st.caption(
+                    "Neighboring-page context"
+                )
+
+            elif (
+                "similarity_score" in source
+                and "rerank_score" in source
+            ):
                 st.caption(
                     f"Similarity: "
                     f"{source['similarity_score']:.4f} | "
                     f"Rerank score: "
                     f"{source['rerank_score']:.4f}"
                 )
+
+            else:
+                st.caption("Additional supporting evidence")
 
 
 st.divider()

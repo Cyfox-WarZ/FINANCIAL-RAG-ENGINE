@@ -76,7 +76,11 @@ def test_rate_limit_retry(mock_generator):
 
     assert result == "Recovered answer"
     assert client.models.generate_content.call_count == 2
-    sleep.assert_called_once_with(30)
+    sleep.assert_not_called()
+
+    calls = client.models.generate_content.call_args_list
+    assert calls[0].kwargs["model"] == generator.PRIMARY_LLM
+    assert calls[1].kwargs["model"] == generator.FALLBACK_LLM
 
 
 def test_fallback_model(mock_generator):
@@ -136,7 +140,8 @@ def test_all_retries_exhausted(mock_generator):
             "Test question", evidence
         )
 
-    assert client.models.generate_content.call_count == 6
+    assert client.models.generate_content.call_count == 4
+    sleep.assert_called_once_with(5)
     client.close.assert_called_once()
 
 
@@ -147,3 +152,50 @@ def test_empty_evidence():
     )
 
     assert "Insufficient evidence" in result
+
+
+def test_immediate_fallback_on_503(mock_generator):
+
+    client, sleep, evidence = mock_generator
+
+    client.models.generate_content.side_effect = [
+        FakeAPIError(503),
+        SimpleNamespace(text="Fallback recovered")
+    ]
+
+    result = generator.generate_answer(
+        "Test question", evidence
+    )
+
+    assert result == "Fallback recovered"
+
+    calls = client.models.generate_content.call_args_list
+
+    assert len(calls) == 2
+    assert calls[1].kwargs["model"] == generator.FALLBACK_LLM
+
+    sleep.assert_not_called()
+
+
+def test_recovery_after_both_models_fail(mock_generator):
+
+    client, sleep, evidence = mock_generator
+
+    client.models.generate_content.side_effect = [
+        FakeAPIError(429),
+        FakeAPIError(503),
+        SimpleNamespace(text="Recovered on second round")
+    ]
+
+    result = generator.generate_answer(
+        "Test question", evidence
+    )
+
+    assert result == "Recovered on second round"
+
+    sleep.assert_called_once_with(5)
+
+    calls = client.models.generate_content.call_args_list
+
+    assert len(calls) == 3
+    assert calls[2].kwargs["model"] == generator.PRIMARY_LLM
