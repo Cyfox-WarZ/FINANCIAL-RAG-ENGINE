@@ -2,7 +2,7 @@ import re
 
 
 METRIC_PATTERNS = {
-    "revenue": r"^(total\s+revenue|revenue|total\s+net\s+sales|net\s+sales)\b",
+    "revenue": r"^(total\s+revenues?|revenues?|total\s+net\s+sales|net\s+sales)\b",
     "net_income": r"^(net\s+income|net\s+earnings|net\s+profit)\b",
     "gross_profit": r"^(gross\s+profit|gross\s+margin)\b",
     "operating_income": r"^(income\s+from\s+operations|operating\s+income|operating\s+profit)\b",

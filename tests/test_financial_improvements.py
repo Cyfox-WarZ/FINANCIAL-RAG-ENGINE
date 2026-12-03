@@ -82,3 +82,8 @@ def test_background_keywords_without_metric():
 def test_prose_not_numeric_table():
     text = "Revenue increased in 2024 by 15% to 245,122."
     assert financial_score(text, "revenue") < 9
+
+
+def test_plural_revenue_statement():
+    text = "Total revenues $ 307,394 $ 350,018"
+    assert financial_score(text, "revenue") >= 17
