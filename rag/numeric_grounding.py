@@ -1,5 +1,5 @@
-﻿import re
-from decimal import Decimal
+import re
+from decimal import Decimal, ROUND_HALF_UP
 
 SCALES = {
     "thousand": Decimal("1000"),
@@ -16,7 +16,7 @@ NUMBER = re.compile(
     r"(?P<value>\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
     r"\s*(?P<unit>thousands?|millions?|billions?|trillions?|%)?"
     r"(?P<close>\))?"
-    r"(?![\w,])",
+    r"(?!\w)",
     re.IGNORECASE,
 )
 
@@ -74,18 +74,75 @@ def extract_numbers(text, default_unit=None):
             "raw": match.group(0).strip(),
             "value": value,
             "kind": kind,
+            "precision": (
+                SCALES[unit].scaleb(
+                    Decimal(match.group("value").replace(",", ""))
+                    .as_tuple().exponent
+                )
+                if unit in SCALES
+                and match.group("unit")
+                and "." in match.group("value")
+                else None
+            ),
         }
 
 
-def evidence_numbers(document):
-    text = document.get("text", "")
+
+PRIMARY_HEADER = re.compile(
+    r"\(\s*(?:dollars\s+)?in\s+"
+    r"(thousands?|millions?|billions?|trillions?)"
+    r"\s*(?:,\s*except|\))",
+    re.IGNORECASE,
+)
+
+
+def get_default_unit(text):
+    primary = {
+        m.lower().rstrip("s")
+        for m in PRIMARY_HEADER.findall(text)
+    }
+
+    if len(primary) == 1:
+        return next(iter(primary))
+
+    if len(primary) > 1:
+        return None
 
     headers = {
         m.lower().rstrip("s")
         for m in UNIT_HEADER.findall(text)
     }
 
-    default_unit = next(iter(headers)) if len(headers) == 1 else None
+    return next(iter(headers)) if len(headers) == 1 else None
+
+
+def evidence_numbers(document):
+    text = document.get("text", "")
+
+
+    default_unit = get_default_unit(text)
+
+    # Remove pure year-column headings, not monetary
+    # amounts that happen to have four digits.
+    text = re.sub(
+        r"(?m)^\s*(?:(?:19|20)\d{2}[ \t]+)+"
+        r"(?:19|20)\d{2}[ \t]*$",
+        "",
+        text,
+    )
+
+    # Do not apply the monetary scale to per-share
+    # or share-count rows.
+    text = "\n".join(
+        line for line in text.splitlines()
+        if not re.match(
+            r"\s*(?:earnings per share|"
+            r"weighted.average shares|shares outstanding)",
+            line,
+            re.I,
+        )
+    )
+
 
     return {
         (number["kind"], number["value"])
@@ -119,7 +176,35 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
 
             key = (number["kind"], number["value"])
 
-            if key not in supported:
+            matched = key in supported
+
+            precision = number.get("precision")
+
+            if (
+                not matched
+                and precision is not None
+                and re.search(
+                    r"\b(?:approximately|about|roughly|around)\b",
+                    line,
+                    re.I,
+                )
+            ):
+                for kind, value in supported:
+                    if kind != number["kind"]:
+                        continue
+
+                    rounded = (
+                        (value / precision).quantize(
+                            Decimal("1"),
+                            rounding=ROUND_HALF_UP
+                        ) * precision
+                    )
+
+                    if rounded == number["value"]:
+                        matched = True
+                        break
+
+            if not matched:
                 unsupported.append({
                     "number": number["raw"],
                     "normalized_value": str(number["value"]),
