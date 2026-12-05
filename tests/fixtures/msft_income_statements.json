@@ -1,0 +1,575 @@
+{
+  "2023": [
+    {
+      "chunk_id": "MSFT-2023-p173-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 173,
+      "text": "10% decrease in equity market prices\n\n\n\n(705\n)\n\n\nEarnings\n\n\n\n\n\nITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\nINCOME STATEMENTS\n\n(In millions, except per share amounts)"
+    },
+    {
+      "chunk_id": "MSFT-2023-p174-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 174,
+      "text": "Year Ended June 30,\n\n\n2023\n\n\n\n2022\n\n\n\n2021\n\n\n\n\n\nRevenue:"
+    },
+    {
+      "chunk_id": "MSFT-2023-p175-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 175,
+      "text": "Product\n\n$\n64,699\n\n\n\n$\n72,732\n\n\n\n$\n71,074\n\n\nService and other\n\n\n147,216\n\n\n\n125,538"
+    },
+    {
+      "chunk_id": "MSFT-2023-p176-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 176,
+      "text": "97,014\n\n\n\n\n\nTotal revenue\n\n\n211,915\n\n\n\n\n198,270"
+    },
+    {
+      "chunk_id": "MSFT-2023-p177-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 177,
+      "text": "168,088\n\n\n\n\n\nCost of revenue:"
+    },
+    {
+      "chunk_id": "MSFT-2023-p178-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 178,
+      "text": "Product\n\n\n17,804\n\n\n\n\n\n19,064\n\n\n\n\n\n18,219\n\n\nService and other\n\n\n48,059\n\n\n\n43,586\n\n\n\n34,013"
+    },
+    {
+      "chunk_id": "MSFT-2023-p179-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 179,
+      "text": "Total cost of revenue\n\n\n\n65,863\n\n\n\n\n\n62,650\n\n\n\n\n\n52,232"
+    },
+    {
+      "chunk_id": "MSFT-2023-p180-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 180,
+      "text": "Gross margin\n\n\n\n146,052\n\n\n\n\n\n135,620"
+    },
+    {
+      "chunk_id": "MSFT-2023-p181-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 181,
+      "text": "115,856\n\n\nResearch and development\n\n\n\n27,195\n\n\n\n\n\n24,512\n\n\n\n\n\n20,716\n\n\nSales and marketing\n\n\n\n22,759"
+    },
+    {
+      "chunk_id": "MSFT-2023-p182-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 182,
+      "text": "21,825\n\n\n\n\n\n20,117\n\n\nGeneral and administrative\n\n\n\n7,575\n\n\n\n\n\n5,900\n\n\n\n\n\n5,107"
+    },
+    {
+      "chunk_id": "MSFT-2023-p183-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 183,
+      "text": "Operating income\n\n\n\n88,523\n\n\n\n\n\n83,383\n\n\n\n\n\n69,916"
+    },
+    {
+      "chunk_id": "MSFT-2023-p184-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 184,
+      "text": "Other income, net\n\n\n\n788\n\n\n\n\n\n333\n\n\n\n\n1,186"
+    },
+    {
+      "chunk_id": "MSFT-2023-p185-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 185,
+      "text": "Income before income taxes\n\n\n\n89,311\n\n\n\n\n\n83,716\n\n\n\n\n\n71,102\n\n\nProvision for income taxes\n\n\n\n16,950\n\n\n\n\n\n10,978"
+    },
+    {
+      "chunk_id": "MSFT-2023-p186-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 186,
+      "text": "9,831\n\n\n\n\n\nNet income\n\n\n$\n72,361"
+    },
+    {
+      "chunk_id": "MSFT-2023-p187-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 187,
+      "text": "$\n72,738\n\n\n\n$\n61,271\n\n\n\n\n\nEarnings per share:"
+    },
+    {
+      "chunk_id": "MSFT-2023-p188-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 188,
+      "text": "Basic\n\n\n$\n9.72\n\n\n\n$\n9.70\n\n\n\n$"
+    },
+    {
+      "chunk_id": "MSFT-2023-p189-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 189,
+      "text": "8.12\n\n\nDiluted\n\n\n$\n9.68\n\n\n\n$\n9.65\n\n\n\n$\n8.05\n\n\n\n\n\nWeighted average shares outstanding:"
+    },
+    {
+      "chunk_id": "MSFT-2023-p190-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 190,
+      "text": "Basic\n\n\n\n7,446\n\n\n\n\n\n7,496\n\n\n\n\n\n7,547\n\n\nDiluted"
+    },
+    {
+      "chunk_id": "MSFT-2023-p191-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 191,
+      "text": "7,472\n\n\n\n\n\n7,540\n\n\n\n\n\n7,608\n\n\n\n\nRefer to accompanying notes.\n\n\nCOMPREHENSIVE INCOME STATEMENTS\n\n(In millions)"
+    },
+    {
+      "chunk_id": "MSFT-2023-p192-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 192,
+      "text": "Year Ended June 30,\n\n\n2023\n\n\n\n2022\n\n\n\n2021\n\n\n\n\n\nNet income"
+    },
+    {
+      "chunk_id": "MSFT-2023-p193-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2023,
+      "source": "MSFT_FY23Q4_10K.pdf",
+      "page": 193,
+      "text": "$\n72,361\n\n\n\n$\n72,738\n\n\n\n$\n61,271"
+    }
+  ],
+  "2024": [
+    {
+      "chunk_id": "MSFT-2024-p175-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 175,
+      "text": "Equity\n\n\n10% decrease in equity market prices\n\n\n\n(1,078\n)\n\n\nEarnings\n\n\n\n\n\nITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\nINCOME STATEMENTS\n\n(In millions, except per share amounts)"
+    },
+    {
+      "chunk_id": "MSFT-2024-p176-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 176,
+      "text": "Year Ended June 30,\n\n\n2024\n\n\n\n2023\n\n\n\n2022"
+    },
+    {
+      "chunk_id": "MSFT-2024-p177-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 177,
+      "text": "Revenue:\n\n\n\n\n\nProduct\n\n$\n64,773\n\n\n\n$\n64,699\n\n\n\n$\n72,732\n\n\nService and other"
+    },
+    {
+      "chunk_id": "MSFT-2024-p178-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 178,
+      "text": "180,349\n\n\n\n147,216\n\n\n\n125,538\n\n\n\n\n\nTotal revenue\n\n\n245,122"
+    },
+    {
+      "chunk_id": "MSFT-2024-p179-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 179,
+      "text": "211,915\n\n\n\n\n198,270\n\n\n\n\n\nCost of revenue:"
+    },
+    {
+      "chunk_id": "MSFT-2024-p180-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 180,
+      "text": "Product\n\n\n15,272\n\n\n\n\n\n17,804\n\n\n\n\n\n19,064\n\n\nService and other\n\n\n58,842\n\n\n\n48,059"
+    },
+    {
+      "chunk_id": "MSFT-2024-p181-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 181,
+      "text": "43,586\n\n\n\n\n\nTotal cost of revenue\n\n\n\n74,114\n\n\n\n\n\n65,863"
+    },
+    {
+      "chunk_id": "MSFT-2024-p182-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 182,
+      "text": "62,650\n\n\n\n\n\nGross margin\n\n\n\n171,008"
+    },
+    {
+      "chunk_id": "MSFT-2024-p183-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 183,
+      "text": "146,052\n\n\n\n\n\n135,620\n\n\nResearch and development\n\n\n\n29,510\n\n\n\n\n\n27,195\n\n\n\n\n\n24,512\n\n\nSales and marketing"
+    },
+    {
+      "chunk_id": "MSFT-2024-p184-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 184,
+      "text": "24,456\n\n\n\n\n\n22,759\n\n\n\n\n\n21,825\n\n\nGeneral and administrative\n\n\n\n7,609\n\n\n\n\n\n7,575"
+    },
+    {
+      "chunk_id": "MSFT-2024-p185-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 185,
+      "text": "5,900\n\n\n\n\n\nOperating income\n\n\n\n109,433\n\n\n\n\n\n88,523"
+    },
+    {
+      "chunk_id": "MSFT-2024-p186-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 186,
+      "text": "83,383\n\n\nOther income (expense), net\n\n\n\n(1,646\n)\n\n\n\n788\n\n\n\n\n333"
+    },
+    {
+      "chunk_id": "MSFT-2024-p187-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 187,
+      "text": "Income before income taxes\n\n\n\n107,787\n\n\n\n\n\n89,311\n\n\n\n\n\n83,716\n\n\nProvision for income taxes\n\n\n\n19,651"
+    },
+    {
+      "chunk_id": "MSFT-2024-p188-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 188,
+      "text": "16,950\n\n\n\n\n\n10,978\n\n\n\n\n\nNet income"
+    },
+    {
+      "chunk_id": "MSFT-2024-p189-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 189,
+      "text": "$\n88,136\n\n\n\n$\n72,361\n\n\n\n$\n72,738"
+    },
+    {
+      "chunk_id": "MSFT-2024-p190-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 190,
+      "text": "Earnings per share:\n\n\n\n\n\nBasic\n\n\n$\n11.86\n\n\n\n$"
+    },
+    {
+      "chunk_id": "MSFT-2024-p191-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 191,
+      "text": "9.72\n\n\n\n$\n9.70\n\n\nDiluted\n\n\n$\n11.80\n\n\n\n$\n9.68\n\n\n\n$\n9.65\n\n\n\n\n\nWeighted average shares outstanding:"
+    },
+    {
+      "chunk_id": "MSFT-2024-p192-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 192,
+      "text": "Basic\n\n\n\n7,431\n\n\n\n\n\n7,446"
+    },
+    {
+      "chunk_id": "MSFT-2024-p193-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 193,
+      "text": "7,496\n\n\nDiluted\n\n\n\n7,469\n\n\n\n\n\n7,472\n\n\n\n\n\n7,540\n\n\n\n\nRefer to accompanying notes.\n\nCOMPREHENSIVE INCOME STATEMENTS\n\n(In millions)"
+    },
+    {
+      "chunk_id": "MSFT-2024-p194-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 194,
+      "text": "Year Ended June 30,\n\n\n2024\n\n\n\n2023\n\n\n\n2022"
+    },
+    {
+      "chunk_id": "MSFT-2024-p195-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2024,
+      "source": "MSFT_FY24Q4_10K.pdf",
+      "page": 195,
+      "text": "Net income\n\n\n$\n88,136\n\n\n\n$\n72,361\n\n\n\n$\n72,738"
+    }
+  ],
+  "2025": [
+    {
+      "chunk_id": "MSFT-2025-p157-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 157,
+      "text": ")\n\n\nEarnings\n\n\n\n\n\nITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\nINCOME STATEMENTS\n\n(In millions, except per share amounts)"
+    },
+    {
+      "chunk_id": "MSFT-2025-p158-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 158,
+      "text": "Year Ended June 30,\n\n\n2025\n\n\n\n2024\n\n\n\n2023\n\n\n\n\n\nRevenue:"
+    },
+    {
+      "chunk_id": "MSFT-2025-p159-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 159,
+      "text": "Product\n\n$\n63,946\n\n\n\n$\n64,773\n\n\n\n$\n64,699\n\n\nService and other\n\n\n217,778\n\n\n\n180,349\n\n\n\n147,216"
+    },
+    {
+      "chunk_id": "MSFT-2025-p160-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 160,
+      "text": "Total revenue\n\n\n281,724\n\n\n\n\n245,122\n\n\n\n\n211,915"
+    },
+    {
+      "chunk_id": "MSFT-2025-p161-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 161,
+      "text": "Cost of revenue:\n\n\n\n\n\nProduct\n\n\n13,501"
+    },
+    {
+      "chunk_id": "MSFT-2025-p162-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 162,
+      "text": "15,272\n\n\n\n\n\n17,804\n\n\nService and other\n\n\n74,330\n\n\n\n58,842\n\n\n\n48,059"
+    },
+    {
+      "chunk_id": "MSFT-2025-p163-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 163,
+      "text": "Total cost of revenue\n\n\n\n87,831\n\n\n\n\n\n74,114\n\n\n\n\n\n65,863"
+    },
+    {
+      "chunk_id": "MSFT-2025-p164-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 164,
+      "text": "Gross margin\n\n\n\n193,893\n\n\n\n\n\n171,008\n\n\n\n\n\n146,052"
+    },
+    {
+      "chunk_id": "MSFT-2025-p165-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 165,
+      "text": "Research and development\n\n\n\n32,488\n\n\n\n\n\n29,510\n\n\n\n\n\n27,195\n\n\nSales and marketing\n\n\n\n25,654\n\n\n\n\n\n24,456"
+    },
+    {
+      "chunk_id": "MSFT-2025-p166-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 166,
+      "text": "22,759\n\n\nGeneral and administrative\n\n\n\n7,223\n\n\n\n\n\n7,609\n\n\n\n\n\n7,575"
+    },
+    {
+      "chunk_id": "MSFT-2025-p167-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 167,
+      "text": "Operating income\n\n\n\n128,528\n\n\n\n\n\n109,433\n\n\n\n\n\n88,523\n\n\nOther income (expense), net"
+    },
+    {
+      "chunk_id": "MSFT-2025-p168-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 168,
+      "text": "(4,901\n)\n\n\n\n(1,646\n)\n\n\n\n788\n\n\n\n\n\nIncome before income taxes"
+    },
+    {
+      "chunk_id": "MSFT-2025-p169-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 169,
+      "text": "123,627\n\n\n\n\n\n107,787\n\n\n\n\n\n89,311\n\n\nProvision for income taxes\n\n\n\n21,795\n\n\n\n\n\n19,651"
+    },
+    {
+      "chunk_id": "MSFT-2025-p170-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 170,
+      "text": "16,950\n\n\n\n\n\nNet income\n\n\n$\n101,832\n\n\n\n$\n88,136"
+    },
+    {
+      "chunk_id": "MSFT-2025-p171-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 171,
+      "text": "$\n72,361\n\n\n\n\n\nEarnings per share:"
+    },
+    {
+      "chunk_id": "MSFT-2025-p172-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 172,
+      "text": "Basic\n\n\n$\n13.70\n\n\n\n$\n11.86\n\n\n\n$\n9.72"
+    },
+    {
+      "chunk_id": "MSFT-2025-p173-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 173,
+      "text": "Diluted\n\n\n$\n13.64\n\n\n\n$\n11.80\n\n\n\n$\n9.68\n\n\n\n\n\nWeighted average shares outstanding:"
+    },
+    {
+      "chunk_id": "MSFT-2025-p174-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 174,
+      "text": "Basic\n\n\n\n7,433\n\n\n\n\n\n7,431\n\n\n\n\n\n7,446\n\n\nDiluted"
+    },
+    {
+      "chunk_id": "MSFT-2025-p175-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 175,
+      "text": "7,465\n\n\n\n\n\n7,469\n\n\n\n\n\n7,472\n\n\n\n\nRefer to accompanying notes.\n\n\nCOMPREHENSIVE INCOME STATEMENTS\n\n(In millions)"
+    },
+    {
+      "chunk_id": "MSFT-2025-p176-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 176,
+      "text": "Year Ended June 30,\n\n\n2025\n\n\n\n2024\n\n\n\n2023\n\n\n\n\n\nNet income\n\n\n$"
+    },
+    {
+      "chunk_id": "MSFT-2025-p177-c0",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "fiscal_year": 2025,
+      "source": "MSFT_FY25q4_10K.pdf",
+      "page": 177,
+      "text": "101,832\n\n\n\n$\n88,136\n\n\n\n$\n72,361"
+    }
+  ]
+}
