@@ -4,7 +4,7 @@ from rag.vector_store import load_index
 from rag.retriever import Retriever
 from rag.generator import generate_answer
 from rag.context import ContextExpander
-from rag.validation import validate_citations
+from rag.validation import guard_answer
 
 from rag.financial_tables import (
     detect_metrics,
@@ -155,16 +155,16 @@ class RAGPipeline:
             evidence
         )
 
+        answer, citation_report = guard_answer(
+            answer, evidence
+        )
+
         if missing:
 
             answer += (
                 "\n\nMissing retrieval results: "
                 + ", ".join(missing)
             )
-
-        citation_report = validate_citations(
-            answer, evidence
-        )
 
         return {
             "citation_report": citation_report,

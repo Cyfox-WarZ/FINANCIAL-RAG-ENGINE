@@ -1,7 +1,7 @@
 import re
 
 
-def validate_citations(answer, evidence):
+def _validate_citation_ids(answer, evidence):
 
     citation_ids = []
     malformed = []
@@ -60,4 +60,47 @@ def validate_citations(answer, evidence):
         "malformed_citations": malformed,
         "has_citations": bool(citation_ids or malformed),
         "all_citations_valid": not invalid_ids and not malformed
+    }
+
+
+def validate_citations(answer, evidence):
+    from rag.numeric_grounding import validate_numeric_grounding
+
+    report = _validate_citation_ids(answer, evidence)
+
+    report.update(
+        validate_numeric_grounding(
+            answer,
+            evidence,
+            _validate_citation_ids
+        )
+    )
+
+    return report
+
+
+def guard_answer(answer, evidence):
+    report = validate_citations(answer, evidence)
+
+    rejected = (
+        not report["all_citations_valid"]
+        or not report["numeric_grounding_passed"]
+    )
+
+    if rejected:
+        return (
+            "Unable to provide a verified financial answer "
+            "from the retrieved evidence. "
+            "One or more claims failed validation.",
+            {
+                **report,
+                "answer_rejected": True,
+                "has_citations": False,
+                "all_citations_valid": False,
+            }
+        )
+
+    return answer, {
+        **report,
+        "answer_rejected": False,
     }
