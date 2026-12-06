@@ -415,3 +415,22 @@ Numeric grounding is not full semantic verification.
 Citations may cover entire financial statements.
 The latency measurement excludes initialization and HTTP overhead.
 The internal benchmark is not an independent held-out accuracy evaluation.
+
+## v2.3.0 - Correctness improvements
+
+- Metric and fiscal-year-aware numerical grounding.
+- Deterministic values checked against reconstructed evidence.
+- Improved financial context, rounding and date handling.
+- Expanded natural-language metric routing.
+- Balanced evidence allocation across company-year pairs.
+- Improved citation and rejection reporting.
+- Missing-index handling for integration tests.
+- 220 tests passed with the local index available.
+
+### Limitations
+
+Numerical grounding is not comprehensive semantic verification.
+Complex claims, company attribution and growth calculations
+require further validation. Internal retrieval benchmarks do
+not establish general accuracy. Production authentication
+and automated dataset acquisition remain outside this release.
