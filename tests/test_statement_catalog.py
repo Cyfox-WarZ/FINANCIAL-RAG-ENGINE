@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 
 from rag.vector_store import load_index
 from rag.statement_extraction import build_statement_catalog

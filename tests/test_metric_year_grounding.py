@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 from rag.validation import validate_citations
 
 EVIDENCE = [{

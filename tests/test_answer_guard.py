@@ -1,4 +1,4 @@
-﻿from rag.validation import guard_answer
+from rag.validation import guard_answer
 
 
 def test_fabricated_answer_is_withheld():

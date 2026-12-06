@@ -1,4 +1,4 @@
-﻿from rag import generator
+from rag import generator
 from rag.validation import guard_answer
 
 

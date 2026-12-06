@@ -57,15 +57,23 @@ def scoped_direct_metric(question, tickers, years):
         return None
 
     text = question.strip().lower().rstrip("?.!")
+    text = text.replace("\u2019", "'")
+    text = re.sub(r"^what's\s+", "what was ", text)
+    text = re.sub(r",?\s+please$", "", text)
+    text = re.sub(r"\s+", " ", text).strip()
     ticker = tickers[0]
     year = years[0]
 
     for company in COMPANY_ALIASES.get(ticker, []):
         name = re.escape(company)
-        date = rf"(?:fy\s*|fiscal year\s*)?{year}"
+        date = rf"(?:fy\s*|fiscal(?: year)?\s*)?{year}"
 
         for metric, alias in ALIASES.items():
             patterns = [
+                rf"how much (?:{alias}) did {name} (?:make|generate|earn|report) (?:in|for) {date}",
+                rf"(?:what (?:is|was) )?{name}'s {date} (?:{alias})",
+                rf"tell me {name}'s (?:{alias}) (?:in|for) {date}",
+                rf"tell me {name}'s {date} (?:{alias})",
                 rf"(?:what (?:is|was) )?{name}'s (?:{alias}) (?:in|for) {date}",
                 rf"(?:what (?:is|was) )?(?:the )?(?:{alias}) of {name} (?:in|for) {date}",
                 rf"(?:what (?:is|was) )?(?:the )?(?:{alias}) for {name} (?:in|for) {date}",

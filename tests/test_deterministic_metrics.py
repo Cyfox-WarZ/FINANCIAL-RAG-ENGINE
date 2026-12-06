@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 from decimal import Decimal
 
 from rag.vector_store import load_index

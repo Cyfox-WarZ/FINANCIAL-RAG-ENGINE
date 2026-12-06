@@ -1,4 +1,4 @@
-﻿import re
+import re
 from collections import defaultdict
 from decimal import Decimal
 
