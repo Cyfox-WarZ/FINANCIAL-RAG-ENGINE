@@ -1,4 +1,4 @@
-﻿import re
+import re
 from decimal import Decimal
 from rag.statement_extraction import LABELS, AMOUNT
 
@@ -73,7 +73,7 @@ def statement_values(document, metric, year):
     return {("scaled", value * Decimal("1000000"))}
 
 
-def scoped_values(line, evidence):
+def scoped_values(line, evidence, all_evidence=None):
     metric = claim_metric(line)
     year = claim_year(line)
 
@@ -83,6 +83,62 @@ def scoped_values(line, evidence):
     values = set()
 
     for document in evidence:
-        values.update(statement_values(document, metric, year))
+        contextualized = inherit_statement_context(
+            document, all_evidence or evidence
+        )
+        values.update(
+            statement_values(contextualized, metric, year)
+        )
 
     return values
+
+
+def inherit_statement_context(document, evidence):
+    fields = ("ticker", "fiscal_year", "source", "page")
+
+    if any(document.get(f) is None for f in fields):
+        return document
+
+    scope = tuple(document[f] for f in fields)
+    text = document.get("text", "")
+
+    header_pattern = (
+        r"(?m)^[ \t]*20\d{2}"
+        r"(?:[ \t]+20\d{2}){2}[ \t]*$"
+    )
+
+    if re.search(header_pattern, text):
+        return document
+
+    headers = set()
+
+    for candidate in evidence:
+        if tuple(candidate.get(f) for f in fields) != scope:
+            continue
+
+        candidate_text = candidate.get("text", "")
+
+        if not re.search(
+            r"\(\s*(?:dollars\s+)?in millions\b",
+            candidate_text,
+            re.I,
+        ):
+            continue
+
+        for header in re.findall(
+            header_pattern, candidate_text
+        ):
+            headers.add(" ".join(header.split()))
+
+    if len(headers) != 1:
+        return document
+
+    return {
+        **document,
+        "text": (
+            "(in millions)\n"
+            + next(iter(headers))
+            + "\n"
+            + text
+        ),
+    }

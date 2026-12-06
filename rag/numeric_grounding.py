@@ -33,6 +33,15 @@ UNIT_HEADER = re.compile(
 
 def remove_temporal_years(text):
     text = re.sub(
+        r"\b(?:January|February|March|April|May|June|July|"
+        r"August|September|October|November|December)"
+        r"\s+\d{1,2},?\s+(?:19|20)\d{2}\b",
+        "",
+        text,
+        flags=re.I,
+    )
+
+    text = re.sub(
         r"\b(?:19|20)\d{2}\s+Form\s+10-K\b",
         "Form 10-K",
         text,
@@ -101,7 +110,7 @@ def extract_numbers(text, default_unit=None):
                 )
                 if unit in SCALES
                 and match.group("unit")
-                and "." in match.group("value")
+
                 else None
             ),
         }
@@ -195,7 +204,7 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
 
         scoped = scoped_values(
             line,
-            [evidence[i - 1] for i in ids]
+            [evidence[i - 1] for i in ids], evidence
         )
 
         if scoped is not None:
@@ -213,10 +222,17 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
             if (
                 not matched
                 and precision is not None
-                and re.search(
-                    r"\b(?:approximately|about|roughly|around)\b",
-                    line,
-                    re.I,
+                and (
+                    re.search(
+                        r"\b(?:approximately|about|roughly|around)\b",
+                        line,
+                        re.I,
+                    )
+                    or (
+                        scoped is not None
+                        and "." in number["raw"]
+                        and precision >= Decimal("1000000")
+                    )
                 )
             ):
                 for kind, value in supported:
