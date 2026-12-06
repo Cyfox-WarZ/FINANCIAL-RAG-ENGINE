@@ -7,7 +7,12 @@ from rag.deterministic_metrics import resolve_financial_metric
 
 @pytest.fixture(scope="module")
 def catalog():
-    _, documents, _ = load_index()
+    try:
+        _, documents, _ = load_index()
+    except FileNotFoundError as exc:
+        if str(exc) != "Index missing. Run python build_index.py first.":
+            raise
+        pytest.skip("Local financial index missing; run build_index.py")
     return build_statement_catalog(documents)
 
 @pytest.mark.parametrize("ticker,year,metric,expected", [

@@ -10,7 +10,12 @@ from rag.direct_answers import build_direct_answer
 
 @pytest.fixture(scope="module")
 def dataset():
-    _, documents, _ = load_index()
+    try:
+        _, documents, _ = load_index()
+    except FileNotFoundError as exc:
+        if str(exc) != "Index missing. Run python build_index.py first.":
+            raise
+        pytest.skip("Local financial index missing; run build_index.py")
     return build_statement_catalog(documents), documents
 
 
