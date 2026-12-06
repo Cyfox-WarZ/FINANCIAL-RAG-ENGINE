@@ -5,6 +5,8 @@ from rag.retriever import Retriever
 from rag.generator import generate_answer
 from rag.context import ContextExpander
 from rag.validation import guard_answer
+from rag.statement_extraction import build_statement_catalog
+from rag.direct_answers import build_direct_answer
 
 from rag.financial_tables import (
     detect_metrics,
@@ -17,6 +19,9 @@ class RAGPipeline:
     def __init__(self):
 
         self.index, self.documents, self.info = load_index()
+        self.statement_catalog = build_statement_catalog(
+            self.documents
+        )
         self.model = load_embedding_model()
         self.context_expander = ContextExpander(self.documents)
 
@@ -55,6 +60,17 @@ class RAGPipeline:
 
         tickers = list(dict.fromkeys(tickers))
         years = list(dict.fromkeys(years))
+
+        direct = build_direct_answer(
+            question,
+            tickers,
+            years,
+            getattr(self, "statement_catalog", {}),
+            self.documents
+        )
+
+        if direct is not None:
+            return direct
 
         metrics = detect_metrics(question)
 

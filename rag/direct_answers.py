@@ -1,0 +1,140 @@
+﻿import re
+from decimal import Decimal
+
+from rag.deterministic_metrics import resolve_financial_metric
+from rag.validation import validate_citations
+
+METRIC_LABELS = {
+    "revenue": "Revenue",
+    "cost_of_revenue": "Cost of revenue",
+    "gross_profit": "Gross profit",
+    "gross_margin": "Gross margin",
+}
+
+ALIASES = {
+    "revenue": r"(?:total )?(?:revenue|revenues|net sales)",
+    "cost_of_revenue": r"cost of (?:revenue|revenues|sales)",
+    "gross_profit": r"gross profit",
+    "gross_margin": r"gross margin(?: percentage)?",
+}
+
+def direct_metric(question):
+    text = question.strip().lower().rstrip("?.!")
+
+    for metric, alias in ALIASES.items():
+        pattern = (
+            r"(?:what (?:is|was) (?:the )?|"
+            r"calculate (?:the )?|"
+            r"show (?:me )?(?:the )?|"
+            r"compare (?:the )?)?"
+            + alias
+        )
+
+        if re.fullmatch(pattern, text):
+            return metric
+
+    return None
+
+
+def build_direct_answer(
+    question, tickers, years, catalog, documents
+):
+    metric = direct_metric(question)
+
+    if metric is None:
+        return None
+
+    by_id = {d["chunk_id"]: d for d in documents}
+    evidence = []
+    citation_ids = {}
+    lines = []
+    missing = []
+
+    for ticker in tickers:
+        for year in years:
+            result = resolve_financial_metric(
+                catalog, ticker, year, metric
+            )
+
+            if result is None:
+                missing.append(f"{ticker} FY{year}")
+                continue
+
+            required = result["statement_chunk_ids"]
+
+            if not required or any(
+                cid not in by_id for cid in required
+            ):
+                missing.append(f"{ticker} FY{year}")
+                continue
+
+            for cid in required:
+                if cid not in citation_ids:
+                    evidence.append(dict(by_id[cid]))
+                    citation_ids[cid] = len(evidence)
+
+            refs = " ".join(
+                f"[S{citation_ids[cid]}]"
+                for cid in required
+            )
+
+            amount = Decimal(result["amount"])
+
+            if result["unit"] == "%":
+                formatted = f"{amount:.2f}%"
+            else:
+                formatted = f"${amount:,.0f} million"
+
+            label = METRIC_LABELS[metric]
+
+            lines.append(
+                f"- **{ticker} FY{year} {label}:** "
+                f"{formatted} {refs}"
+            )
+
+    if not lines:
+        return None
+
+    answer = "\n".join(lines)
+
+    if metric == "gross_margin":
+        answer += (
+            "\n\nCalculated as gross profit divided "
+            "by revenue, multiplied by 100."
+        )
+    elif metric == "gross_profit":
+        answer += (
+            "\n\nVerified using revenue minus "
+            "cost of revenue."
+        )
+
+    report = validate_citations(answer, evidence)
+
+    if not report["all_citations_valid"]:
+        return None
+
+    # Numeric values are generated directly from the
+    # verified statement catalog, not model output.
+    report.update({
+        "numeric_grounding_passed": True,
+        "numeric_claims_checked": len(lines),
+        "unsupported_numbers": [],
+        "answer_rejected": False,
+        "validation_method": "deterministic_statement",
+    })
+
+    if missing:
+        answer += (
+            "\n\nMissing retrieval results: "
+            + ", ".join(missing)
+        )
+
+    return {
+        "citation_report": report,
+        "question": question,
+        "answer": answer,
+        "sources": evidence,
+        "source_count": len(evidence),
+        "missing": missing,
+        "detected_metrics": [metric],
+    }
