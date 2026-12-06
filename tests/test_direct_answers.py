@@ -125,3 +125,11 @@ def test_scoped_natural_language(
     assert scoped_direct_metric(
         question, [ticker], [year]
     ) == expected
+
+def test_legacy_mcp_question():
+    from rag.direct_answers import scoped_direct_metric
+
+    assert scoped_direct_metric(
+        "What was Apple FY2024 revenue in USD millions?",
+        ["AAPL"], [2024]
+    ) == "revenue"

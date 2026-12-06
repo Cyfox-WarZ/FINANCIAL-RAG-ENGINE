@@ -69,6 +69,9 @@ def scoped_direct_metric(question, tickers, years):
                 rf"(?:what (?:is|was) )?(?:the )?(?:{alias}) of {name} (?:in|for) {date}",
                 rf"(?:what (?:is|was) )?(?:the )?(?:{alias}) for {name} (?:in|for) {date}",
                 rf"{name} {date} (?:{alias})",
+                rf"(?:what (?:is|was) )?{name} {date} (?:{alias})",
+                rf"(?:what (?:is|was) )?{name} {date} (?:{alias}) in usd millions",
+
                 rf"{name} (?:{alias}) {date}",
             ]
 
