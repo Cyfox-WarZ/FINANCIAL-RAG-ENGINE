@@ -2,7 +2,8 @@ import re
 from decimal import Decimal
 
 from rag.deterministic_metrics import resolve_financial_metric
-from rag.validation import validate_citations
+from rag.validation import _validate_citation_ids
+from rag.statement_extraction import build_statement_catalog
 
 METRIC_LABELS = {
     "revenue": "Revenue",
@@ -113,6 +114,25 @@ def build_direct_answer(
                 missing.append(f"{ticker} FY{year}")
                 continue
 
+            # Reconstruct the financial statement from the
+            # actual cited documents, not the cached catalog.
+            cited_documents = [by_id[cid] for cid in required]
+
+            reconstructed = build_statement_catalog(
+                cited_documents
+            )
+
+            verified = resolve_financial_metric(
+                reconstructed, ticker, year, metric
+            )
+
+            if (
+                verified is None
+                or Decimal(verified["amount"]) != Decimal(result["amount"])
+                or verified["unit"] != result["unit"]
+            ):
+                return None
+
             for cid in required:
                 if cid not in citation_ids:
                     evidence.append(dict(by_id[cid]))
@@ -153,19 +173,21 @@ def build_direct_answer(
             "cost of revenue."
         )
 
-    report = validate_citations(answer, evidence)
+    report = _validate_citation_ids(answer, evidence)
 
     if not report["all_citations_valid"]:
         return None
 
-    # Numeric values are generated directly from the
-    # verified statement catalog, not model output.
+    # Every returned financial value has been checked
+    # against a reconstruction of its cited statement.
+    # Derived metrics are recomputed from those operands.
     report.update({
         "numeric_grounding_passed": True,
         "numeric_claims_checked": len(lines),
         "unsupported_numbers": [],
         "answer_rejected": False,
         "validation_method": "deterministic_statement",
+        "statement_reconstruction_passed": True,
     })
 
     if missing:

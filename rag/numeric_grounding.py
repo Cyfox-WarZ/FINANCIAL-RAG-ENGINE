@@ -191,6 +191,16 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
         for source_id in ids:
             supported.update(source_numbers[source_id - 1])
 
+        from rag.metric_grounding import scoped_values
+
+        scoped = scoped_values(
+            line,
+            [evidence[i - 1] for i in ids]
+        )
+
+        if scoped is not None:
+            supported = scoped
+
         for number in extract_numbers(line):
             checked += 1
 
