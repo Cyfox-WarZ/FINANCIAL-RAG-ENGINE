@@ -1,4 +1,4 @@
-﻿import re
+import re
 from decimal import Decimal
 
 from rag.deterministic_metrics import resolve_financial_metric
@@ -36,10 +36,52 @@ def direct_metric(question):
     return None
 
 
+
+COMPANY_ALIASES = {
+    "AAPL": ["apple", "aapl"],
+    "GOOGL": ["alphabet", "google", "googl"],
+    "META": ["meta", "meta platforms"],
+    "MSFT": ["microsoft", "msft"],
+    "NVDA": ["nvidia", "nvda"],
+}
+
+
+def scoped_direct_metric(question, tickers, years):
+    metric = direct_metric(question)
+
+    if metric:
+        return metric
+
+    if len(tickers) != 1 or len(years) != 1:
+        return None
+
+    text = question.strip().lower().rstrip("?.!")
+    ticker = tickers[0]
+    year = years[0]
+
+    for company in COMPANY_ALIASES.get(ticker, []):
+        name = re.escape(company)
+        date = rf"(?:fy\s*|fiscal year\s*)?{year}"
+
+        for metric, alias in ALIASES.items():
+            patterns = [
+                rf"(?:what (?:is|was) )?{name}'s (?:{alias}) (?:in|for) {date}",
+                rf"(?:what (?:is|was) )?(?:the )?(?:{alias}) of {name} (?:in|for) {date}",
+                rf"(?:what (?:is|was) )?(?:the )?(?:{alias}) for {name} (?:in|for) {date}",
+                rf"{name} {date} (?:{alias})",
+                rf"{name} (?:{alias}) {date}",
+            ]
+
+            if any(re.fullmatch(p, text) for p in patterns):
+                return metric
+
+    return None
+
+
 def build_direct_answer(
     question, tickers, years, catalog, documents
 ):
-    metric = direct_metric(question)
+    metric = scoped_direct_metric(question, tickers, years)
 
     if metric is None:
         return None

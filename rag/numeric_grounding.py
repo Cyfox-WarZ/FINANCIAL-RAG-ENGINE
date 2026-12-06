@@ -30,7 +30,27 @@ UNIT_HEADER = re.compile(
 )
 
 
+
+def remove_temporal_years(text):
+    text = re.sub(
+        r"\b(?:19|20)\d{2}\s+Form\s+10-K\b",
+        "Form 10-K",
+        text,
+        flags=re.I,
+    )
+
+    return re.sub(
+        r"\b(in|during|for|as of|fiscal year)\s+"
+        r"((?:19|20)\d{2})\b"
+        r"(?!\s*(?:thousand|million|billion|trillion|%))",
+        r"\1",
+        text,
+        flags=re.I,
+    )
+
+
 def extract_numbers(text, default_unit=None):
+    text = remove_temporal_years(text)
     text = CITATION.sub("", text)
 
     text = re.sub(

@@ -11,6 +11,37 @@ from config import PRIMARY_LLM, FALLBACK_LLM
 load_dotenv()
 
 
+MAX_CONTEXT_CHARS = 100_000
+
+
+def format_evidence(i, document):
+    return (
+        f"[S{i}]\n"
+        f"Company: {document['company']}\n"
+        f"Ticker: {document['ticker']}\n"
+        f"Filing fiscal year: {document['fiscal_year']}\n"
+        f"Source: {document['source']}\n"
+        f"PDF page: {document['page']}\n"
+        f"Excerpt:\n{document['text']}"
+    )
+
+
+def limit_evidence(evidence):
+    selected = []
+    size = 0
+
+    for i, document in enumerate(evidence, start=1):
+        block_size = len(format_evidence(i, document)) + 7
+
+        if size + block_size > MAX_CONTEXT_CHARS:
+            break
+
+        selected.append(document)
+        size += block_size
+
+    return selected
+
+
 def generate_answer(question, evidence):
 
     if not evidence:
@@ -21,21 +52,15 @@ def generate_answer(question, evidence):
     if not api_key:
         raise ValueError("GEMINI_API_KEY is missing.")
 
-    context_blocks = []
+    evidence = limit_evidence(evidence)
 
-    for i, document in enumerate(evidence, start=1):
+    if not evidence:
+        return "Insufficient evidence within the context budget."
 
-        block = (
-            f"[S{i}]\n"
-            f"Company: {document['company']}\n"
-            f"Ticker: {document['ticker']}\n"
-            f"Filing fiscal year: {document['fiscal_year']}\n"
-            f"Source: {document['source']}\n"
-            f"PDF page: {document['page']}\n"
-            f"Excerpt:\n{document['text']}"
-        )
-
-        context_blocks.append(block)
+    context_blocks = [
+        format_evidence(i, document)
+        for i, document in enumerate(evidence, start=1)
+    ]
 
     context = "\n\n---\n\n".join(context_blocks)
 
@@ -82,16 +107,21 @@ Provide a concise, accurate and cited answer.
 
     logger = logging.getLogger(__name__)
     last_error = None
+    unavailable_models = set()
 
     try:
         for round_num in range(2):
 
-            for model in [PRIMARY_LLM, FALLBACK_LLM]:
+            for model in dict.fromkeys([PRIMARY_LLM, FALLBACK_LLM]):
+
+                if model in unavailable_models:
+                    continue
 
                 try:
                     response = client.models.generate_content(
                         model=model,
-                        contents=prompt
+                        contents=prompt,
+                        config={"temperature": 0}
                     )
 
                     if not response.text:
@@ -106,6 +136,12 @@ Provide a concise, accurate and cited answer.
 
                     code = getattr(error, "code", None)
 
+                    if code == 404:
+                        unavailable_models.add(model)
+                        last_error = error
+                        logger.warning("Gemini model unavailable: %s", model)
+                        continue
+
                     if code not in [429, 500, 502, 503, 504]:
                         raise
 
@@ -117,6 +153,9 @@ Provide a concise, accurate and cited answer.
                         code,
                         round_num + 1
                     )
+
+            if unavailable_models == set([PRIMARY_LLM, FALLBACK_LLM]):
+                break
 
             if round_num == 0:
                 time.sleep(5)

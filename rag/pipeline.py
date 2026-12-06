@@ -2,7 +2,7 @@ from rag.query import enrich_query
 from rag.embeddings import load_embedding_model
 from rag.vector_store import load_index
 from rag.retriever import Retriever
-from rag.generator import generate_answer
+from rag.generator import generate_answer, limit_evidence
 from rag.context import ContextExpander
 from rag.validation import guard_answer
 from rag.statement_extraction import build_statement_catalog
@@ -166,6 +166,7 @@ class RAGPipeline:
         )
 
         evidence = self.context_expander.expand(evidence)
+        evidence = limit_evidence(evidence)
         answer = generate_answer(
             scoped_question,
             evidence

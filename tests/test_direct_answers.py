@@ -98,3 +98,30 @@ def test_missing_provenance(dataset):
         "Revenue", ["AAPL"], [2024],
         catalog, []
     ) is None
+
+@pytest.mark.parametrize("question,ticker,year,expected", [
+    ("What was Apple's revenue in FY2024?",
+     "AAPL", 2024, "revenue"),
+    ("What was Apple's gross margin in 2024?",
+     "AAPL", 2024, "gross_margin"),
+    ("What was the gross profit of Alphabet in 2023?",
+     "GOOGL", 2023, "gross_profit"),
+    ("Microsoft revenue 2025",
+     "MSFT", 2025, "revenue"),
+    ("What was Apple's revenue in FY2023?",
+     "AAPL", 2024, None),
+    ("What was Microsoft's revenue in FY2024?",
+     "AAPL", 2024, None),
+    ("Why did Apple's revenue increase in 2024?",
+     "AAPL", 2024, None),
+    ("What was Apple's services revenue in 2024?",
+     "AAPL", 2024, None),
+])
+def test_scoped_natural_language(
+    question, ticker, year, expected
+):
+    from rag.direct_answers import scoped_direct_metric
+
+    assert scoped_direct_metric(
+        question, [ticker], [year]
+    ) == expected
