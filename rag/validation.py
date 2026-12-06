@@ -96,7 +96,20 @@ def guard_answer(answer, evidence):
                 **report,
                 "answer_rejected": True,
                 "has_citations": False,
-                "all_citations_valid": False,
+                "rejection_reasons": [
+                    reason
+                    for reason, failed in [
+                        (
+                            "invalid_citations",
+                            not report["all_citations_valid"],
+                        ),
+                        (
+                            "unsupported_numbers",
+                            not report["numeric_grounding_passed"],
+                        ),
+                    ]
+                    if failed
+                ],
             }
         )
 

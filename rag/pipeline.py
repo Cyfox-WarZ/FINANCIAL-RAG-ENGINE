@@ -166,7 +166,36 @@ class RAGPipeline:
         )
 
         evidence = self.context_expander.expand(evidence)
+
+        before_budget = {
+            (d["ticker"], d["fiscal_year"])
+            for d in evidence
+        }
+
         evidence = limit_evidence(evidence)
+
+        after_budget = {
+            (d["ticker"], d["fiscal_year"])
+            for d in evidence
+        }
+
+        context_omitted = [
+            f"{ticker} FY{year}"
+            for ticker, year in sorted(
+                before_budget - after_budget
+            )
+        ]
+
+        missing = list(dict.fromkeys(
+            missing + context_omitted
+        ))
+
+        if context_omitted:
+            scoped_question += (
+                "\nEvidence omitted by context budget: "
+                + ", ".join(context_omitted)
+                + ". Do not answer for these omitted pairs."
+            )
         answer = generate_answer(
             scoped_question,
             evidence
@@ -190,5 +219,6 @@ class RAGPipeline:
             "sources": evidence,
             "source_count": len(evidence),
             "missing": missing,
+            "context_omitted": context_omitted,
             "detected_metrics": metrics
         }

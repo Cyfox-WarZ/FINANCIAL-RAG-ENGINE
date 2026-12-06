@@ -27,19 +27,50 @@ def format_evidence(i, document):
 
 
 def limit_evidence(evidence):
-    selected = []
+    groups = {}
+
+    for index, document in enumerate(evidence):
+        key = (
+            document["ticker"],
+            document["fiscal_year"],
+        )
+        groups.setdefault(key, []).append(index)
+
+    selected = set()
     size = 0
 
-    for i, document in enumerate(evidence, start=1):
-        block_size = len(format_evidence(i, document)) + 7
+    rounds = max(
+        (len(indices) for indices in groups.values()),
+        default=0,
+    )
 
-        if size + block_size > MAX_CONTEXT_CHARS:
-            break
+    for rank in range(rounds):
+        for indices in groups.values():
+            if rank >= len(indices):
+                continue
 
-        selected.append(document)
-        size += block_size
+            index = indices[rank]
+            document = evidence[index]
 
-    return selected
+            # Conservative citation identifier length.
+            block_size = (
+                len(format_evidence(len(evidence), document))
+                + 7
+            )
+
+            if size + block_size > MAX_CONTEXT_CHARS:
+                continue
+
+            selected.add(index)
+            size += block_size
+
+    # Preserve original document ordering.
+    return [
+        document
+        for index, document in enumerate(evidence)
+        if index in selected
+    ]
+
 
 
 def generate_answer(question, evidence):
