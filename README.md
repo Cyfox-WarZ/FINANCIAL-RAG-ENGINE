@@ -397,3 +397,21 @@ financial-rag/
 
 This project is intended for financial document research
 and educational purposes.
+
+## v2.2.0 - Reliability Upgrade
+
+- Deterministic financial statement extraction across all 15 indexed SEC filings.
+- Python-based revenue, cost of revenue, gross profit and gross margin calculations.
+- Scoped natural-language routing for supported financial metrics.
+- Numeric grounding checks and rejection of unsupported numerical claims.
+- Improved Gemini fallback, bounded generation context and temperature configuration.
+- 187 passing automated tests, up from 73.
+- Six natural-language financial smoke checks passed, with a median warm in-process latency of 8.69 ms.
+
+### Limitations
+
+Deterministic routing supports a restricted set of financial questions.
+Numeric grounding is not full semantic verification.
+Citations may cover entire financial statements.
+The latency measurement excludes initialization and HTTP overhead.
+The internal benchmark is not an independent held-out accuracy evaluation.
