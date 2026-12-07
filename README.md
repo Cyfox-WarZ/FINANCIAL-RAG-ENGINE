@@ -1,5 +1,7 @@
 # Financial RAG Engine - V2.1
 
+Try the live demo : https://financial-rag-engine-u8pxfc6k7dcqjjshxkjgwp.streamlit.app/
+
 A domain-specific Retrieval-Augmented Generation (RAG)
 system for researching and comparing financial information
 across SEC Form 10-K filings.
