@@ -1,4 +1,4 @@
-﻿import hashlib
+import hashlib
 import logging
 from pathlib import Path
 
@@ -14,6 +14,9 @@ log = logging.getLogger(__name__)
 
 
 class UnavailableCache:
+    def __init__(self, reason="Unknown"):
+        self.reason = reason
+
     def get(self, key):
         raise ConnectionError("Redis unavailable")
 
@@ -54,7 +57,7 @@ def build_runtime():
         cache.ping()
     except Exception as exc:
         log.warning("Redis initialization failed: %s", type(exc).__name__)
-        cache = UnavailableCache()
+        cache = UnavailableCache(type(exc).__name__)
 
     upstream = TestClient(rag_app)
 

@@ -69,6 +69,22 @@ with st.sidebar:
     except Exception:
         st.caption("Unavailable - queries bypass cache")
 
+    with st.expander("Redis diagnostics"):
+        try:
+            url = st.secrets.get("REDIS_URL", "")
+            st.write("Secret present:", bool(url))
+            st.write("TLS URL:", url.startswith("rediss://"))
+
+            if hasattr(gateway.redis, "reason"):
+                st.write("Initialization error:", gateway.redis.reason)
+            else:
+                try:
+                    st.write("Redis ping:", gateway.redis.ping())
+                except Exception as exc:
+                    st.write("Connection error:", type(exc).__name__)
+        except Exception as exc:
+            st.write("Configuration error:", type(exc).__name__)
+
     stats = gateway.stats()
     st.metric("Cache hits", stats["hits"])
     st.metric("Cache misses", stats["misses"])
