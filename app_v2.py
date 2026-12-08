@@ -39,6 +39,19 @@ available_years = sorted({
 })
 
 with st.sidebar:
+    st.header("Financial Intelligence")
+
+    page = st.radio(
+        "Navigation",
+        [
+            "Financial Research",
+            "Cache Analytics",
+            "MCP Playground"
+        ],
+        label_visibility="collapsed"
+    )
+
+    st.divider()
     st.header("Research Filters")
 
     selected_tickers = st.multiselect(
@@ -94,13 +107,7 @@ c1.metric("Companies", len(company_options))
 c2.metric("SEC filings", pipeline.info["total_filings"])
 c3.metric("Indexed chunks", f"{len(pipeline.documents):,}")
 
-research_tab, cache_tab, mcp_tab = st.tabs([
-    "Financial Research",
-    "Cache Analytics",
-    "MCP Playground"
-])
-
-with research_tab:
+if page == "Financial Research":
     with st.form("research_form"):
 
         question = st.text_input(
@@ -280,7 +287,7 @@ with research_tab:
                 else:
                     st.caption("Additional supporting evidence")
 
-with mcp_tab:
+if page == "MCP Playground":
     st.header("MCP Tool Playground")
 
     st.caption(
@@ -398,7 +405,7 @@ with mcp_tab:
         with st.expander("Raw MCP protocol response"):
             st.json(response, expanded=False)
 
-with cache_tab:
+if page == "Cache Analytics":
     st.header("Cache Analytics")
 
     st.caption(
