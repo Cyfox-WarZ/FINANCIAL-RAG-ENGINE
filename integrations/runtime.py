@@ -48,16 +48,34 @@ def cache_version():
 def build_runtime():
     pipeline = load_pipeline()
 
+    stage = "Reading secret"
+
     try:
+        url = str(st.secrets["REDIS_URL"]).strip()
+
+        stage = "Validating URL"
+
+        if not url.startswith("rediss://"):
+            raise ValueError("Expected TLS Redis URL")
+
+        stage = "Creating Redis client"
+
         cache = redis.Redis.from_url(
-            st.secrets["REDIS_URL"],
-            socket_connect_timeout=3,
-            socket_timeout=3
+            url,
+            socket_connect_timeout=5,
+            socket_timeout=5,
+            health_check_interval=30
         )
+
+        stage = "Testing Redis connection"
         cache.ping()
+
+        log.info("Redis connection successful")
+
     except Exception as exc:
-        log.warning("Redis initialization failed: %s", type(exc).__name__)
-        cache = UnavailableCache(type(exc).__name__)
+        reason = f"{stage}: {type(exc).__name__}"
+        log.warning("Redis initialization failed: %s", reason)
+        cache = UnavailableCache(reason)
 
     upstream = TestClient(rag_app)
 

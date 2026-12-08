@@ -64,6 +64,11 @@ with st.sidebar:
 
     st.header("Redis Cache")
 
+    if st.button("Reconnect Redis"):
+        load_pipeline.clear()
+        st.rerun()
+
+
     try:
         st.caption("Connected" if gateway.redis.ping() else "Unavailable")
     except Exception:
