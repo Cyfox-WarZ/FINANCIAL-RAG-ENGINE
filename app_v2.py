@@ -1,4 +1,5 @@
 import time
+from integrations.mcp_runtime import execute_tool
 import streamlit as st
 
 from integrations.runtime import build_runtime, execute_query
@@ -285,3 +286,76 @@ st.caption(
     "annual filings. Verify important figures against "
     "the original source documents."
 )
+
+
+st.divider()
+st.header("MCP Tool Playground")
+
+st.caption(
+    "Execute real MCP protocol calls through an in-memory "
+    "client/server session connected to the Redis gateway."
+)
+
+tool_name = st.selectbox(
+    "MCP tool",
+    ["list_filings", "financial_query"]
+)
+
+arguments = {}
+
+if tool_name == "financial_query":
+    mcp_question = st.text_input(
+        "Financial question",
+        value="What was Apple's total revenue in fiscal year 2024?",
+        max_chars=2000,
+        key="mcp_question"
+    )
+
+    arguments = {
+        "question": mcp_question,
+        "tickers": selected_tickers,
+        "years": selected_years
+    }
+
+    st.caption("Uses the company and year filters in the sidebar.")
+
+if st.button("Execute MCP tool"):
+    try:
+        with st.spinner("Executing MCP protocol request..."):
+            start = time.perf_counter()
+
+            output = execute_tool(
+                gateway_app,
+                tool_name,
+                arguments
+            )
+
+            st.session_state["mcp_output"] = output
+            st.session_state["mcp_latency"] = (
+                time.perf_counter() - start
+            )
+
+    except Exception:
+        st.session_state.pop("mcp_output", None)
+        st.error("MCP execution failed. Check scope or retry.")
+
+if "mcp_output" in st.session_state:
+    output = st.session_state["mcp_output"]
+    response = output["response"]
+
+    st.metric(
+        "MCP execution latency",
+        f"{st.session_state['mcp_latency']:.3f}s"
+    )
+
+    st.caption(
+        "Discovered tools: "
+        + ", ".join(output["discovered_tools"])
+    )
+
+    if response.get("isError"):
+        st.warning("MCP tool returned an error.")
+    else:
+        st.success("MCP protocol execution successful.")
+
+    st.json(response, expanded=False)
