@@ -5,7 +5,7 @@ from rag.pipeline import RAGPipeline
 
 
 st.set_page_config(
-    page_title="Financial RAG Engine V2.1",
+    page_title="Financial RAG Engine V2.3.0",
     page_icon="📊",
     layout="wide"
 )
@@ -16,7 +16,7 @@ def load_pipeline():
     return RAGPipeline()
 
 
-st.title("Financial RAG Engine V2.1")
+st.title("Financial RAG Engine V2.3.0")
 
 st.caption(
     "AI-powered financial research across "

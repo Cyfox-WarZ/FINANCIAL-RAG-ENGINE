@@ -1,4 +1,8 @@
-# Financial RAG Engine - V2.1
+# Financial RAG Engine - V2.3.0
+
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?logo=streamlit&logoColor=white)](https://financial-rag-engine-u8pxfc6k7dcqjjshxkjgwp.streamlit.app/)
+
+**[Launch the interactive financial research application](https://financial-rag-engine-u8pxfc6k7dcqjjshxkjgwp.streamlit.app/)**
 
 A domain-specific Retrieval-Augmented Generation (RAG)
 system for researching and comparing financial information
@@ -18,7 +22,7 @@ page-level source citations.
 - Persistent FAISS vector index
 - Streamlit research interface
 - FastAPI REST backend
-- 72 passing automated tests
+- 220 automated tests passed with the local index available
 - Reproducible evaluation scripts
 
 ## Supported Companies
