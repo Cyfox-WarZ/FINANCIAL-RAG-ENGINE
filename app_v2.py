@@ -1,7 +1,7 @@
 import time
 import streamlit as st
 
-from rag.pipeline import RAGPipeline
+from integrations.runtime import build_runtime, execute_query
 
 
 st.set_page_config(
@@ -13,7 +13,7 @@ st.set_page_config(
 
 @st.cache_resource
 def load_pipeline():
-    return RAGPipeline()
+    return build_runtime()
 
 
 st.title("Financial RAG Engine V2.3.0")
@@ -25,10 +25,10 @@ st.caption(
 
 
 try:
-    pipeline = load_pipeline()
+    pipeline, gateway, gateway_app = load_pipeline()
 
 except Exception as error:
-    st.error(f"Pipeline initialization failed: {error}")
+    st.error("Service initialization failed. Check deployment logs.")
     st.stop()
 
 
@@ -47,7 +47,7 @@ with st.sidebar:
     selected_tickers = st.multiselect(
         "Companies",
         options=list(company_options.keys()),
-        default=["AAPL", "NVDA"],
+        default=["AAPL"],
         format_func=lambda ticker: (
             f"{company_options[ticker]} ({ticker})"
         )
@@ -61,6 +61,20 @@ with st.sidebar:
 
     st.divider()
 
+    st.header("Redis Cache")
+
+    try:
+        st.caption("Connected" if gateway.redis.ping() else "Unavailable")
+    except Exception:
+        st.caption("Unavailable - queries bypass cache")
+
+    stats = gateway.stats()
+    st.metric("Cache hits", stats["hits"])
+    st.metric("Cache misses", stats["misses"])
+    st.metric("Hit rate", f"{stats['hit_rate']:.1%}")
+    st.caption("Statistics since service startup")
+
+    st.divider()
     st.header("Dataset")
 
     st.metric(
@@ -88,6 +102,7 @@ with st.form("research_form"):
 
     question = st.text_input(
         "Ask a financial question",
+        max_chars=2000,
         placeholder=(
             "Compare the annual revenue of Apple "
             "and NVIDIA in fiscal year 2024."
@@ -122,7 +137,8 @@ if submitted:
 
                 start = time.perf_counter()
 
-                result = pipeline.ask(
+                result, cache_status = execute_query(
+                    gateway,
                     question,
                     selected_tickers,
                     selected_years
@@ -132,13 +148,14 @@ if submitted:
 
                 st.session_state["research_result"] = result
                 st.session_state["query_latency"] = elapsed
+                st.session_state["cache_status"] = cache_status
 
         except Exception as error:
 
             st.session_state.pop("research_result", None)
             st.session_state.pop("query_latency", None)
 
-            st.error(f"Research failed: {error}")
+            st.error("Research failed. Please retry or check your selected scope.")
 
 
 if "research_result" in st.session_state:
@@ -147,7 +164,9 @@ if "research_result" in st.session_state:
 
     st.divider()
 
-    col1, col2, col3 = st.columns(3)
+    col1, col2, col3, col4 = st.columns(4)
+
+    col4.metric("Cache status", st.session_state.get("cache_status", "N/A"))
 
     col1.metric(
         "Query latency",

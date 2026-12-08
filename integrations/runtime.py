@@ -1,0 +1,80 @@
+﻿import hashlib
+import logging
+from pathlib import Path
+
+import redis
+import streamlit as st
+from fastapi.testclient import TestClient
+
+from api import app as rag_app
+from api import load_pipeline
+from integrations.redis_cache.gateway import Gateway, Query, create_app
+
+log = logging.getLogger(__name__)
+
+
+class UnavailableCache:
+    def get(self, key):
+        raise ConnectionError("Redis unavailable")
+
+    def ping(self):
+        return False
+
+
+def cache_version():
+    root = Path(__file__).resolve().parent.parent
+    digest = hashlib.sha256()
+
+    files = [
+        root / "config.py",
+        root / "api.py",
+        root / "requirements.txt",
+        root / "integrations/redis_cache/gateway.py",
+        *sorted((root / "rag").glob("*.py")),
+        *sorted((root / "storage").glob("*"))
+    ]
+
+    for path in files:
+        if path.is_file():
+            digest.update(path.name.encode())
+            digest.update(path.read_bytes())
+
+    return digest.hexdigest()
+
+
+def build_runtime():
+    pipeline = load_pipeline()
+
+    try:
+        cache = redis.Redis.from_url(
+            st.secrets["REDIS_URL"],
+            socket_connect_timeout=3,
+            socket_timeout=3
+        )
+        cache.ping()
+    except Exception as exc:
+        log.warning("Redis initialization failed: %s", type(exc).__name__)
+        cache = UnavailableCache()
+
+    upstream = TestClient(rag_app)
+
+    gateway = Gateway(
+        cache,
+        upstream,
+        cache_version(),
+        int(st.secrets.get("CACHE_TTL", "3600"))
+    )
+
+    gateway_app = create_app(gateway)
+    gateway_app.state.gateway = gateway
+
+    return pipeline, gateway, gateway_app
+
+
+def execute_query(gateway, question, tickers, years):
+    query = Query(
+        question=question,
+        tickers=tickers,
+        years=years
+    )
+    return gateway.query(query)
