@@ -71,42 +71,6 @@ with st.sidebar:
         max_selections=3
     )
 
-    st.divider()
-    st.header("Dataset")
-
-    st.metric("Indexed filings", pipeline.info["total_filings"])
-    st.metric("Document chunks", f"{len(pipeline.documents):,}")
-    st.metric("Embedding dimensions", pipeline.info["dimension"])
-
-    st.caption(
-        "Embedding model: " + pipeline.info["embedding_model"]
-    )
-
-    st.divider()
-    st.header("Source Code")
-
-    st.markdown(
-        "[Financial RAG Engine]"
-        "(https://github.com/Cyfox-WarZ/FINANCIAL-RAG-ENGINE)"
-    )
-    st.markdown(
-        "[Redis API Cache]"
-        "(https://github.com/Cyfox-WarZ/REDIS-API-CACHE)"
-    )
-    st.markdown(
-        "[Financial MCP Server]"
-        "(https://github.com/Cyfox-WarZ/FINANCIAL-MCP-SERVER)"
-    )
-
-    st.caption("RAG v2.3.0 | Integrated demonstration")
-
-
-c1, c2, c3 = st.columns(3)
-
-c1.metric("Companies", len(company_options))
-c2.metric("SEC filings", pipeline.info["total_filings"])
-c3.metric("Indexed chunks", f"{len(pipeline.documents):,}")
-
 if page == "Financial Research":
     with st.form("research_form"):
 
@@ -124,6 +88,20 @@ if page == "Financial Research":
             type="primary"
         )
 
+
+    st.divider()
+    st.header("Dataset")
+
+    a, b, c, d = st.columns(4)
+
+    a.metric("Companies", len(company_options))
+    b.metric("SEC filings", pipeline.info["total_filings"])
+    c.metric("Indexed chunks", f"{len(pipeline.documents):,}")
+    d.metric("Embedding dimensions", pipeline.info["dimension"])
+
+    st.caption(
+        "Embedding model: " + pipeline.info["embedding_model"]
+    )
 
     if submitted:
 
@@ -489,4 +467,17 @@ st.caption(
     "Research demonstration using indexed SEC annual filings. "
     "Verify important figures against the original documents. "
     "Not investment advice."
+)
+
+
+st.markdown(
+    "**Source code:** "
+    "[Financial RAG Engine]"
+    "(https://github.com/Cyfox-WarZ/FINANCIAL-RAG-ENGINE)"
+    " | "
+    "[Redis API Cache]"
+    "(https://github.com/Cyfox-WarZ/REDIS-API-CACHE)"
+    " | "
+    "[Financial MCP Server]"
+    "(https://github.com/Cyfox-WarZ/FINANCIAL-MCP-SERVER)"
 )
