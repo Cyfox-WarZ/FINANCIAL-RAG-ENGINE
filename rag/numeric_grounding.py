@@ -207,15 +207,28 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
             [evidence[i - 1] for i in ids], evidence
         )
 
+        # Statement-column scope applies to monetary metrics, not to
+        # percentages appearing in narrative MD&A discussions.
+        # A rate such as Data Center revenue growth of 217% is not a
+        # revenue amount from an income statement row.
         if scoped is not None:
-            supported = scoped
+            monetary_support = scoped
+        else:
+            monetary_support = None
 
         for number in extract_numbers(line):
             checked += 1
 
             key = (number["kind"], number["value"])
 
-            matched = key in supported
+            claim_support = (
+                monetary_support
+                if monetary_support is not None
+                and number["kind"] != "percentage"
+                else supported
+            )
+
+            matched = key in claim_support
 
             precision = number.get("precision")
 
@@ -235,7 +248,7 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
                     )
                 )
             ):
-                for kind, value in supported:
+                for kind, value in claim_support:
                     if kind != number["kind"]:
                         continue
 
