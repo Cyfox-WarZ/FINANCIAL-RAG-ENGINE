@@ -1,5 +1,7 @@
 from collections import defaultdict
 
+from rag.metric_grounding import inherit_statement_context
+
 
 class ContextExpander:
 
@@ -40,6 +42,23 @@ class ContextExpander:
 
             if doc.get("retrieval_method") != "financial_table":
                 continue
+
+            nearby = {
+                candidate["chunk_id"]: candidate
+                for offset in (-2, -1, 0)
+                for candidate in self.pages.get(
+                    self.filing_key(doc) + (doc["page"] + offset,), []
+                )
+            }
+            contextualized = inherit_statement_context(doc, nearby.values())
+            for chunk_id in contextualized.get("context_chunk_ids", []):
+                if chunk_id not in seen:
+                    expanded.append({
+                        **nearby[chunk_id],
+                        "retrieval_method": "page_context",
+                        "parent_chunk_id": doc["chunk_id"],
+                    })
+                    seen.add(chunk_id)
 
             added = 0
 

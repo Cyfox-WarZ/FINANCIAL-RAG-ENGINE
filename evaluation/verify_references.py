@@ -1,7 +1,9 @@
+import argparse
 import json
 import re
 from pathlib import Path
 from rag.vector_store import load_index
+from evaluation.benchmark_io import output_argument, output_path
 
 
 def contains_number(text, value):
@@ -17,6 +19,9 @@ def contains_number(text, value):
     )
 
 
+parser = argparse.ArgumentParser(description="Verify numerical presence of reference operands")
+output_argument(parser, "references.json")
+output = output_path(parser, parser.parse_args())
 _, documents, _ = load_index()
 
 questions = json.loads(
@@ -91,14 +96,8 @@ for q in questions:
         f"Located: {complete}"
     )
 
-output = Path(
-    "evaluation/reference_verification.json"
-)
-
-output.write_text(
-    json.dumps(report, indent=2),
-    encoding="utf-8"
-)
+with output.open("x", encoding="utf-8") as stream:
+    json.dump(report, stream, indent=2)
 
 count = sum(
     row["numerical_presence_verified"]

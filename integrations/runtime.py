@@ -5,6 +5,7 @@ from pathlib import Path
 import redis
 import streamlit as st
 from fastapi.testclient import TestClient
+from streamlit.errors import StreamlitSecretNotFoundError
 
 from api import app as rag_app
 from api import load_pipeline
@@ -77,13 +78,18 @@ def build_runtime():
         log.warning("Redis initialization failed: %s", reason)
         cache = UnavailableCache(reason)
 
+    try:
+        ttl = int(st.secrets.get("CACHE_TTL", "3600"))
+    except StreamlitSecretNotFoundError:
+        ttl = 3600
+
     upstream = TestClient(rag_app)
 
     gateway = Gateway(
         cache,
         upstream,
         cache_version(),
-        int(st.secrets.get("CACHE_TTL", "3600"))
+        ttl
     )
 
     gateway_app = create_app(gateway)

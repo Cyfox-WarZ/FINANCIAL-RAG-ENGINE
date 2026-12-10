@@ -10,13 +10,17 @@ METRIC_LABELS = {
     "cost_of_revenue": "Cost of revenue",
     "gross_profit": "Gross profit",
     "gross_margin": "Gross margin",
+    "net_income": "Net income",
+    "operating_income": "Operating income",
 }
 
 ALIASES = {
-    "revenue": r"(?:total )?(?:revenue|revenues|net sales)",
+    "revenue": r"(?:total )?(?:annual )?(?:revenues?|net sales)",
     "cost_of_revenue": r"cost of (?:revenue|revenues|sales)",
     "gross_profit": r"gross profit",
     "gross_margin": r"gross margin(?: percentage)?",
+    "net_income": r"(?:total )?(?:annual )?net (?:income|earnings)",
+    "operating_income": r"(?:operating income|income from operations)",
 }
 
 def direct_metric(question):
@@ -48,15 +52,22 @@ COMPANY_ALIASES = {
 
 
 def scoped_direct_metric(question, tickers, years):
-    metric = direct_metric(question)
+    # The exact-amount format already matches the statement answer.
+    question = question.strip()
+    statement_question = re.sub(
+        r"(?<=[?.!])\s+report the exact figure in USD millions\.?$",
+        "", question, flags=re.I
+    )
+    wants_currency = statement_question != question
+    metric = direct_metric(statement_question)
 
     if metric:
-        return metric
+        return None if wants_currency and metric == "gross_margin" else metric
 
     if len(tickers) != 1 or len(years) != 1:
         return None
 
-    text = question.strip().lower().rstrip("?.!")
+    text = statement_question.lower().rstrip("?.!")
     text = text.replace("\u2019", "'")
     text = re.sub(r"^what's\s+", "what was ", text)
     text = re.sub(r",?\s+please$", "", text)
@@ -69,6 +80,9 @@ def scoped_direct_metric(question, tickers, years):
         date = rf"(?:fy\s*|fiscal(?: year)?\s*)?{year}"
 
         for metric, alias in ALIASES.items():
+            if wants_currency and metric == "gross_margin":
+                continue
+            alias = rf"(?:consolidated )?{alias}"
             patterns = [
                 rf"how much (?:{alias}) did {name} (?:make|generate|earn|report) (?:in|for) {date}",
                 rf"(?:what (?:is|was) )?{name}'s {date} (?:{alias})",

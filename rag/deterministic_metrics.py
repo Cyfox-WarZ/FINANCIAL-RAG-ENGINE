@@ -5,6 +5,8 @@ SUPPORTED_METRICS = {
     "cost_of_revenue",
     "gross_profit",
     "gross_margin",
+    "net_income",
+    "operating_income",
 }
 
 def resolve_financial_metric(catalog, ticker, year, metric):
@@ -35,7 +37,9 @@ def resolve_financial_metric(catalog, ticker, year, metric):
         unit = "%"
         operands = ["revenue", "gross_profit"]
     else:
-        amount = values[metric][year]
+        amount = values.get(metric, {}).get(year)
+        if amount is None:
+            return None
         unit = statement["unit"]
         operands = [metric]
 

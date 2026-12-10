@@ -61,6 +61,7 @@ def remove_temporal_years(text):
 def extract_numbers(text, default_unit=None):
     text = remove_temporal_years(text)
     text = CITATION.sub("", text)
+    text = text.replace("**", "").replace("__", "")
 
     text = re.sub(
         r"\bFY\s*(?:19|20)\d{2}\b",
@@ -195,16 +196,19 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
         report = citation_validator(line, evidence)
         ids = report["valid_ids"]
 
-        supported = set()
+        from rag.metric_grounding import evidence_for_claim, scoped_values
 
-        for source_id in ids:
-            supported.update(source_numbers[source_id - 1])
-
-        from rag.metric_grounding import scoped_values
+        cited = evidence_for_claim(line, [evidence[i - 1] for i in ids])
+        eligible = {id(document) for document in cited}
+        supported = {
+            value for source_id in ids
+            if id(evidence[source_id - 1]) in eligible
+            for value in source_numbers[source_id - 1]
+        }
 
         scoped = scoped_values(
             line,
-            [evidence[i - 1] for i in ids], evidence
+            cited, evidence
         )
 
         # Statement-column scope applies to monetary metrics, not to
@@ -216,7 +220,7 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
         else:
             monetary_support = None
 
-        for number in extract_numbers(line):
+        for number in extract_numbers(line, get_default_unit(line)):
             checked += 1
 
             key = (number["kind"], number["value"])

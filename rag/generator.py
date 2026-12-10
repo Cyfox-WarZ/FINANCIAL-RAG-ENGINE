@@ -117,6 +117,14 @@ RULES:
 15. Cite both the heading and numerical excerpts when
     combining information across pages.
 16. Do not infer column mappings without supporting evidence.
+17. Use unnumbered bullets. Put citations on the claim they support
+    and omit source lists, page numbers and filing dates.
+18. For a single exact figure, use one line naming the company,
+    fiscal period and metric. Give the amount in the requested units
+    with its citations. Omit alternate amounts and rounded equivalents.
+19. For explanations of cause, quote the cited filing's explicit
+    explanation. If it does not state a cause, report the supported
+    facts and say that the cause is unclear.
 
 
 FINANCIAL EVIDENCE:
