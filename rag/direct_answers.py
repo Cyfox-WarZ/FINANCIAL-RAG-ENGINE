@@ -2,6 +2,7 @@ import re
 from decimal import Decimal
 
 from rag.deterministic_metrics import resolve_financial_metric
+from rag.fragmented_statements import STATEMENT_TOTAL_ROWS
 from rag.validation import _validate_citation_ids
 from rag.statement_extraction import build_statement_catalog
 
@@ -12,6 +13,8 @@ METRIC_LABELS = {
     "gross_margin": "Gross margin",
     "net_income": "Net income",
     "operating_income": "Operating income",
+    "operating_cash_flow": "Operating cash flow",
+    "total_assets": "Total assets",
 }
 
 ALIASES = {
@@ -21,6 +24,8 @@ ALIASES = {
     "gross_margin": r"gross margin(?: percentage)?",
     "net_income": r"(?:total )?(?:annual )?net (?:income|earnings)",
     "operating_income": r"(?:operating income|income from operations)",
+    "operating_cash_flow": rf"(?:operating cash flow|{STATEMENT_TOTAL_ROWS['operating_cash_flow']})",
+    "total_assets": STATEMENT_TOTAL_ROWS["total_assets"],
 }
 
 def direct_metric(question):
@@ -98,6 +103,11 @@ def scoped_direct_metric(question, tickers, years):
                 rf"{name} (?:{alias}) {date}",
             ]
 
+            if metric == "total_assets":
+                patterns.append(
+                    rf"(?:what (?:is|was) )?{name}'s {alias}"
+                    rf" at (?:fiscal )?year[- ]end (?:in|for) {date}"
+                )
             if any(re.fullmatch(p, text) for p in patterns):
                 return metric
 
@@ -160,9 +170,10 @@ def build_direct_answer(
                     evidence.append(dict(by_id[cid]))
                     citation_ids[cid] = len(evidence)
 
+            cited = verified["chunk_ids"] if metric in STATEMENT_TOTAL_ROWS else required
             refs = " ".join(
                 f"[S{citation_ids[cid]}]"
-                for cid in required
+                for cid in cited
             )
 
             amount = Decimal(result["amount"])
@@ -170,7 +181,8 @@ def build_direct_answer(
             if result["unit"] == "%":
                 formatted = f"{amount:.2f}%"
             else:
-                formatted = f"${amount:,.0f} million"
+                sign = "-" if amount < 0 else ""
+                formatted = f"{sign}${abs(amount):,.0f} million"
 
             label = METRIC_LABELS[metric]
 

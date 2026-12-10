@@ -2,6 +2,7 @@ import re
 from decimal import Decimal
 
 from rag.numeric_grounding import SCALES, get_default_unit
+from rag.fragmented_statements import STATEMENT_TOTAL_ROWS
 from rag.statement_extraction import AMOUNT, LABELS
 
 
@@ -21,11 +22,7 @@ METRIC_PATTERNS = {
 ROW_LABELS = {
     **LABELS,
     "operating_income": rf"(?:total )?{LABELS['operating_income']}",
-    "operating_cash_flow": (
-        r"(?:net )?cash (?:(?:(?:provided|generated) by|from) "
-        r"operating activities|from operations)"
-    ),
-    "total_assets": r"total assets",
+    **STATEMENT_TOTAL_ROWS,
 }
 
 YEAR = r"(?:19|20)\d{2}"

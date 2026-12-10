@@ -1,4 +1,5 @@
 from decimal import Decimal, ROUND_HALF_UP
+from rag.fragmented_statements import STATEMENT_TOTAL_ROWS
 
 SUPPORTED_METRICS = {
     "revenue",
@@ -7,15 +8,18 @@ SUPPORTED_METRICS = {
     "gross_margin",
     "net_income",
     "operating_income",
+    *STATEMENT_TOTAL_ROWS,
 }
 
 def resolve_financial_metric(catalog, ticker, year, metric):
     if metric not in SUPPORTED_METRICS:
         return None
 
-    statement = catalog.get((ticker, year))
+    statement = catalog.get((ticker, year), {})
 
-    if statement is None:
+    if metric in STATEMENT_TOTAL_ROWS:
+        statement = statement.get("totals", {}).get(metric, {})
+    if "values" not in statement:
         return None
 
     values = statement["values"]
