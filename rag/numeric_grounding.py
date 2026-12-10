@@ -49,7 +49,7 @@ def remove_temporal_years(text):
     )
 
     return re.sub(
-        r"\b(in|during|for|as of|fiscal year)\s+"
+        r"\b(in|during|for|as of|fiscal(?:\s+year)?)\s+"
         r"((?:19|20)\d{2})\b"
         r"(?!\s*(?:thousand|million|billion|trillion|%))",
         r"\1",
