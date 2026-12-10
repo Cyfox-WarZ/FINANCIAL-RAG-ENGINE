@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-11",
+  "evaluated_code": {
+    "commit": "81f68900c7a23d1a03e641accce51e4a9ac3e137",
+    "tree": "8619f9f7e95fb281849cd1c43e10a7ae3b8ce78d"
+  },
+  "deployment_branch_baseline": "c2813ff37d58ba22141e66bc2c23a82baede0783",
+  "retrieval_reranking_code": "8005a94a7636a829e9dcb8432b2fe608dbd31aef",
+  "historical_release": {
+    "date": "2026-12-03",
+    "commit": "9eba58a",
+    "automated_passes": 50,
+    "n": 50
+  },
+  "environment": {
+    "os": "Windows with WSL for local Redis",
+    "cpu": "Intel Core Ultra 5 226V; 8 cores / 8 logical CPUs",
+    "python": "3.14.0",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "cross_encoder": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "generation_configured_models": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.8-flash"
+    ],
+    "temperature": 0,
+    "sdk_attempts": 1,
+    "request_timeout_ms": 20000,
+    "retry_rounds": 2,
+    "retry_codes": [
+      429,
+      500,
+      502,
+      503,
+      504
+    ],
+    "delay_before_second_round_seconds": 5,
+    "retrieval_top_k": 20,
+    "scored_evidence_budget": 5,
+    "tables_top_k": 3,
+    "timing": "Model initialization and between-question sleep excluded. Some suites and local integration checks overlapped these runs. Generated-path timings include model API/network time."
+  },
+  "index_sha256": {
+    "storage/index.faiss": "cdc9136d5d839922acec7419196b6ea92eff502548729655a326288aa32f429e",
+    "storage/documents.json": "19eeef5de7d87d57f720af44b22b1bc07601f3e256748961fcfa2021c77d3fb1",
+    "storage/index_info.json": "1c66cfa25f06250496b3e197c11d85c1c350ec54a05adea7177ea00b553fd6c9"
+  },
+  "tests": {
+    "rag": {"passed": 254, "failed": 0, "skipped": 0, "warnings": 13, "seconds": 8.85},
+    "redis_api_cache": {"passed": 17, "failed": 0, "skipped": 0, "warnings": 1, "seconds": 1.84},
+    "financial_mcp_server": {"passed": 17, "failed": 0, "skipped": 0, "warnings": 0, "seconds": 6.0}
+  },
+  "hosted_demo": {
+    "initial_deployment_branch_tip": "c2813ff",
+    "http_status_after_redirects": 200,
+    "interactive_query_verified": false,
+    "hosted_redis_verified": false
+  },
+  "questions_sha256": "096d01303a6994670eaa4f3c9df3fd608b359411f1948d5627c72430e956333d",
+  "reference_verification": {
+    "located": 50,
+    "n": 50,
+    "same_as_saved": true
+  },
+  "baseline_retrieval": {
+    "baseline": {
+      "hit_at_5": 23,
+      "mrr_at_5": 0.342,
+      "n": 50,
+      "mean_seconds": 0.6251,
+      "median_seconds": 0.6292,
+      "p95_seconds_nearest_rank": 0.7897
+    },
+    "hybrid": {
+      "hit_at_5": 24,
+      "mrr_at_5": 0.334,
+      "n": 50,
+      "mean_seconds": 1.2139,
+      "median_seconds": 1.2239,
+      "p95_seconds_nearest_rank": 1.5588
+    },
+    "v2": {
+      "hit_at_5": 50,
+      "mrr_at_5": 0.93,
+      "n": 50,
+      "mean_seconds": 1.2248,
+      "median_seconds": 1.235,
+      "p95_seconds_nearest_rank": 1.5725
+    }
+  },
+  "baseline_reranking_legacy": {
+    "hybrid_mixed": {
+      "hit_at_5": 23,
+      "mrr_at_5": 0.33,
+      "n": 50,
+      "mean_seconds": 1.1535,
+      "median_seconds": 1.1527,
+      "p95_seconds_nearest_rank": 1.3584
+    },
+    "financial_mixed": {
+      "hit_at_5": 48,
+      "mrr_at_5": 0.913,
+      "n": 50,
+      "mean_seconds": 1.162,
+      "median_seconds": 1.1616,
+      "p95_seconds_nearest_rank": 1.3663
+    },
+    "hybrid_pure": {
+      "hit_at_5": 23,
+      "mrr_at_5": 0.328,
+      "n": 50,
+      "mean_seconds": 1.1433,
+      "median_seconds": 1.1551,
+      "p95_seconds_nearest_rank": 1.3532
+    },
+    "financial_pure": {
+      "hit_at_5": 48,
+      "mrr_at_5": 0.913,
+      "n": 50,
+      "mean_seconds": 1.1517,
+      "median_seconds": 1.163,
+      "p95_seconds_nearest_rank": 1.3703
+    }
+  },
+  "retrieval": {
+    "baseline": {
+      "hit_at_5": 23,
+      "mrr_at_5": 0.342,
+      "n": 50,
+      "mean_seconds": 0.8808,
+      "median_seconds": 0.8359,
+      "p95_seconds_nearest_rank": 1.5011
+    },
+    "hybrid": {
+      "hit_at_5": 24,
+      "mrr_at_5": 0.334,
+      "n": 50,
+      "mean_seconds": 1.6758,
+      "median_seconds": 1.5573,
+      "p95_seconds_nearest_rank": 2.2933
+    },
+    "v2": {
+      "hit_at_5": 50,
+      "mrr_at_5": 0.93,
+      "n": 50,
+      "mean_seconds": 1.6872,
+      "median_seconds": 1.5747,
+      "p95_seconds_nearest_rank": 2.3012
+    }
+  },
+  "reranking": {
+    "hybrid_mixed": {
+      "hit_at_5": 24,
+      "mrr_at_5": 0.334,
+      "n": 50,
+      "mean_seconds": 1.2496,
+      "median_seconds": 1.2157,
+      "p95_seconds_nearest_rank": 1.7611,
+      "legacy_same_run_hit_at_5": 23
+    },
+    "financial_mixed": {
+      "hit_at_5": 50,
+      "mrr_at_5": 0.93,
+      "n": 50,
+      "mean_seconds": 1.262,
+      "median_seconds": 1.225,
+      "p95_seconds_nearest_rank": 1.7676,
+      "legacy_same_run_hit_at_5": 48
+    },
+    "hybrid_pure": {
+      "hit_at_5": 23,
+      "mrr_at_5": 0.328,
+      "n": 50,
+      "mean_seconds": 1.2621,
+      "median_seconds": 1.2546,
+      "p95_seconds_nearest_rank": 1.7379,
+      "legacy_same_run_hit_at_5": 23
+    },
+    "financial_pure": {
+      "hit_at_5": 50,
+      "mrr_at_5": 0.93,
+      "n": 50,
+      "mean_seconds": 1.2745,
+      "median_seconds": 1.2618,
+      "p95_seconds_nearest_rank": 1.7438,
+      "legacy_same_run_hit_at_5": 48
+    }
+  },
+  "prior_live_with_two_local_edits": {
+    "n": 50,
+    "passed": 16,
+    "api_errors": 0,
+    "grounding_rejections": 34,
+    "cited_operands_found": 50,
+    "claim_flags": {
+      "not_found_in_cited_evidence": 82,
+      "missing_citation": 12
+    },
+    "latency": {
+      "n": 50,
+      "mean_seconds": 7.7432,
+      "median_seconds": 5.292,
+      "p95_seconds_nearest_rank": 16.518
+    }
+  },
+  "live_review": {
+    "n": 50,
+    "passed": 48,
+    "api_errors": 0,
+    "grounding_rejections": 2,
+    "cited_operands_found": 50,
+    "claim_flags": {
+      "not_found_in_cited_evidence": 2
+    },
+    "latency": {
+      "n": 50,
+      "mean_seconds": 1.6115,
+      "median_seconds": 0.025,
+      "p95_seconds_nearest_rank": 9.706
+    },
+    "splits": {
+      "development": {
+        "n": 17,
+        "passed": 17,
+        "api_errors": 0,
+        "grounding_rejections": 0,
+        "cited_operands_found": 17,
+        "claim_flags": {},
+        "latency": {
+          "n": 17,
+          "mean_seconds": 0.0191,
+          "median_seconds": 0.019,
+          "p95_seconds_nearest_rank": null
+        }
+      },
+      "additional_evaluation": {
+        "n": 13,
+        "passed": 13,
+        "api_errors": 0,
+        "grounding_rejections": 0,
+        "cited_operands_found": 13,
+        "claim_flags": {},
+        "latency": {
+          "n": 13,
+          "mean_seconds": 0.0244,
+          "median_seconds": 0.026,
+          "p95_seconds_nearest_rank": null
+        }
+      },
+      "expanded_evaluation": {
+        "n": 20,
+        "passed": 18,
+        "api_errors": 0,
+        "grounding_rejections": 2,
+        "cited_operands_found": 20,
+        "claim_flags": {
+          "not_found_in_cited_evidence": 2
+        },
+        "latency": {
+          "n": 20,
+          "mean_seconds": 3.9966,
+          "median_seconds": 1.1625,
+          "p95_seconds_nearest_rank": 10.139
+        }
+      }
+    },
+    "routes": {
+      "statement": {
+        "n": 40,
+        "passed": 40,
+        "api_errors": 0,
+        "grounding_rejections": 0,
+        "cited_operands_found": 40,
+        "claim_flags": {},
+        "latency": {
+          "n": 40,
+          "mean_seconds": 0.0234,
+          "median_seconds": 0.023,
+          "p95_seconds_nearest_rank": 0.029
+        }
+      },
+      "generated": {
+        "n": 10,
+        "passed": 8,
+        "api_errors": 0,
+        "grounding_rejections": 2,
+        "cited_operands_found": 10,
+        "claim_flags": {
+          "not_found_in_cited_evidence": 2
+        },
+        "latency": {
+          "n": 10,
+          "mean_seconds": 7.9636,
+          "median_seconds": 9.5525,
+          "p95_seconds_nearest_rank": null
+        }
+      }
+    },
+    "new_passes": [
+      "AAPL-2023-revenue",
+      "AAPL-2024-gross_profit",
+      "AAPL-2024-operating_cash_flow",
+      "AAPL-2024-total_assets",
+      "GOOGL-2023-net_income",
+      "GOOGL-2023-revenue",
+      "GOOGL-2024-gross_profit",
+      "GOOGL-2024-net_income",
+      "GOOGL-2024-operating_income",
+      "GOOGL-2024-revenue",
+      "GOOGL-2024-total_assets",
+      "META-2024-gross_profit",
+      "META-2024-net_income",
+      "META-2024-operating_income",
+      "META-2024-total_assets",
+      "META-2025-net_income",
+      "MSFT-2023-net_income",
+      "MSFT-2023-revenue",
+      "MSFT-2024-gross_profit",
+      "MSFT-2024-net_income",
+      "MSFT-2024-operating_income",
+      "MSFT-2024-revenue",
+      "MSFT-2025-net_income",
+      "MSFT-2025-revenue",
+      "NVDA-2024-gross_profit",
+      "NVDA-2024-net_income",
+      "NVDA-2024-operating_cash_flow",
+      "NVDA-2024-operating_income",
+      "NVDA-2024-revenue",
+      "NVDA-2024-total_assets",
+      "NVDA-2025-net_income",
+      "NVDA-2025-revenue"
+    ],
+    "regressions": [],
+    "unchanged_failures": [
+      "MSFT-2024-operating_cash_flow",
+      "MSFT-2024-total_assets"
+    ]
+  },
+  "integration_checks": {
+    "redis_version": "8.0.5",
+    "answer": "- **AAPL FY2024 Revenue:** $391,035 million [S1] [S2] [S3] [S4]",
+    "source_ids": [
+      "AAPL-2024-p32-c0",
+      "AAPL-2024-p32-c1",
+      "AAPL-2024-p32-c2",
+      "AAPL-2024-p32-c3"
+    ],
+    "direct_version": "2.3.0",
+    "miss_hit_identical_to_direct": true,
+    "stdio_mcp_payload_matches": true,
+    "observed_ttl_seconds": 4,
+    "expiry_next_request_miss": true,
+    "upstream_outage_gateway_status": 503,
+    "upstream_outage_mcp_errors": 2,
+    "redis_outage": "BYPASS with unchanged HTTP 200 payload",
+    "redis_recovery": "MISS then HIT",
+    "streamlit_embedded_mcp_payload_matches": true,
+    "streamlit_research_payload_matches": true,
+    "streamlit_unconfigured_cache": "BYPASS"
+  },
+  "redis_repeat_benchmark": {
+    "miss_n": 12,
+    "hit_n": 40,
+    "miss_median_ms": 5.28,
+    "hit_median_ms": 1.5,
+    "hit_p95_nearest_rank_ms": 1.99,
+    "upstream_requests_delta": 12,
+    "hits_delta": 40,
+    "identical_payloads": true,
+    "miss_samples_ms": [
+      6.08,
+      5.26,
+      5.48,
+      5.31,
+      5.48,
+      5.48,
+      6.08,
+      5.15,
+      4.63,
+      4.63,
+      4.87,
+      4.61
+    ],
+    "hit_samples_ms": [
+      1.71,
+      1.58,
+      1.48,
+      1.72,
+      1.48,
+      1.47,
+      1.42,
+      1.39,
+      1.49,
+      1.42,
+      1.39,
+      1.76,
+      1.51,
+      1.49,
+      1.46,
+      1.39,
+      1.58,
+      1.53,
+      1.63,
+      1.75,
+      1.54,
+      1.7,
+      1.64,
+      1.48,
+      1.46,
+      1.44,
+      1.48,
+      1.42,
+      1.45,
+      1.39,
+      1.39,
+      1.43,
+      1.64,
+      1.99,
+      1.82,
+      1.76,
+      2.04,
+      1.84,
+      2.0,
+      1.89
+    ]
+  }
+}

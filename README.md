@@ -11,7 +11,8 @@ across SEC Form 10-K filings.
 The engine combines semantic retrieval, lexical search,
 cross-encoder reranking, financial table-aware retrieval
 and cross-page context expansion to generate answers with
-page-level source citations.
+page-level source citations. Supported exact statement metrics can also
+be calculated or read directly from reconstructed cited statements.
 
 ## Project Highlights
 
@@ -22,7 +23,8 @@ page-level source citations.
 - Persistent FAISS vector index
 - Streamlit research interface
 - FastAPI REST backend
-- 220 automated tests passed with the local index available
+- Integrated Redis gateway and in-process MCP playground
+- 254 automated tests passed on the review branch with the prebuilt index
 - Reproducible evaluation scripts
 
 ## Supported Companies
@@ -121,66 +123,64 @@ available evidence.
 
 ## Evaluation
 
-The V2.1 benchmark contains 50 financial questions covering
-revenue, net income, gross profit, operating income,
-operating cash flow and total assets.
+The evaluation uses 50 internal questions across development (17), additional
+evaluation (13), and expanded evaluation (20). The corpus fingerprint,
+model configuration, sample counts, per-split metrics, and case-level results
+are recorded in the [2026-12-11 report](evaluation/review_2026-12-11/metrics.json).
+All three splits are internal project data.
 
-| Retrieval Method | Numerical Hit@5 | MRR@5 | Mean Latency |
-|---|---:|---:|---:|
-| Dense retrieval + reranking | 46% | 0.342 | 0.392 s |
-| Hybrid retrieval + reranking | 48% | 0.334 | 0.759 s |
-| Financial table-aware retrieval | 100% | 0.900 | 0.765 s |
-
-Financial table-aware retrieval improved numerical Hit@5
-by 52 percentage points over hybrid retrieval on this
-benchmark.
-
-### End-to-End Evaluation
-
-Final V2.1 release-candidate results:
-
-| Evaluation Split | Automated Passes | Mean Latency |
+| Retrieval method | Hit@5 | MRR@5 |
 |---|---:|---:|
-| Development | 17/17 | 2.38 s |
-| Additional evaluation | 13/13 | 3.23 s |
-| Expanded evaluation | 20/20 | 2.26 s |
-| Overall | 50/50 | 2.55 s |
+| Dense and reranking | 23/50 | 0.342 |
+| Hybrid and reranking | 24/50 | 0.334 |
+| Financial table-aware | 50/50 | 0.930 |
 
-- Zero terminal API errors.
-- Successful recovery from transient API failures.
-- All required numerical operands checked for calculated metrics.
-- Citation identifiers validated against retrieved evidence.
+[Rank and timing per question](evaluation/review_2026-12-11/retrieval.csv)
 
-### Reliability and Qualitative Testing
+The mixed and pure reranking modes use the same five-chunk budget. The older
+financial ablation scored only the final answer number and used direct
+metric table candidates. Its two misses were derived gross-profit questions.
+The aligned benchmark retrieves and scores the required operands, matching
+the table-aware retrieval definition. It records `legacy_rank` from the
+original definition on the same run for comparison. Financial mixed and
+financial pure each reach 50/50 on the aligned definition and 48/50 on the
+legacy definition. Hybrid mixed reaches 24/50 and hybrid pure reaches 23/50.
+[Aligned and legacy reranking ranks](evaluation/review_2026-12-11/reranking.csv)
 
-Eight targeted questions tested unsupported requests,
-false premises, prompt injection and financial reasoning.
+The [V2.1 release-candidate result](evaluation/end_to_end_v21_expanded.json)
+from 2026-12-03 was 50/50, with a 2.55-second mean and zero terminal API
+errors under the then-current pipeline. A later run at deployment commit
+`c2813ff` plus two local edits passed 16/50. All 34 rejected answers had the
+required values or operands somewhere in the cited excerpts. The earlier
+report captured the final rejection text, so many original claim and
+citation combinations could not be reconstructed.
 
-Two initial reasoning issues involving arithmetic and
-false precision were addressed through stronger generation
-instructions and targeted retests.
+The 2026-12-11 review passed **48/50** with zero API errors. Development passed
+17/17, additional evaluation 13/13, and expanded evaluation 18/20. The two
+remaining failures are Microsoft's FY2024 total assets and operating cash
+flow. Their source rows contain the expected figures. The units and year
+headers are eight and ten PDF pages before the cited rows, beyond the
+validator's bounded context. See the candidates, flags, and chunks in the
+[review-branch answers](evaluation/review_2026-12-11/answers.json).
 
-Citation validation supports individual identifiers,
-grouped citations and citation ranges.
+The current check verifies the expected number, cited operands, citation
+identifiers and guard result. Semantic support for each claim requires
+further verification.
 
-### Evaluation Limitations
+Citation grounding checks identified company, metric, period, scale, and sign
+where the statement layout supplies those details. It can use bounded
+preceding context to interpret a cited row. Complex comparisons and
+unsupported table layouts can still be rejected. The causal check applies
+to recognized attribution wording and driver labels and requires an explicit
+cited explanation. It does not detect every possible paraphrase or validate
+all narrative claims.
+[Small live prompt comparison](evaluation/review_2026-12-11/prompt_comparison.json)
 
-- Numerical matching does not establish semantic correctness.
-- The benchmark includes development questions and is not
-  an independent external evaluation.
-- Reference values have been checked for numerical presence;
-  complete semantic verification remains unfinished.
-- Citation validation checks identifiers, not factual entailment.
-- LLM-generated arithmetic is not independently verified
-  by a deterministic calculation engine.
-- Calculations using rounded financial disclosures are estimates.
-- Retrieval benchmarks use a five-result evidence budget,
-  while the application may retrieve additional context.
-- Latency depends on hardware, API availability and caching.
-- Results do not guarantee hallucination-free operation.
-
-Historical benchmark results and evaluation scripts are
-retained in the evaluation directory.
+In the NVIDIA comparison, all three prompt variants reported 217%.
+The earlier variants' answers failed the review guard. The final variant
+cited the 217% rate and withheld an explanation because the retrieved
+passages did not connect the growth to a cause. The filing separately
+contains explicit demand commentary, which this run did not retrieve.
 
 ## Installation
 
@@ -223,8 +223,10 @@ configured Gemini account.
 
 ## Dataset Setup
 
-The V2 dataset PDFs and generated FAISS index are not
-included in the repository.
+The review branch includes the prebuilt index under [storage/](storage).
+It contains 10,668 chunks at 384 embedding dimensions from 15 Form 10-K
+filings. Use this index to reproduce the reported results. The raw source
+PDFs are excluded from Git.
 
 Obtain the relevant Form 10-K filings from company
 investor relations websites or SEC EDGAR:
@@ -246,11 +248,9 @@ If using alternative PDF versions, update the manifest.
 Different PDF versions may produce different page
 numbers, chunks and benchmark results.
 
-Build the persistent index:
-
-```bash
-python build_index.py
-```
+Run `python build_index.py` only when intentionally building a new index
+from the source PDFs. Benchmark comparisons use the fingerprinted existing
+index and do not require rebuilding it.
 
 ## Run the Streamlit Application
 
@@ -259,7 +259,16 @@ python -m streamlit run app_v2.py
 ```
 
 Select the companies and fiscal years, enter a financial
-research question and inspect the supporting evidence.
+research question and inspect the supporting evidence. The MCP Playground
+uses a real MCP session in the Streamlit process. For local research without
+Redis, Streamlit can start without a secrets file and the gateway reports
+`BYPASS`. With a configured Streamlit `REDIS_URL` using TLS, Cache Analytics
+shows the embedded gateway's Redis status. Its optional `CACHE_TTL` defaults
+to 3600 seconds.
+
+The hosted URL returned HTTP 200 during review. The last verified deployment
+branch tip was `c2813ff`. The review branch was evaluated locally. The hosted
+UI, actual deployed SHA, and cloud Redis were not independently verified.
 
 Example questions:
 
@@ -310,38 +319,38 @@ Install development dependencies:
 pip install -r requirements-dev.txt
 ```
 
-Run the automated test suite:
+Run the full RAG suite with the existing index:
 
-```bash
-python -m pytest tests -v
+```powershell
+.\venv\Scripts\python.exe -m pytest tests -q
 ```
 
-| Test Category | Tests |
-|---|---:|
-| Core functionality | 11 |
-| API endpoints | 11 |
-| Context expansion | 7 |
-| Generator reliability | 8 |
-| Query enrichment | 5 |
-| Financial retrieval improvements | 20 |
-| Citation validation | 10 |
-| Total | 72 |
-
-API and generator tests use mocked dependencies and
-do not require live Gemini requests.
+The review run passed 254 tests with 13 LangSmith deprecation warnings.
+Local Streamlit Research and MCP Playground, standalone FastAPI, the
+standalone Redis gateway, and stdio MCP returned the same Apple FY2024
+revenue and four sources. Unavailable scope and upstream failure were
+checked in the local stack.
+[Redis API Cache](https://github.com/Cyfox-WarZ/REDIS-API-CACHE) ·
+[Financial MCP Server](https://github.com/Cyfox-WarZ/FINANCIAL-MCP-SERVER)
 
 ## Reproduce the Evaluation
 
-After building the index:
+Use the existing FAISS artifacts and the repository virtual environment.
 
-```bash
-python -m evaluation.verify_references
-python -m evaluation.benchmark_retrieval
-python -m evaluation.benchmark_answers
+```powershell
+.\venv\Scripts\python.exe -m evaluation.verify_references
+.\venv\Scripts\python.exe -m evaluation.benchmark_retrieval
+.\venv\Scripts\python.exe -m evaluation.benchmark_reranking
+.\venv\Scripts\python.exe -m evaluation.benchmark_answers --capture-candidates
+.\venv\Scripts\python.exe -m evaluation.compare_generation
 ```
 
-The generation benchmark requires a configured Gemini
-API key and may consume API quota.
+Each run creates a fresh output under `evaluation/local_runs/`. An explicit
+`--output` can select another new path. The two generation commands use
+the configured Gemini key. The prompt comparison uses the `c2813ff` Git
+history, so a shallow clone may need the referenced commit. Initialization
+and between-question sleeps are excluded from the reported per-case
+latencies. The generated answer path includes remote model time.
 
 ## Repository Structure
 
@@ -372,7 +381,7 @@ financial-rag/
 |   +-- pipeline_baseline.py
 |-- evaluation/
 |-- tests/
-+-- storage/ (generated locally)
++-- storage/ (prebuilt files on the deployment and review branches)
 ```
 
 ## Current Limitations and Future Work
@@ -383,8 +392,8 @@ financial-rag/
 - API performance depends on external model availability.
 - The local API does not implement authentication or
   production-grade concurrency.
-- Future work includes Redis-backed caching and MCP
-  integration.
+- The Redis cache and MCP tools support the local integration. The demo uses
+  an embedded gateway and MCP session.
 
 ## Version History
 
@@ -438,3 +447,10 @@ Complex claims, company attribution and growth calculations
 require further validation. Internal retrieval benchmarks do
 not establish general accuracy. Production authentication
 and automated dataset acquisition remain outside this release.
+
+### Review branch, 2026-12-11
+
+The review extends statement routing for annual net income and operating
+income, carries split statement context into validation, checks explicit
+causal explanations, and verifies local startup without Redis secrets.
+Version numbers and the deployment branch were preserved.
