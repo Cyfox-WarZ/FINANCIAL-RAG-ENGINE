@@ -5,6 +5,9 @@ CAUSE = re.compile(
     r"\b(?:driven by|due to|caused by|attributable to|attributed to|resulted from)\b",
     re.I,
 )
+CAUSE_LABEL = re.compile(
+    r"\b(?:drivers?|causes?|reasons?)\s*:", re.I
+)
 SENTENCE_END = re.compile(r"[.!?](?=\s|$)")
 CITATION = re.compile(r"\[\s*S\d[^\]\n]*\]")
 
@@ -25,10 +28,13 @@ def causal_clauses(text):
 def validate_causal_grounding(answer, evidence, citation_validator):
     unsupported = []
     for line in answer.splitlines():
-        claims = list(causal_clauses(CITATION.sub("", line)))
-        if not claims:
-            continue
+        text = CITATION.sub("", line)
+        claims = list(causal_clauses(text))
         ids = citation_validator(line, evidence)["valid_ids"]
+        if not claims:
+            if CAUSE_LABEL.search(text) or CAUSE.search(text):
+                unsupported.append({"claim": line, "cited_sources": ids})
+            continue
         cited_clauses = [
             clause for source_id in ids
             for clause in causal_clauses(evidence[source_id - 1].get("text", ""))

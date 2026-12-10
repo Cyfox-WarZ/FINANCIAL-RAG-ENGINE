@@ -10,7 +10,7 @@ METRIC_PATTERNS = {
     "gross_profit": r"\bgross profit\b",
     "operating_cash_flow": (
         r"\b(?:operating cash flow|cash (?:flow )?from operations|"
-        r"cash provided by operating activities)\b"
+        r"(?:net )?cash (?:(?:provided|generated) by|from) operating activities)\b"
     ),
     "operating_income": r"\b(?:operating income|income from operations)\b",
     "net_income": r"\bnet income\b",

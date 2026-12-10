@@ -122,9 +122,11 @@ RULES:
 18. For a single exact figure, use one line naming the company,
     fiscal period and metric. Give the amount in the requested units
     with its citations. Omit alternate amounts and rounded equivalents.
-19. For explanations of cause, quote the cited filing's explicit
-    explanation. If it does not state a cause, report the supported
-    facts and say that the cause is unclear.
+19. For explanations of cause, quote a complete cited sentence that
+    explicitly connects the outcome to a cause. Product or event
+    highlights alone do not establish a cause. If the passages do not
+    establish the cause, report the supported facts and say that the
+    cause is unclear. Do not use a drivers heading to introduce a list.
 
 
 FINANCIAL EVIDENCE:
