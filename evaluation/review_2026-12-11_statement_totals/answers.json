@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "AAPL-2023-revenue",
+    "split": "development",
+    "expected_value": 383285,
+    "answer": "- **AAPL FY2023 Revenue:** $383,285 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      383285
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 1,
+        "page": 31,
+        "chunk_id": "AAPL-2023-p31-c0",
+        "matched_values": [
+          383285
+        ],
+        "text": "Apple Inc.\n\n                                    CONSOLIDATED STATEMENTS OF OPERATIONS\n                                    (In millions, except number of shares, which are reflected in thousands, and per-share amounts)\n\n\n                                                                                                                  Years ended\n                                                                                      September 30,       September 24,       September 25,\n                                                                                             2023                2022                2021\nNet sales:\n  Products                                                                    $        298,085  $        316,199  $        297,392\n  Services                                                                                     85,200             78,129             68,425\n     Total net sales                                                                           383,285            394,328            365,817"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.02,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "AAPL-2024-revenue",
+    "split": "development",
+    "expected_value": 391035,
+    "answer": "- **AAPL FY2024 Revenue:** $391,035 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      391035
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 1,
+        "page": 32,
+        "chunk_id": "AAPL-2024-p32-c0",
+        "matched_values": [
+          391035
+        ],
+        "text": "Apple Inc.\n\n                                    CONSOLIDATED STATEMENTS OF OPERATIONS\n                                    (In millions, except number of shares, which are reflected in thousands, and per-share amounts)\n\n\n                                                                                                                  Years ended\n                                                                                      September 28,       September 30,       September 24,\n                                                                                             2024                2023                2022\nNet sales:\n  Products                                                                    $        294,866  $        298,085  $        316,199\n  Services                                                                                     96,169             85,200             78,129\n     Total net sales                                                                           391,035            383,285            394,328"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.011,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "AAPL-2025-revenue",
+    "split": "development",
+    "expected_value": 416161,
+    "answer": "- **AAPL FY2025 Revenue:** $416,161 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      416161
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 1,
+        "page": 32,
+        "chunk_id": "AAPL-2025-p32-c0",
+        "matched_values": [
+          416161
+        ],
+        "text": "Apple Inc.\n\n                                    CONSOLIDATED STATEMENTS OF OPERATIONS\n                                    (In millions, except number of shares, which are reflected in thousands, and per-share amounts)\n\n\n                                                                                                                  Years ended\n                                                                                      September 27,       September 28,       September 30,\n                                                                                             2025                2024                2023\nNet sales:\n  Products                                                                    $        307,003  $        294,866  $        298,085\n  Services                                                                                   109,158             96,169             85,200\n     Total net sales                                                                           416,161            391,035            383,285"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.009,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "AAPL-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 96995,
+    "answer": "- **AAPL FY2023 Net income:** $96,995 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      96995
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 31,
+        "chunk_id": "AAPL-2023-p31-c2",
+        "matched_values": [
+          96995
+        ],
+        "text": "Operating income                                                                              114,301            119,437            108,949\nOther income/(expense), net                                                                              (565)                (334)              258\nIncome before provision for income taxes                                                          113,736            119,103            109,207\nProvision for income taxes                                                                       16,741             19,300             14,527\nNet income                                                                   $          96,995  $          99,803  $          94,680\n\n\nEarnings per share:\n    Basic                                                                    $            6.16  $            6.15  $            5.67\n    Diluted                                                                   $            6.13  $             6.11  $            5.61"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.013,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "AAPL-2024-net_income",
+    "split": "development",
+    "expected_value": 93736,
+    "answer": "- **AAPL FY2024 Net income:** $93,736 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      93736
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 32,
+        "chunk_id": "AAPL-2024-p32-c2",
+        "matched_values": [
+          93736
+        ],
+        "text": "Operating income                                                                            123,216            114,301            119,437\nOther income/(expense), net                                                                  269                 (565)                (334)\nIncome before provision for income taxes                                                        123,485            113,736            119,103\nProvision for income taxes                                                                       29,749             16,741             19,300\nNet income                                                                   $          93,736  $          96,995  $          99,803\n\n\nEarnings per share:\n    Basic                                                                    $             6.11  $            6.16  $            6.15\n    Diluted                                                                   $            6.08  $            6.13  $             6.11"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.013,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "AAPL-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 112010,
+    "answer": "- **AAPL FY2025 Net income:** $112,010 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      112010
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 32,
+        "chunk_id": "AAPL-2025-p32-c2",
+        "matched_values": [
+          112010
+        ],
+        "text": "Operating income                                                                            133,050            123,216            114,301\nOther income/(expense), net                                                                              (321)              269                 (565)\nIncome before provision for income taxes                                                        132,729            123,485            113,736\nProvision for income taxes                                                                       20,719             29,749             16,741\nNet income                                                                   $         112,010  $          93,736  $          96,995\n\n\nEarnings per share:\n    Basic                                                                    $            7.49  $             6.11  $            6.16\n    Diluted                                                                   $            7.46  $            6.08  $            6.13"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.015,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2023-revenue",
+    "split": "development",
+    "expected_value": 307394,
+    "answer": "- **GOOGL FY2023 Revenue:** $307,394 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      307394
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 53,
+        "chunk_id": "GOOGL-2023-p53-c1",
+        "matched_values": [
+          307394
+        ],
+        "text": "Year Ended December 31,\n                                                                                2021          2022          2023\nRevenues                                                     $  257,637  $  282,836  $  307,394\nCosts and expenses:\n    Cost of revenues                                                   110,939     126,203     133,332\n   Research and development                                           31,562       39,500       45,427\n    Sales and marketing                                                 22,912       26,567       27,917\n    General and administrative                                            13,510       15,724       16,425\nTotal costs and expenses                                               178,923     207,994     223,101\nIncome from operations                                                  78,714       74,842       84,293\nOther income (expense), net                                              12,020        (3,514)       1,424\nIncome before income taxes                                              90,734       71,328       85,717"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.004,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2024-revenue",
+    "split": "development",
+    "expected_value": 350018,
+    "answer": "- **GOOGL FY2024 Revenue:** $350,018 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      350018
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 54,
+        "chunk_id": "GOOGL-2024-p54-c1",
+        "matched_values": [
+          350018
+        ],
+        "text": "Year Ended December 31,\n                                                                                2022          2023          2024\nRevenues                                                     $  282,836  $  307,394  $  350,018\nCosts and expenses:\n    Cost of revenues                                                   126,203     133,332     146,306\n   Research and development                                           39,500       45,427       49,326\n    Sales and marketing                                                 26,567       27,917       27,808\n    General and administrative                                            15,724       16,425       14,188\nTotal costs and expenses                                               207,994     223,101     237,628\nIncome from operations                                                  74,842       84,293     112,390\nOther income (expense), net                                                    (3,514)       1,424        7,425\nIncome before income taxes                                              71,328       85,717     119,815"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.005,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2025-revenue",
+    "split": "development",
+    "expected_value": 402836,
+    "answer": "- **GOOGL FY2025 Revenue:** $402,836 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      402836
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 50,
+        "chunk_id": "GOOGL-2025-p50-c1",
+        "matched_values": [
+          402836
+        ],
+        "text": "Alphabet Inc.\n                                 CONSOLIDATED STATEMENTS OF INCOME\n                                                       (in millions, except per share amounts)\n                                                                                                                Year Ended December 31,\n                                                                                                 2023              2024              2025\nRevenues                                                                 $     307,394  $     350,018  $     402,836\nCosts and expenses:\n    Cost of revenues                                                                   133,332        146,306        162,535\n   Research and development                                                            45,427          49,326          61,087\n    Sales and marketing                                                                  27,917          27,808          28,693\n    General and administrative                                                            16,425          14,188          21,482"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.006,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 73795,
+    "answer": "- **GOOGL FY2023 Net income:** $73,795 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      73795
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 53,
+        "chunk_id": "GOOGL-2023-p53-c2",
+        "matched_values": [
+          73795
+        ],
+        "text": "Income before income taxes                                              90,734       71,328       85,717\nProvision for income taxes                                                14,701       11,356       11,922\nNet income                                                    $   76,033  $   59,972  $   73,795"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.013,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2024-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 100118,
+    "answer": "- **GOOGL FY2024 Net income:** $100,118 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      100118
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 54,
+        "chunk_id": "GOOGL-2024-p54-c2",
+        "matched_values": [
+          100118
+        ],
+        "text": "Income before income taxes                                              71,328       85,717     119,815\nProvision for income taxes                                                11,356       11,922       19,697\nNet income                                                    $   59,972  $   73,795  $  100,118"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.013,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 132170,
+    "answer": "- **GOOGL FY2025 Net income:** $132,170 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      132170
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 50,
+        "chunk_id": "GOOGL-2025-p50-c2",
+        "matched_values": [
+          132170
+        ],
+        "text": "General and administrative                                                            16,425          14,188          21,482\nTotal costs and expenses                                                               223,101        237,628        273,797\nIncome from operations                                                                  84,293         112,390        129,039\nOther income (expense), net                                                                1,424           7,425          29,787\nIncome before income taxes                                                              85,717         119,815        158,826\nProvision for income taxes                                                                  11,922          19,697          26,656\nNet income                                                                $      73,795  $     100,118  $     132,170"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.011,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2023-revenue",
+    "split": "development",
+    "expected_value": 211915,
+    "answer": "- **MSFT FY2023 Revenue:** $211,915 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      211915
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 176,
+        "chunk_id": "MSFT-2023-p176-c0",
+        "matched_values": [
+          211915
+        ],
+        "text": "97,014\n\n\n\n\n\nTotal revenue\n\n\n211,915\n\n\n\n\n198,270"
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.007,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2024-revenue",
+    "split": "development",
+    "expected_value": 245122,
+    "answer": "- **MSFT FY2024 Revenue:** $245,122 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      245122
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 178,
+        "chunk_id": "MSFT-2024-p178-c0",
+        "matched_values": [
+          245122
+        ],
+        "text": "180,349\n\n\n\n147,216\n\n\n\n125,538\n\n\n\n\n\nTotal revenue\n\n\n245,122"
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.005,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2025-revenue",
+    "split": "development",
+    "expected_value": 281724,
+    "answer": "- **MSFT FY2025 Revenue:** $281,724 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      281724
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 160,
+        "chunk_id": "MSFT-2025-p160-c0",
+        "matched_values": [
+          281724
+        ],
+        "text": "Total revenue\n\n\n281,724\n\n\n\n\n245,122\n\n\n\n\n211,915"
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.004,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 72361,
+    "answer": "- **MSFT FY2023 Net income:** $72,361 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      72361
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 14,
+        "page": 186,
+        "chunk_id": "MSFT-2023-p186-c0",
+        "matched_values": [
+          72361
+        ],
+        "text": "9,831\n\n\n\n\n\nNet income\n\n\n$\n72,361"
+      },
+      {
+        "source_id": 21,
+        "page": 193,
+        "chunk_id": "MSFT-2023-p193-c0",
+        "matched_values": [
+          72361
+        ],
+        "text": "$\n72,361\n\n\n\n$\n72,738\n\n\n\n$\n61,271"
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.013,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2024-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 88136,
+    "answer": "- **MSFT FY2024 Net income:** $88,136 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      88136
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 15,
+        "page": 189,
+        "chunk_id": "MSFT-2024-p189-c0",
+        "matched_values": [
+          88136
+        ],
+        "text": "$\n88,136\n\n\n\n$\n72,361\n\n\n\n$\n72,738"
+      },
+      {
+        "source_id": 21,
+        "page": 195,
+        "chunk_id": "MSFT-2024-p195-c0",
+        "matched_values": [
+          88136
+        ],
+        "text": "Net income\n\n\n$\n88,136\n\n\n\n$\n72,361\n\n\n\n$\n72,738"
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.016,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 101832,
+    "answer": "- **MSFT FY2025 Net income:** $101,832 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      101832
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 14,
+        "page": 170,
+        "chunk_id": "MSFT-2025-p170-c0",
+        "matched_values": [
+          101832
+        ],
+        "text": "16,950\n\n\n\n\n\nNet income\n\n\n$\n101,832\n\n\n\n$\n88,136"
+      },
+      {
+        "source_id": 21,
+        "page": 177,
+        "chunk_id": "MSFT-2025-p177-c0",
+        "matched_values": [
+          101832
+        ],
+        "text": "101,832\n\n\n\n$\n88,136\n\n\n\n$\n72,361"
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.011,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2023-revenue",
+    "split": "development",
+    "expected_value": 26974,
+    "answer": "- **NVDA FY2023 Revenue:** $26,974 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      26974
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 54,
+        "chunk_id": "NVDA-2023-p54-c1",
+        "matched_values": [
+          26974
+        ],
+        "text": "NVIDIA CORPORATION AND SUBSIDIARIES\n                                 CONSOLIDATED STATEMENTS OF INCOME\n                                                          (In millions, except per share data)\n                                                                                           Year Ended\n                                                                        January 29,      January 30,      January 31,\n                                                                          2023            2022            2021\nRevenue                                                             $        26,974  $        26,914  $        16,675\n     Cost of revenue                                                                   11,618             9,439             6,279\nGross profit                                                                          15,356           17,475           10,396\nOperating expenses\n     Research and development                                                         7,339             5,268             3,924"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.008,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2024-revenue",
+    "split": "development",
+    "expected_value": 60922,
+    "answer": "- **NVDA FY2024 Revenue:** $60,922 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      60922
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 50,
+        "chunk_id": "NVDA-2024-p50-c1",
+        "matched_values": [
+          60922
+        ],
+        "text": "NVIDIA Corporation and Subsidiaries\n                                                   Consolidated Statements of Income\n                                                                   (In millions, except per share data)\n                                                                                                     Year Ended\n                                                                            Jan 28, 2024       Jan 29, 2023       Jan 30, 2022\n Revenue                                                                   $          60,922  $          26,974  $          26,914\n       Cost of revenue                                                                        16,621              11,618               9,439\n Gross profit                                                                                 44,301             15,356             17,475\n  Operating expenses\n       Research and development                                                                8,675               7,339               5,268"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.004,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2025-revenue",
+    "split": "development",
+    "expected_value": 130497,
+    "answer": "- **NVDA FY2025 Revenue:** $130,497 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      130497
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 52,
+        "chunk_id": "NVDA-2025-p52-c1",
+        "matched_values": [
+          130497
+        ],
+        "text": "Year Ended\n                                                                            Jan 26, 2025       Jan 28, 2024       Jan 29, 2023\n Revenue                                                                   $        130,497  $          60,922  $          26,974\n       Cost of revenue                                                                        32,639             16,621              11,618\n Gross profit                                                                                 97,858             44,301             15,356\n  Operating expenses\n       Research and development                                                              12,914               8,675               7,339\n        Sales, general and administrative                                                           3,491               2,654               2,440\n        Acquisition termination cost                                  \u2014         \u2014               1,353"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.006,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 4368,
+    "answer": "- **NVDA FY2023 Net income:** $4,368 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      4368
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 54,
+        "chunk_id": "NVDA-2023-p54-c3",
+        "matched_values": [
+          4368
+        ],
+        "text": "Other income (expense), net                                                               (43)              (100)              (123)\nIncome before income tax                                                               4,181             9,941             4,409\nIncome tax expense (benefit)                                                                  (187)            189              77\nNet income                                                           $         4,368  $         9,752  $         4,332"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.014,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2024-net_income",
+    "split": "development",
+    "expected_value": 29760,
+    "answer": "- **NVDA FY2024 Net income:** $29,760 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      29760
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 50,
+        "chunk_id": "NVDA-2024-p50-c3",
+        "matched_values": [
+          29760
+        ],
+        "text": "Other, net                                                                          237                   (48)              107\n         Other income (expense), net                                                        846                   (43)                (100)\n Income before income tax                                                                     33,818               4,181               9,941\n Income tax expense (benefit)                                                                     4,058                 (187)              189\n Net income                                                                 $          29,760  $           4,368  $           9,752"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.011,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 72880,
+    "answer": "- **NVDA FY2025 Net income:** $72,880 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      72880
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 52,
+        "chunk_id": "NVDA-2025-p52-c3",
+        "matched_values": [
+          72880
+        ],
+        "text": "Income before income tax                                                                     84,026             33,818               4,181\n Income tax expense (benefit)                                                                    11,146               4,058                 (187)\n Net income                                                                 $          72,880  $          29,760  $           4,368"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.012,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "META-2023-revenue",
+    "split": "development",
+    "expected_value": 134902,
+    "answer": "- **META FY2023 Revenue:** $134,902 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      134902
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 92,
+        "chunk_id": "META-2023-p92-c1",
+        "matched_values": [
+          134902
+        ],
+        "text": "2023             2022             2021\nRevenue                                                     $     134,902  $     116,609  $     117,929\nCosts and expenses:\n  Cost of revenue                                                         25,959         25,249         22,649\n  Research and development                                               38,483         35,338         24,655\n  Marketing and sales                                                     12,301         15,262         14,043\n  General and administrative                                               11,408         11,816          9,829\n    Total costs and expenses                                              88,151         87,665         71,176\nIncome from operations                                                  46,751         28,944         46,753\nInterest and other income (expense), net                                     677            (125)          531\nIncome before provision for income taxes                                    47,428         28,819         47,284"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.006,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "META-2024-revenue",
+    "split": "development",
+    "expected_value": 164501,
+    "answer": "- **META FY2024 Revenue:** $164,501 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      164501
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 89,
+        "chunk_id": "META-2024-p89-c1",
+        "matched_values": [
+          164501
+        ],
+        "text": "2024             2023             2022\nRevenue                                                     $     164,501  $     134,902  $     116,609\nCosts and expenses:\n  Cost of revenue                                                         30,161         25,959         25,249\n  Research and development                                               43,873         38,483         35,338\n  Marketing and sales                                                     11,347         12,301         15,262\n  General and administrative                                                 9,740         11,408         11,816\n    Total costs and expenses                                              95,121         88,151         87,665\nIncome from operations                                                  69,380         46,751         28,944\nInterest and other income (expense), net                                       1,283           677            (125)\nIncome before provision for income taxes                                    70,663         47,428         28,819"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.006,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "META-2025-revenue",
+    "split": "development",
+    "expected_value": 200966,
+    "answer": "- **META FY2025 Revenue:** $200,966 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      200966
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 90,
+        "chunk_id": "META-2025-p90-c1",
+        "matched_values": [
+          200966
+        ],
+        "text": "Year Ended December 31,\n                                                                                                       2025                  2024                  2023\nRevenue                                                                    $         200,966  $         164,501  $         134,902\nCosts and expenses:\n  Cost of revenue                                                                              36,175              30,161              25,959\n  Research and development                                                                    57,372              43,873              38,483\n  Marketing and sales                                                                           11,991              11,347              12,301\n  General and administrative                                                                    12,152               9,740              11,408\n    Total costs and expenses                                                                  117,690              95,121              88,151"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.006,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "META-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 39098,
+    "answer": "- **META FY2023 Net income:** $39,098 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      39098
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 92,
+        "chunk_id": "META-2023-p92-c2",
+        "matched_values": [
+          39098
+        ],
+        "text": "Income before provision for income taxes                                    47,428         28,819         47,284\nProvision for income taxes                                                   8,330          5,619          7,914\nNet income                                                   $      39,098  $      23,200  $      39,370\nEarnings per share attributable to Class A and Class B common\nstockholders:\n  Basic                                                      $       15.19  $        8.63  $       13.99\n  Diluted                                                    $       14.87  $        8.59  $       13.77\nWeighted-average shares used to compute earnings per share\nattributable to Class A and Class B common stockholders:\n  Basic                                                                    2,574          2,687          2,815\n  Diluted                                                                  2,629          2,702          2,859"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.015,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "META-2024-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 62360,
+    "answer": "- **META FY2024 Net income:** $62,360 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      62360
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 89,
+        "chunk_id": "META-2024-p89-c2",
+        "matched_values": [
+          62360
+        ],
+        "text": "Income before provision for income taxes                                    70,663         47,428         28,819\nProvision for income taxes                                                   8,303          8,330          5,619\nNet income                                                   $      62,360  $      39,098  $      23,200\nEarnings per share:\n  Basic                                                      $       24.61  $       15.19  $        8.63\n  Diluted                                                    $       23.86  $       14.87  $        8.59\nWeighted-average shares used to compute earnings per share:\n  Basic                                                                    2,534          2,574          2,687\n  Diluted                                                                  2,614          2,629          2,702"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.012,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "META-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 60458,
+    "answer": "- **META FY2025 Net income:** $60,458 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      60458
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 90,
+        "chunk_id": "META-2025-p90-c2",
+        "matched_values": [
+          60458
+        ],
+        "text": "Total costs and expenses                                                                  117,690              95,121              88,151\nIncome from operations                                                                       83,276              69,380              46,751\nInterest and other income, net                                                                      2,656               1,283               677\nIncome before provision for income taxes                                                         85,932              70,663              47,428\nProvision for income taxes                                                                      25,474               8,303               8,330\nNet income                                                                  $          60,458  $          62,360  $          39,098\nEarnings per share:\n  Basic                                                                     $           23.98  $           24.61  $           15.19\n  Diluted                                                                    $           23.49  $           23.86  $           14.87\nWeighted-average shares used to compute earnings per share:"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.012,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "AAPL-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 180683,
+    "answer": "- **AAPL FY2024 Gross profit:** $180,683 million [S1] [S2] [S3] [S4]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      180683
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 32,
+        "chunk_id": "AAPL-2024-p32-c1",
+        "matched_values": [
+          180683
+        ],
+        "text": "Cost of sales:\n  Products                                                                                  185,233            189,282            201,471\n  Services                                                                                       25,119             24,855             22,075\n     Total cost of sales                                                                        210,352            214,137            223,546\n       Gross margin                                                                        180,683            169,148            170,782\n\n\nOperating expenses:\n    Research and development                                                                  31,370             29,915             26,251\n     Selling, general and administrative                                                            26,097             24,932             25,094\n         Total operating expenses                                                                57,467             54,847             51,345"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.014,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "AAPL-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 123216,
+    "answer": "- **AAPL FY2024 Operating income:** $123,216 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      123216
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 32,
+        "chunk_id": "AAPL-2024-p32-c2",
+        "matched_values": [
+          123216
+        ],
+        "text": "Operating income                                                                            123,216            114,301            119,437\nOther income/(expense), net                                                                  269                 (565)                (334)\nIncome before provision for income taxes                                                        123,485            113,736            119,103\nProvision for income taxes                                                                       29,749             16,741             19,300\nNet income                                                                   $          93,736  $          96,995  $          99,803\n\n\nEarnings per share:\n    Basic                                                                    $             6.11  $            6.16  $            6.15\n    Diluted                                                                   $            6.08  $            6.13  $             6.11"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.01,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "AAPL-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 118254,
+    "answer": "* Apple, fiscal year 2024, cash generated by operating activities: $118,254 million [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      118254
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 36,
+        "chunk_id": "AAPL-2024-p36-c2",
+        "matched_values": [
+          118254
+        ],
+        "text": "Inventories                                                                                                 (1,046)                (1,618)               1,484\n    Other current and non-current assets                                                                      (11,731)                (5,684)                (6,499)\n    Accounts payable                                                                                   6,020                (1,889)               9,448\n    Other current and non-current liabilities                                                              15,552                3,031                6,110\n      Cash generated by operating activities                                                           118,254             110,543             122,151"
+      }
+    ],
+    "source_count": 9,
+    "automated_pass": true,
+    "latency_seconds": 5.297,
+    "error": null,
+    "generated_candidate": "* Apple, fiscal year 2024, cash generated by operating activities: $118,254 million [S4]"
+  },
+  {
+    "id": "AAPL-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 364980,
+    "answer": "* Apple, fiscal year 2024, total assets: $364,980 million [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      364980
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 5,
+        "page": 34,
+        "chunk_id": "AAPL-2024-p34-c3",
+        "matched_values": [
+          364980
+        ],
+        "text": "Non-current assets:\n    Marketable securities                                                                                         91,479             100,544\n     Property, plant and equipment, net                                                                              45,680              43,715\n    Other non-current assets                                                                                      74,834              64,758\n         Total non-current assets                                                                                   211,993             209,017\n              Total assets                                                                       $          364,980  $          352,583"
+      }
+    ],
+    "source_count": 10,
+    "automated_pass": true,
+    "latency_seconds": 4.863,
+    "error": null,
+    "generated_candidate": "* Apple, fiscal year 2024, total assets: $364,980 million [S5]"
+  },
+  {
+    "id": "GOOGL-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 203712,
+    "answer": "- **GOOGL FY2024 Gross profit:** $203,712 million [S1] [S2] [S3] [S4]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      350018,
+      146306
+    ],
+    "missing_cited_values": [],
+    "reference_type": "calculated",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 54,
+        "chunk_id": "GOOGL-2024-p54-c1",
+        "matched_values": [
+          350018,
+          146306
+        ],
+        "text": "Year Ended December 31,\n                                                                                2022          2023          2024\nRevenues                                                     $  282,836  $  307,394  $  350,018\nCosts and expenses:\n    Cost of revenues                                                   126,203     133,332     146,306\n   Research and development                                           39,500       45,427       49,326\n    Sales and marketing                                                 26,567       27,917       27,808\n    General and administrative                                            15,724       16,425       14,188\nTotal costs and expenses                                               207,994     223,101     237,628\nIncome from operations                                                  74,842       84,293     112,390\nOther income (expense), net                                                    (3,514)       1,424        7,425\nIncome before income taxes                                              71,328       85,717     119,815"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.014,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 112390,
+    "answer": "- **GOOGL FY2024 Operating income:** $112,390 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      112390
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 54,
+        "chunk_id": "GOOGL-2024-p54-c1",
+        "matched_values": [
+          112390
+        ],
+        "text": "Year Ended December 31,\n                                                                                2022          2023          2024\nRevenues                                                     $  282,836  $  307,394  $  350,018\nCosts and expenses:\n    Cost of revenues                                                   126,203     133,332     146,306\n   Research and development                                           39,500       45,427       49,326\n    Sales and marketing                                                 26,567       27,917       27,808\n    General and administrative                                            15,724       16,425       14,188\nTotal costs and expenses                                               207,994     223,101     237,628\nIncome from operations                                                  74,842       84,293     112,390\nOther income (expense), net                                                    (3,514)       1,424        7,425\nIncome before income taxes                                              71,328       85,717     119,815"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.027,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 125299,
+    "answer": "- **GOOGL FY2024 Operating cash flow:** $125,299 million [S1] [S2]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      125299
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        1,
+        2
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 57,
+        "chunk_id": "GOOGL-2024-p57-c2",
+        "matched_values": [
+          125299
+        ],
+        "text": "Changes in assets and liabilities, net of effects of acquisitions:\n    Accounts receivable, net                                                    (2,317)       (7,833)       (5,891)\n   Income taxes, net                                                  584        523        (2,418)\n    Other assets                                                                (5,046)       (2,143)       (1,397)\n    Accounts payable                                                  707        664        359\n   Accrued expenses and other liabilities                                    3,915        3,937        (1,161)\n   Accrued revenue share                                                     (445)        482        1,059\n    Deferred revenue                                                  367        525        1,043\n       Net cash provided by operating activities                            91,495     101,746     125,299\nInvesting activities\nPurchases of property and equipment                                         (31,485)      (32,251)      (52,535)\nPurchases of marketable securities                                           (78,874)      (77,858)      (86,679)"
+      }
+    ],
+    "source_count": 2,
+    "automated_pass": true,
+    "latency_seconds": 0.01,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "GOOGL-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 450256,
+    "answer": "* Alphabet, fiscal year 2024, total assets: $450,256 million [S2], [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      450256
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        2,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 53,
+        "chunk_id": "GOOGL-2024-p53-c2",
+        "matched_values": [
+          450256
+        ],
+        "text": "Deferred income taxes                                                                     12,169            17,180\nProperty and equipment, net                                                              134,345           171,036\nOperating lease assets                                                                     14,091            13,588\nGoodwill                                                                                 29,198            31,885\nOther non-current assets                                                                   10,051            14,874\n         Total assets                                                       $        402,392  $        450,256\nLiabilities and Stockholders\u2019 Equity\nCurrent liabilities:\n    Accounts payable                                                      $          7,493  $          7,987\n    Accrued compensation and benefits                                                      15,140            15,069\n    Accrued expenses and other current liabilities                                             46,168            51,228"
+      }
+    ],
+    "source_count": 10,
+    "automated_pass": true,
+    "latency_seconds": 5.369,
+    "error": null,
+    "generated_candidate": "* Alphabet, fiscal year 2024, total assets: $450,256 million [S2], [S4]"
+  },
+  {
+    "id": "MSFT-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 171008,
+    "answer": "- **MSFT FY2024 Gross profit:** $171,008 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      171008
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 8,
+        "page": 182,
+        "chunk_id": "MSFT-2024-p182-c0",
+        "matched_values": [
+          171008
+        ],
+        "text": "62,650\n\n\n\n\n\nGross margin\n\n\n\n171,008"
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.021,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 109433,
+    "answer": "- **MSFT FY2024 Operating income:** $109,433 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      109433
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 11,
+        "page": 185,
+        "chunk_id": "MSFT-2024-p185-c0",
+        "matched_values": [
+          109433
+        ],
+        "text": "5,900\n\n\n\n\n\nOperating income\n\n\n\n109,433\n\n\n\n\n\n88,523"
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.017,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 118548,
+    "answer": "- **MSFT FY2024 Operating cash flow:** $118,548 million [S1] [S2] [S12]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      118548
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 3,
+      "unique_citations": 3,
+      "valid_ids": [
+        1,
+        2,
+        12
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 12,
+        "page": 232,
+        "chunk_id": "MSFT-2024-p232-c0",
+        "matched_values": [
+          118548
+        ],
+        "text": "Net cash from operations\n\n\n\n118,548\n\n\n\n\n\n87,582\n\n\n\n\n\n89,035"
+      }
+    ],
+    "source_count": 12,
+    "automated_pass": true,
+    "latency_seconds": 0.009,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "MSFT-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 512163,
+    "answer": "- **MSFT FY2024 Total assets:** $512,163 million [S1] [S9]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      512163
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        1,
+        9
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 9,
+        "page": 209,
+        "chunk_id": "MSFT-2024-p209-c0",
+        "matched_values": [
+          512163
+        ],
+        "text": "Total assets\n\n\n$\n512,163\n\n\n\n$\n411,976"
+      }
+    ],
+    "source_count": 9,
+    "automated_pass": true,
+    "latency_seconds": 0.03,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 44301,
+    "answer": "- **NVDA FY2024 Gross profit:** $44,301 million [S1] [S2] [S3] [S4] [S5]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      44301
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 50,
+        "chunk_id": "NVDA-2024-p50-c1",
+        "matched_values": [
+          44301
+        ],
+        "text": "NVIDIA Corporation and Subsidiaries\n                                                   Consolidated Statements of Income\n                                                                   (In millions, except per share data)\n                                                                                                     Year Ended\n                                                                            Jan 28, 2024       Jan 29, 2023       Jan 30, 2022\n Revenue                                                                   $          60,922  $          26,974  $          26,914\n       Cost of revenue                                                                        16,621              11,618               9,439\n Gross profit                                                                                 44,301             15,356             17,475\n  Operating expenses\n       Research and development                                                                8,675               7,339               5,268"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.014,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 32972,
+    "answer": "- **NVDA FY2024 Operating income:** $32,972 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      32972
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 50,
+        "chunk_id": "NVDA-2024-p50-c2",
+        "matched_values": [
+          32972
+        ],
+        "text": "Research and development                                                                8,675               7,339               5,268\n        Sales, general and administrative                                                           2,654               2,440               2,166\n        Acquisition termination cost                                  \u2014               1,353         \u2014\n           Total operating expenses                                                                11,329              11,132               7,434\n  Operating income                                                                            32,972               4,224             10,041\n        Interest income                                                                     866               267                29\n        Interest expense                                                                                (257)                (262)                (236)\n        Other, net                                                                          237                   (48)              107"
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.014,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "NVDA-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 28090,
+    "answer": "* NVIDIA, Fiscal Year 2024, Net cash provided by operating activities: $28,090 million [S3], [S6]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      28090
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        3,
+        6
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 42,
+        "chunk_id": "NVDA-2024-p42-c1",
+        "matched_values": [
+          28090
+        ],
+        "text": "(In millions)\nNet cash provided by operating activities                                                             $          28,090  $           5,641\nNet cash provided by (used in) investing activities                                                      $          (10,566)  $           7,375\nNet cash used in financing activities                                                                 $          (13,633)  $          (11,617)\n\n\nOur investment policy requires the purchase of highly rated fixed income securities, the diversification of investment types and credit exposures, and certain\nmaturity limits on our portfolio.\n\nCash provided by operating activities increased in fiscal year 2024 compared to fiscal year 2023, due to growth in revenue. Accounts receivable balance in fiscal\nyear 2024 reflected $557 million from customer payments received ahead of the invoice due date."
+      }
+    ],
+    "source_count": 13,
+    "automated_pass": true,
+    "latency_seconds": 6.209,
+    "error": null,
+    "generated_candidate": "* NVIDIA, Fiscal Year 2024, Net cash provided by operating activities: $28,090 million [S3], [S6]"
+  },
+  {
+    "id": "NVDA-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 65728,
+    "answer": "* NVIDIA total assets at fiscal year-end for fiscal year 2024 (January 28, 2024): $65,728 million [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      65728
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 5,
+        "page": 52,
+        "chunk_id": "NVDA-2024-p52-c3",
+        "matched_values": [
+          65728
+        ],
+        "text": "Other assets                                                                                                        4,500               3,820\n Total assets                                                                                   $          65,728  $          41,182"
+      }
+    ],
+    "source_count": 9,
+    "automated_pass": true,
+    "latency_seconds": 5.911,
+    "error": null,
+    "generated_candidate": "* NVIDIA total assets at fiscal year-end for fiscal year 2024 (January 28, 2024): $65,728 million [S5]"
+  },
+  {
+    "id": "META-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 134340,
+    "answer": "- **META FY2024 Gross profit:** $134,340 million [S1] [S2] [S3] [S4]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      164501,
+      30161
+    ],
+    "missing_cited_values": [],
+    "reference_type": "calculated",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 89,
+        "chunk_id": "META-2024-p89-c1",
+        "matched_values": [
+          164501,
+          30161
+        ],
+        "text": "2024             2023             2022\nRevenue                                                     $     164,501  $     134,902  $     116,609\nCosts and expenses:\n  Cost of revenue                                                         30,161         25,959         25,249\n  Research and development                                               43,873         38,483         35,338\n  Marketing and sales                                                     11,347         12,301         15,262\n  General and administrative                                                 9,740         11,408         11,816\n    Total costs and expenses                                              95,121         88,151         87,665\nIncome from operations                                                  69,380         46,751         28,944\nInterest and other income (expense), net                                       1,283           677            (125)\nIncome before provision for income taxes                                    70,663         47,428         28,819"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.01,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "META-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 69380,
+    "answer": "- **META FY2024 Operating income:** $69,380 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      69380
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 89,
+        "chunk_id": "META-2024-p89-c1",
+        "matched_values": [
+          69380
+        ],
+        "text": "2024             2023             2022\nRevenue                                                     $     164,501  $     134,902  $     116,609\nCosts and expenses:\n  Cost of revenue                                                         30,161         25,959         25,249\n  Research and development                                               43,873         38,483         35,338\n  Marketing and sales                                                     11,347         12,301         15,262\n  General and administrative                                                 9,740         11,408         11,816\n    Total costs and expenses                                              95,121         88,151         87,665\nIncome from operations                                                  69,380         46,751         28,944\nInterest and other income (expense), net                                       1,283           677            (125)\nIncome before provision for income taxes                                    70,663         47,428         28,819"
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.013,
+    "error": null,
+    "generated_candidate": null
+  },
+  {
+    "id": "META-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 91328,
+    "answer": "* Meta, fiscal year 2024, net cash provided by operating activities: $91,328 million [S2]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      91328
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        2
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 78,
+        "chunk_id": "META-2024-p78-c3",
+        "matched_values": [
+          91328
+        ],
+        "text": "The following table presents our cash flows (in millions):\n\n                                                                                     Year Ended December 31,\n\n                                                                                  2024             2023             2022\n Net cash provided by operating activities                            $     91,328  $     71,113  $     50,475\n Net cash used in investing activities                                $     (47,150) $     (24,495) $     (28,970)\n Net cash used in financing activities                                $     (40,781) $     (19,500) $     (22,136)\n\n     Cash Provided by Operating Activities"
+      }
+    ],
+    "source_count": 13,
+    "automated_pass": true,
+    "latency_seconds": 6.471,
+    "error": null,
+    "generated_candidate": "* Meta, fiscal year 2024, net cash provided by operating activities: $91,328 million [S2]"
+  },
+  {
+    "id": "META-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 276054,
+    "answer": "* Meta, fiscal year 2024, total assets: $276,054 million [S2, S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      276054
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        2,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 88,
+        "chunk_id": "META-2024-p88-c2",
+        "matched_values": [
+          276054
+        ],
+        "text": "Goodwill                                                                               20,654         20,654\nOther assets                                                                             13,017          7,582\nTotal assets                                                                $     276,054  $     229,623"
+      }
+    ],
+    "source_count": 10,
+    "automated_pass": true,
+    "latency_seconds": 6.648,
+    "error": null,
+    "generated_candidate": "* Meta, fiscal year 2024, total assets: $276,054 million [S2, S4]"
+  }
+]

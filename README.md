@@ -24,7 +24,7 @@ be calculated or read directly from reconstructed cited statements.
 - Streamlit research interface
 - FastAPI REST backend
 - Integrated Redis gateway and in-process MCP playground
-- 254 automated tests passed on the review branch with the prebuilt index
+- 266 automated tests passed on the review branch with the prebuilt index
 - Reproducible evaluation scripts
 
 ## Supported Companies
@@ -155,13 +155,28 @@ required values or operands somewhere in the cited excerpts. The earlier
 report captured the final rejection text, so many original claim and
 citation combinations could not be reconstructed.
 
-The 2026-12-11 review passed **48/50** with zero API errors. Development passed
-17/17, additional evaluation 13/13, and expanded evaluation 18/20. The two
-remaining failures are Microsoft's FY2024 total assets and operating cash
-flow. Their source rows contain the expected figures. The units and year
-headers are eight and ten PDF pages before the cited rows, beyond the
-validator's bounded context. See the candidates, flags, and chunks in the
-[review-branch answers](evaluation/review_2026-12-11/answers.json).
+The initial 2026-12-11 review passed **48/50** with zero API errors.
+Microsoft's FY2024 total assets and operating cash flow were withheld
+because the retrieved amounts lacked their units and fiscal-year columns.
+See the initial [candidates and rejection flags](evaluation/review_2026-12-11/answers.json).
+
+The statement-reconstruction follow-up verifies the same filing, a
+recognized statement header and scale, consecutive source fragments, and
+the matching subtotal row. The fresh 50-question run at `5b4addb` passed
+**50/50** with zero API errors. An earlier follow-up attempt passed 49/50
+and recorded a transport error on the Apple FY2024 assets case. The final
+results come from one complete run with the same questions, model
+configuration, and index. Both exact Microsoft queries now cite the title,
+units, fiscal period, and amount. The reader can inspect the intervening
+fragments as supporting evidence. Conflicting titles, units, or values and
+gaps in the source leave the claim unverified.
+[Follow-up metrics](evaluation/review_2026-12-11_statement_totals/metrics.json) ·
+[Full run](evaluation/review_2026-12-11_statement_totals/answers.json)
+
+On the same index and Windows process, the statement catalog build median
+increased from 50.95 ms to 131.65 ms across nine warm runs per revision.
+The two in-process lookups each had a median below 0.7 ms across 15
+repetitions, with the pipeline already loaded.
 
 The current check verifies the expected number, cited operands, citation
 identifiers and guard result. Semantic support for each claim requires
@@ -325,7 +340,7 @@ Run the full RAG suite with the existing index:
 .\venv\Scripts\python.exe -m pytest tests -q
 ```
 
-The review run passed 254 tests with 13 LangSmith deprecation warnings.
+The follow-up passed 266 tests with 13 LangSmith deprecation warnings.
 Local Streamlit Research and MCP Playground, standalone FastAPI, the
 standalone Redis gateway, and stdio MCP returned the same Apple FY2024
 revenue and four sources. Unavailable scope and upstream failure were
@@ -351,6 +366,8 @@ the configured Gemini key. The prompt comparison uses the `c2813ff` Git
 history, so a shallow clone may need the referenced commit. Initialization
 and between-question sleeps are excluded from the reported per-case
 latencies. The generated answer path includes remote model time.
+Use `--output` to save a new comparison run, and retain the same question
+file and index fingerprints listed in the follow-up metrics.
 
 ## Repository Structure
 
@@ -453,4 +470,6 @@ and automated dataset acquisition remain outside this release.
 The review extends statement routing for annual net income and operating
 income, carries split statement context into validation, checks explicit
 causal explanations, and verifies local startup without Redis secrets.
+The follow-up adds exact balance-sheet and operating cash-flow totals for
+verified fragmented statement layouts.
 Version numbers and the deployment branch were preserved.
