@@ -2,20 +2,30 @@ import re
 from decimal import Decimal
 
 from rag.deterministic_metrics import resolve_financial_metric
-from rag.validation import validate_citations
+from rag.fragmented_statements import STATEMENT_TOTAL_ROWS
+from rag.validation import _validate_citation_ids
+from rag.statement_extraction import build_statement_catalog
 
 METRIC_LABELS = {
     "revenue": "Revenue",
     "cost_of_revenue": "Cost of revenue",
     "gross_profit": "Gross profit",
     "gross_margin": "Gross margin",
+    "net_income": "Net income",
+    "operating_income": "Operating income",
+    "operating_cash_flow": "Operating cash flow",
+    "total_assets": "Total assets",
 }
 
 ALIASES = {
-    "revenue": r"(?:total )?(?:revenue|revenues|net sales)",
+    "revenue": r"(?:total )?(?:annual )?(?:revenues?|net sales)",
     "cost_of_revenue": r"cost of (?:revenue|revenues|sales)",
     "gross_profit": r"gross profit",
     "gross_margin": r"gross margin(?: percentage)?",
+    "net_income": r"(?:total )?(?:annual )?net (?:income|earnings)",
+    "operating_income": r"(?:operating income|income from operations)",
+    "operating_cash_flow": rf"(?:operating cash flow|{STATEMENT_TOTAL_ROWS['operating_cash_flow']})",
+    "total_assets": STATEMENT_TOTAL_ROWS["total_assets"],
 }
 
 def direct_metric(question):
@@ -47,24 +57,42 @@ COMPANY_ALIASES = {
 
 
 def scoped_direct_metric(question, tickers, years):
-    metric = direct_metric(question)
+    # The exact-amount format already matches the statement answer.
+    question = question.strip()
+    statement_question = re.sub(
+        r"(?<=[?.!])\s+report the exact figure in USD millions\.?$",
+        "", question, flags=re.I
+    )
+    wants_currency = statement_question != question
+    metric = direct_metric(statement_question)
 
     if metric:
-        return metric
+        return None if wants_currency and metric == "gross_margin" else metric
 
     if len(tickers) != 1 or len(years) != 1:
         return None
 
-    text = question.strip().lower().rstrip("?.!")
+    text = statement_question.lower().rstrip("?.!")
+    text = text.replace("\u2019", "'")
+    text = re.sub(r"^what's\s+", "what was ", text)
+    text = re.sub(r",?\s+please$", "", text)
+    text = re.sub(r"\s+", " ", text).strip()
     ticker = tickers[0]
     year = years[0]
 
     for company in COMPANY_ALIASES.get(ticker, []):
         name = re.escape(company)
-        date = rf"(?:fy\s*|fiscal year\s*)?{year}"
+        date = rf"(?:fy\s*|fiscal(?: year)?\s*)?{year}"
 
         for metric, alias in ALIASES.items():
+            if wants_currency and metric == "gross_margin":
+                continue
+            alias = rf"(?:consolidated )?{alias}"
             patterns = [
+                rf"how much (?:{alias}) did {name} (?:make|generate|earn|report) (?:in|for) {date}",
+                rf"(?:what (?:is|was) )?{name}'s {date} (?:{alias})",
+                rf"tell me {name}'s (?:{alias}) (?:in|for) {date}",
+                rf"tell me {name}'s {date} (?:{alias})",
                 rf"(?:what (?:is|was) )?{name}'s (?:{alias}) (?:in|for) {date}",
                 rf"(?:what (?:is|was) )?(?:the )?(?:{alias}) of {name} (?:in|for) {date}",
                 rf"(?:what (?:is|was) )?(?:the )?(?:{alias}) for {name} (?:in|for) {date}",
@@ -75,6 +103,11 @@ def scoped_direct_metric(question, tickers, years):
                 rf"{name} (?:{alias}) {date}",
             ]
 
+            if metric == "total_assets":
+                patterns.append(
+                    rf"(?:what (?:is|was) )?{name}'s {alias}"
+                    rf" at (?:fiscal )?year[- ]end (?:in|for) {date}"
+                )
             if any(re.fullmatch(p, text) for p in patterns):
                 return metric
 
@@ -113,14 +146,34 @@ def build_direct_answer(
                 missing.append(f"{ticker} FY{year}")
                 continue
 
+            # Reconstruct the financial statement from the
+            # actual cited documents, not the cached catalog.
+            cited_documents = [by_id[cid] for cid in required]
+
+            reconstructed = build_statement_catalog(
+                cited_documents
+            )
+
+            verified = resolve_financial_metric(
+                reconstructed, ticker, year, metric
+            )
+
+            if (
+                verified is None
+                or Decimal(verified["amount"]) != Decimal(result["amount"])
+                or verified["unit"] != result["unit"]
+            ):
+                return None
+
             for cid in required:
                 if cid not in citation_ids:
                     evidence.append(dict(by_id[cid]))
                     citation_ids[cid] = len(evidence)
 
+            cited = verified["chunk_ids"] if metric in STATEMENT_TOTAL_ROWS else required
             refs = " ".join(
                 f"[S{citation_ids[cid]}]"
-                for cid in required
+                for cid in cited
             )
 
             amount = Decimal(result["amount"])
@@ -128,7 +181,8 @@ def build_direct_answer(
             if result["unit"] == "%":
                 formatted = f"{amount:.2f}%"
             else:
-                formatted = f"${amount:,.0f} million"
+                sign = "-" if amount < 0 else ""
+                formatted = f"{sign}${abs(amount):,.0f} million"
 
             label = METRIC_LABELS[metric]
 
@@ -153,19 +207,21 @@ def build_direct_answer(
             "cost of revenue."
         )
 
-    report = validate_citations(answer, evidence)
+    report = _validate_citation_ids(answer, evidence)
 
     if not report["all_citations_valid"]:
         return None
 
-    # Numeric values are generated directly from the
-    # verified statement catalog, not model output.
+    # Every returned financial value has been checked
+    # against a reconstruction of its cited statement.
+    # Derived metrics are recomputed from those operands.
     report.update({
         "numeric_grounding_passed": True,
         "numeric_claims_checked": len(lines),
         "unsupported_numbers": [],
         "answer_rejected": False,
         "validation_method": "deterministic_statement",
+        "statement_reconstruction_passed": True,
     })
 
     if missing:

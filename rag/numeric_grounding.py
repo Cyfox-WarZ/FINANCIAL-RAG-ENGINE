@@ -33,6 +33,15 @@ UNIT_HEADER = re.compile(
 
 def remove_temporal_years(text):
     text = re.sub(
+        r"\b(?:January|February|March|April|May|June|July|"
+        r"August|September|October|November|December)"
+        r"\s+\d{1,2},?\s+(?:19|20)\d{2}\b",
+        "",
+        text,
+        flags=re.I,
+    )
+
+    text = re.sub(
         r"\b(?:19|20)\d{2}\s+Form\s+10-K\b",
         "Form 10-K",
         text,
@@ -40,7 +49,7 @@ def remove_temporal_years(text):
     )
 
     return re.sub(
-        r"\b(in|during|for|as of|fiscal year)\s+"
+        r"\b(in|during|for|as of|fiscal(?:\s+year)?)\s+"
         r"((?:19|20)\d{2})\b"
         r"(?!\s*(?:thousand|million|billion|trillion|%))",
         r"\1",
@@ -52,6 +61,7 @@ def remove_temporal_years(text):
 def extract_numbers(text, default_unit=None):
     text = remove_temporal_years(text)
     text = CITATION.sub("", text)
+    text = text.replace("**", "").replace("__", "")
 
     text = re.sub(
         r"\bFY\s*(?:19|20)\d{2}\b",
@@ -101,7 +111,7 @@ def extract_numbers(text, default_unit=None):
                 )
                 if unit in SCALES
                 and match.group("unit")
-                and "." in match.group("value")
+
                 else None
             ),
         }
@@ -186,30 +196,63 @@ def validate_numeric_grounding(answer, evidence, citation_validator):
         report = citation_validator(line, evidence)
         ids = report["valid_ids"]
 
-        supported = set()
+        from rag.metric_grounding import evidence_for_claim, scoped_values
 
-        for source_id in ids:
-            supported.update(source_numbers[source_id - 1])
+        cited = evidence_for_claim(line, [evidence[i - 1] for i in ids])
+        eligible = {id(document) for document in cited}
+        supported = {
+            value for source_id in ids
+            if id(evidence[source_id - 1]) in eligible
+            for value in source_numbers[source_id - 1]
+        }
 
-        for number in extract_numbers(line):
+        scoped = scoped_values(
+            line,
+            cited, evidence
+        )
+
+        # Statement-column scope applies to monetary metrics, not to
+        # percentages appearing in narrative MD&A discussions.
+        # A rate such as Data Center revenue growth of 217% is not a
+        # revenue amount from an income statement row.
+        if scoped is not None:
+            monetary_support = scoped
+        else:
+            monetary_support = None
+
+        for number in extract_numbers(line, get_default_unit(line)):
             checked += 1
 
             key = (number["kind"], number["value"])
 
-            matched = key in supported
+            claim_support = (
+                monetary_support
+                if monetary_support is not None
+                and number["kind"] != "percentage"
+                else supported
+            )
+
+            matched = key in claim_support
 
             precision = number.get("precision")
 
             if (
                 not matched
                 and precision is not None
-                and re.search(
-                    r"\b(?:approximately|about|roughly|around)\b",
-                    line,
-                    re.I,
+                and (
+                    re.search(
+                        r"\b(?:approximately|about|roughly|around)\b",
+                        line,
+                        re.I,
+                    )
+                    or (
+                        scoped is not None
+                        and "." in number["raw"]
+                        and precision >= Decimal("1000000")
+                    )
                 )
             ):
-                for kind, value in supported:
+                for kind, value in claim_support:
                     if kind != number["kind"]:
                         continue
 

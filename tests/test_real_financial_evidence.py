@@ -1,4 +1,4 @@
-﻿from rag.validation import validate_citations
+from rag.validation import validate_citations
 
 
 APPLE_REVENUE = """

@@ -1,10 +1,14 @@
+import argparse
 import json
 import re
 import time
 from decimal import Decimal
 from pathlib import Path
+from unittest.mock import patch
 
 from rag.pipeline import RAGPipeline
+from rag.validation import guard_answer
+from evaluation.benchmark_io import output_argument, output_path
 
 
 def contains_number(text, expected):
@@ -55,6 +59,17 @@ def answer_value_found(answer, expected):
     return False
 
 
+parser = argparse.ArgumentParser(description="Run the live end-to-end financial benchmark")
+output_argument(parser, "answers.json")
+parser.add_argument(
+    "--capture-candidates", action="store_true",
+    help="Save generated candidates before validation to the local report",
+)
+args = parser.parse_args()
+output = output_path(parser, args)
+with output.open("x", encoding="utf-8") as stream:
+    stream.write("[]")
+
 questions = json.loads(
     Path("evaluation/questions.json").read_text(
         encoding="utf-8"
@@ -66,9 +81,16 @@ pipeline = RAGPipeline()
 
 results = []
 
-output = Path(
-    "evaluation/end_to_end_v21_expanded.json"
-)
+def ask(question, ticker, year, candidates):
+    if not args.capture_candidates:
+        return pipeline.ask(question, [ticker], [year])
+
+    def capture(answer, evidence):
+        candidates.append(answer)
+        return guard_answer(answer, evidence)
+
+    with patch("rag.pipeline.guard_answer", side_effect=capture):
+        return pipeline.ask(question, [ticker], [year])
 
 for i, q in enumerate(questions, 1):
 
@@ -78,14 +100,16 @@ for i, q in enumerate(questions, 1):
     )
 
     start = time.perf_counter()
+    candidates = []
 
     try:
 
-        result = pipeline.ask(
+        result = ask(
             q["question"] +
             " Report the exact figure in USD millions.",
-            [q["ticker"]],
-            [q["fiscal_year"]]
+            q["ticker"],
+            q["fiscal_year"],
+            candidates,
         )
 
         elapsed = time.perf_counter() - start
@@ -135,6 +159,8 @@ for i, q in enumerate(questions, 1):
             and evidence_complete
             and citations["has_citations"]
             and citations["all_citations_valid"]
+            and citations.get("numeric_grounding_passed", False)
+            and not citations.get("answer_rejected", False)
         )
 
         row = {
@@ -176,6 +202,8 @@ for i, q in enumerate(questions, 1):
 
         print(f"ERROR: {type(error).__name__}")
 
+    if args.capture_candidates:
+        row["generated_candidate"] = candidates[0] if candidates else None
     results.append(row)
 
     output.write_text(
