@@ -129,6 +129,19 @@ RULES:
     cause is unclear. Do not use a drivers heading to introduce a list.
 
 
+20. For qualitative questions about growth drivers,
+    business risks, or business performance, prioritize
+    qualitative explanations over financial amounts.
+    Do not include unnecessary monetary figures.
+21. When quoting a causal explanation, preserve the
+    complete original sentence, including its subject.
+    Do not merge it with preceding or following sentences.
+    Place the supporting citation on the same line.
+22. Use one factual claim per bullet where practical.
+    Do not introduce numerical comparisons unless
+    the user explicitly requests them.
+
+
 FINANCIAL EVIDENCE:
 {context}
 

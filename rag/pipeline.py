@@ -1,3 +1,4 @@
+from rag.query import is_explanatory_question, narrative_query
 from rag.query import enrich_query
 from rag.embeddings import load_embedding_model
 from rag.vector_store import load_index
@@ -117,6 +118,21 @@ class RAGPipeline:
                     doc["retrieval_method"] = "hybrid"
 
                 selected.extend(hybrid_results)
+
+                # Retrieve management explanations for causal questions
+                # without changing the standard numerical retrieval path.
+                if is_explanatory_question(question):
+                    narrative_results = self.retriever.retrieve(
+                        narrative_query(query),
+                        ticker=ticker,
+                        fiscal_year=year,
+                        rerank_k=5
+                    )
+
+                    for doc in narrative_results:
+                        doc["retrieval_method"] = "narrative"
+
+                    selected.extend(narrative_results)
 
                 if not selected:
                     missing.append(f"{ticker} FY{year}")
