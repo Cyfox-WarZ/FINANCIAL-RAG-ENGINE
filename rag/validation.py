@@ -1,5 +1,7 @@
 import re
 
+from rag.narrative_grounding import validate_causal_grounding
+
 
 def _validate_citation_ids(answer, evidence):
 
@@ -75,6 +77,7 @@ def validate_citations(answer, evidence):
             _validate_citation_ids
         )
     )
+    report.update(validate_causal_grounding(answer, evidence, _validate_citation_ids))
 
     return report
 
@@ -85,6 +88,7 @@ def guard_answer(answer, evidence):
     rejected = (
         not report["all_citations_valid"]
         or not report["numeric_grounding_passed"]
+        or not report["narrative_grounding_passed"]
     )
 
     if rejected:
@@ -106,6 +110,10 @@ def guard_answer(answer, evidence):
                         (
                             "unsupported_numbers",
                             not report["numeric_grounding_passed"],
+                        ),
+                        (
+                            "unsupported_causal_claims",
+                            not report["narrative_grounding_passed"],
                         ),
                     ]
                     if failed

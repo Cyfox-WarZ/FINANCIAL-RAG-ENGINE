@@ -2,6 +2,7 @@ import re
 from decimal import Decimal
 
 from rag.deterministic_metrics import resolve_financial_metric
+from rag.fragmented_statements import STATEMENT_TOTAL_ROWS
 from rag.validation import _validate_citation_ids
 from rag.statement_extraction import build_statement_catalog
 
@@ -10,13 +11,21 @@ METRIC_LABELS = {
     "cost_of_revenue": "Cost of revenue",
     "gross_profit": "Gross profit",
     "gross_margin": "Gross margin",
+    "net_income": "Net income",
+    "operating_income": "Operating income",
+    "operating_cash_flow": "Operating cash flow",
+    "total_assets": "Total assets",
 }
 
 ALIASES = {
-    "revenue": r"(?:total )?(?:revenue|revenues|net sales)",
+    "revenue": r"(?:total )?(?:annual )?(?:revenues?|net sales)",
     "cost_of_revenue": r"cost of (?:revenue|revenues|sales)",
     "gross_profit": r"gross profit",
     "gross_margin": r"gross margin(?: percentage)?",
+    "net_income": r"(?:total )?(?:annual )?net (?:income|earnings)",
+    "operating_income": r"(?:operating income|income from operations)",
+    "operating_cash_flow": rf"(?:operating cash flow|{STATEMENT_TOTAL_ROWS['operating_cash_flow']})",
+    "total_assets": STATEMENT_TOTAL_ROWS["total_assets"],
 }
 
 def direct_metric(question):
@@ -48,15 +57,22 @@ COMPANY_ALIASES = {
 
 
 def scoped_direct_metric(question, tickers, years):
-    metric = direct_metric(question)
+    # The exact-amount format already matches the statement answer.
+    question = question.strip()
+    statement_question = re.sub(
+        r"(?<=[?.!])\s+report the exact figure in USD millions\.?$",
+        "", question, flags=re.I
+    )
+    wants_currency = statement_question != question
+    metric = direct_metric(statement_question)
 
     if metric:
-        return metric
+        return None if wants_currency and metric == "gross_margin" else metric
 
     if len(tickers) != 1 or len(years) != 1:
         return None
 
-    text = question.strip().lower().rstrip("?.!")
+    text = statement_question.lower().rstrip("?.!")
     text = text.replace("\u2019", "'")
     text = re.sub(r"^what's\s+", "what was ", text)
     text = re.sub(r",?\s+please$", "", text)
@@ -69,6 +85,9 @@ def scoped_direct_metric(question, tickers, years):
         date = rf"(?:fy\s*|fiscal(?: year)?\s*)?{year}"
 
         for metric, alias in ALIASES.items():
+            if wants_currency and metric == "gross_margin":
+                continue
+            alias = rf"(?:consolidated )?{alias}"
             patterns = [
                 rf"how much (?:{alias}) did {name} (?:make|generate|earn|report) (?:in|for) {date}",
                 rf"(?:what (?:is|was) )?{name}'s {date} (?:{alias})",
@@ -84,6 +103,11 @@ def scoped_direct_metric(question, tickers, years):
                 rf"{name} (?:{alias}) {date}",
             ]
 
+            if metric == "total_assets":
+                patterns.append(
+                    rf"(?:what (?:is|was) )?{name}'s {alias}"
+                    rf" at (?:fiscal )?year[- ]end (?:in|for) {date}"
+                )
             if any(re.fullmatch(p, text) for p in patterns):
                 return metric
 
@@ -146,9 +170,10 @@ def build_direct_answer(
                     evidence.append(dict(by_id[cid]))
                     citation_ids[cid] = len(evidence)
 
+            cited = verified["chunk_ids"] if metric in STATEMENT_TOTAL_ROWS else required
             refs = " ".join(
                 f"[S{citation_ids[cid]}]"
-                for cid in required
+                for cid in cited
             )
 
             amount = Decimal(result["amount"])
@@ -156,7 +181,8 @@ def build_direct_answer(
             if result["unit"] == "%":
                 formatted = f"{amount:.2f}%"
             else:
-                formatted = f"${amount:,.0f} million"
+                sign = "-" if amount < 0 else ""
+                formatted = f"{sign}${abs(amount):,.0f} million"
 
             label = METRIC_LABELS[metric]
 

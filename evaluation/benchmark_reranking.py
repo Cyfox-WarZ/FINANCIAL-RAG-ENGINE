@@ -1,3 +1,4 @@
+import argparse
 import csv
 import json
 import re
@@ -8,7 +9,10 @@ from rag.embeddings import load_embedding_model
 from rag.vector_store import load_index
 from rag.retriever import Retriever
 from rag.query import enrich_query
-from rag.financial_tables import retrieve_financial_tables
+from rag.financial_tables import retrieve_financial_tables, retrieve_metric_evidence
+from evaluation.benchmark_io import (
+    matching_rank as required_rank, output_argument, output_path
+)
 
 
 def matching_rank(results, expected):
@@ -38,6 +42,9 @@ def combine(tables, hybrid, limit=5):
     return results
 
 
+parser = argparse.ArgumentParser(description="Compare mixed and pure reranking at five chunks")
+output_argument(parser, "reranking.csv")
+output = output_path(parser, parser.parse_args())
 questions = json.loads(
     Path("evaluation/questions.json").read_text(
         encoding="utf-8-sig"
@@ -63,7 +70,7 @@ for i, q in enumerate(questions):
 
     start = time.perf_counter()
 
-    tables = retrieve_financial_tables(
+    tables = retrieve_metric_evidence(
         documents,
         ticker,
         year,
@@ -72,6 +79,10 @@ for i, q in enumerate(questions):
     )
 
     table_time = time.perf_counter() - start
+
+    legacy_tables = retrieve_financial_tables(
+        documents, ticker, year, q["metric"], top_k=3
+    )
 
     modes = (
         ["mixed", "pure"]
@@ -107,16 +118,12 @@ for i, q in enumerate(questions):
         )
 
         configurations = [
-            (f"hybrid_{mode}", hybrid, hybrid_time),
-            (f"financial_{mode}", combined, combined_time)
+            (f"hybrid_{mode}", hybrid, hybrid, hybrid_time),
+            (f"financial_{mode}", combined, combine(legacy_tables, hybrid), combined_time),
         ]
-
-        for method, results, elapsed in configurations:
-
-            rank = matching_rank(
-                results, q["expected_value"]
-            )
-
+        required = q.get("required_values", [q["expected_value"]])
+        for method, results, legacy_results, elapsed in configurations:
+            rank = required_rank(results, required)
             ranks[method] = rank
 
             rows.append({
@@ -126,6 +133,7 @@ for i, q in enumerate(questions):
                 "method": method,
                 "hit_at_5": int(rank > 0),
                 "rank": rank,
+                "legacy_rank": matching_rank(legacy_results, q["expected_value"]),
                 "reciprocal_rank": 1 / rank if rank else 0,
                 "latency_seconds": round(elapsed, 4)
             })
@@ -139,9 +147,8 @@ for i, q in enumerate(questions):
     )
 
 
-output = Path("evaluation/reranking_results.csv")
 
-with output.open("w", newline="", encoding="utf-8") as file:
+with output.open("x", newline="", encoding="utf-8") as file:
     writer = csv.DictWriter(
         file, fieldnames=list(rows[0])
     )
@@ -156,7 +163,7 @@ methods = [
     "financial_pure"
 ]
 
-for split in ["all", "development", "additional_evaluation"]:
+for split in ["all", "development", "additional_evaluation", "expanded_evaluation"]:
 
     print(f"\nDATASET: {split}")
     print("=" * 65)

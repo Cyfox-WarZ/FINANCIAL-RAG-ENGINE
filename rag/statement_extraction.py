@@ -2,9 +2,7 @@ import re
 from collections import defaultdict
 from decimal import Decimal
 
-from rag.fragmented_statements import (
-    extract_fragmented_statement
-)
+from rag.fragmented_statements import extract_fragmented_statement, extract_statement_totals
 
 HEADING = re.compile(
     r"(?im)^[ \t]*consolidated statements? of "
@@ -156,8 +154,12 @@ def build_statement_catalog(documents):
         filings[key].append(doc)
 
     candidates = defaultdict(list)
+    totals = defaultdict(list)
 
     for (ticker, year, source), docs in filings.items():
+        for metric, statement in extract_statement_totals(docs):
+            totals[ticker, year, metric].append(statement)
+
         pages = defaultdict(list)
 
         for doc in docs:
@@ -189,8 +191,20 @@ def build_statement_catalog(documents):
                 if result:
                     candidates[(ticker, year)].append(result)
 
-    return {
+    catalog = {
         key: results[0]
         for key, results in candidates.items()
         if len(results) == 1
     }
+    for (ticker, year, metric), statements in totals.items():
+        reference = statements[0]
+        if any(
+            (item["source"], item["unit"], item["values"])
+            != (reference["source"], reference["unit"], reference["values"])
+            for item in statements[1:]
+        ):
+            continue
+        # Prefer the most compact complete disclosure when the filing repeats it.
+        statement = min(statements, key=lambda item: len(item["chunk_ids"]))
+        catalog.setdefault((ticker, year), {}).setdefault("totals", {})[metric] = statement
+    return catalog

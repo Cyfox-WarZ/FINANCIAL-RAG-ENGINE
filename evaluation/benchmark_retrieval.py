@@ -1,3 +1,4 @@
+import argparse
 import json
 import re
 import csv
@@ -10,6 +11,7 @@ from rag.retriever_baseline import Retriever as BaselineRetriever
 from rag.retriever import Retriever as HybridRetriever
 from rag.financial_tables import retrieve_metric_evidence
 from rag.query import enrich_query
+from evaluation.benchmark_io import output_argument, output_path
 
 
 def matching_rank(results, question):
@@ -63,6 +65,9 @@ def combine_results(tables, hybrid, limit=5):
     return combined
 
 
+parser = argparse.ArgumentParser(description="Benchmark dense, hybrid and table-aware retrieval")
+output_argument(parser, "retrieval.csv")
+output = output_path(parser, parser.parse_args())
 questions = json.loads(
     Path("evaluation/questions.json").read_text(
         encoding="utf-8"
@@ -174,10 +179,8 @@ for q in questions:
     )
 
 
-output = Path("evaluation/retrieval_results_v21_expanded.csv")
-
 with output.open(
-    "w",
+    "x",
     newline="",
     encoding="utf-8"
 ) as file:
