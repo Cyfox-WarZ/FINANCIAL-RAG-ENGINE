@@ -27,19 +27,50 @@ def format_evidence(i, document):
 
 
 def limit_evidence(evidence):
-    selected = []
+    groups = {}
+
+    for index, document in enumerate(evidence):
+        key = (
+            document["ticker"],
+            document["fiscal_year"],
+        )
+        groups.setdefault(key, []).append(index)
+
+    selected = set()
     size = 0
 
-    for i, document in enumerate(evidence, start=1):
-        block_size = len(format_evidence(i, document)) + 7
+    rounds = max(
+        (len(indices) for indices in groups.values()),
+        default=0,
+    )
 
-        if size + block_size > MAX_CONTEXT_CHARS:
-            break
+    for rank in range(rounds):
+        for indices in groups.values():
+            if rank >= len(indices):
+                continue
 
-        selected.append(document)
-        size += block_size
+            index = indices[rank]
+            document = evidence[index]
 
-    return selected
+            # Conservative citation identifier length.
+            block_size = (
+                len(format_evidence(len(evidence), document))
+                + 7
+            )
+
+            if size + block_size > MAX_CONTEXT_CHARS:
+                continue
+
+            selected.add(index)
+            size += block_size
+
+    # Preserve original document ordering.
+    return [
+        document
+        for index, document in enumerate(evidence)
+        if index in selected
+    ]
+
 
 
 def generate_answer(question, evidence):
@@ -86,6 +117,29 @@ RULES:
 15. Cite both the heading and numerical excerpts when
     combining information across pages.
 16. Do not infer column mappings without supporting evidence.
+17. Use unnumbered bullets. Put citations on the claim they support
+    and omit source lists, page numbers and filing dates.
+18. For a single exact figure, use one line naming the company,
+    fiscal period and metric. Give the amount in the requested units
+    with its citations. Omit alternate amounts and rounded equivalents.
+19. For explanations of cause, quote a complete cited sentence that
+    explicitly connects the outcome to a cause. Product or event
+    highlights alone do not establish a cause. If the passages do not
+    establish the cause, report the supported facts and say that the
+    cause is unclear. Do not use a drivers heading to introduce a list.
+
+
+20. For qualitative questions about growth drivers,
+    business risks, or business performance, prioritize
+    qualitative explanations over financial amounts.
+    Do not include unnecessary monetary figures.
+21. When quoting a causal explanation, preserve the
+    complete original sentence, including its subject.
+    Do not merge it with preceding or following sentences.
+    Place the supporting citation on the same line.
+22. Use one factual claim per bullet where practical.
+    Do not introduce numerical comparisons unless
+    the user explicitly requests them.
 
 
 FINANCIAL EVIDENCE:

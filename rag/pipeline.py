@@ -1,3 +1,4 @@
+from rag.query import is_explanatory_question, narrative_query
 from rag.query import enrich_query
 from rag.embeddings import load_embedding_model
 from rag.vector_store import load_index
@@ -118,6 +119,21 @@ class RAGPipeline:
 
                 selected.extend(hybrid_results)
 
+                # Retrieve management explanations for causal questions
+                # without changing the standard numerical retrieval path.
+                if is_explanatory_question(question):
+                    narrative_results = self.retriever.retrieve(
+                        narrative_query(query),
+                        ticker=ticker,
+                        fiscal_year=year,
+                        rerank_k=5
+                    )
+
+                    for doc in narrative_results:
+                        doc["retrieval_method"] = "narrative"
+
+                    selected.extend(narrative_results)
+
                 if not selected:
                     missing.append(f"{ticker} FY{year}")
 
@@ -166,7 +182,36 @@ class RAGPipeline:
         )
 
         evidence = self.context_expander.expand(evidence)
+
+        before_budget = {
+            (d["ticker"], d["fiscal_year"])
+            for d in evidence
+        }
+
         evidence = limit_evidence(evidence)
+
+        after_budget = {
+            (d["ticker"], d["fiscal_year"])
+            for d in evidence
+        }
+
+        context_omitted = [
+            f"{ticker} FY{year}"
+            for ticker, year in sorted(
+                before_budget - after_budget
+            )
+        ]
+
+        missing = list(dict.fromkeys(
+            missing + context_omitted
+        ))
+
+        if context_omitted:
+            scoped_question += (
+                "\nEvidence omitted by context budget: "
+                + ", ".join(context_omitted)
+                + ". Do not answer for these omitted pairs."
+            )
         answer = generate_answer(
             scoped_question,
             evidence
@@ -190,5 +235,6 @@ class RAGPipeline:
             "sources": evidence,
             "source_count": len(evidence),
             "missing": missing,
+            "context_omitted": context_omitted,
             "detected_metrics": metrics
         }

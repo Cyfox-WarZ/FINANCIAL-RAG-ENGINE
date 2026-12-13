@@ -1,4 +1,4 @@
-﻿from rag.validation import validate_citations
+from rag.validation import validate_citations
 
 
 def test_temporal_year_not_financial_claim():

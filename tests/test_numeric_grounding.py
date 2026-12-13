@@ -1,4 +1,4 @@
-﻿from rag.validation import validate_citations
+from rag.validation import validate_citations
 
 
 def test_fabricated_revenue_rejected():
@@ -20,7 +20,13 @@ def test_fabricated_revenue_rejected():
 
 def test_supported_revenue_accepted():
     evidence = [{
-        "text": "Amounts in millions. Total net sales 383,285"
+        "ticker": "AAPL",
+        "fiscal_year": 2023,
+        "text": (
+            "(in millions)\n"
+            "2023 2022 2021\n"
+            "Total net sales 383,285 394,328 365,817"
+        )
     }]
 
     answer = "Apple's FY2023 revenue was $383,285 million [S1]."

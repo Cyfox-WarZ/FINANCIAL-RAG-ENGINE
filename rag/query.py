@@ -24,3 +24,24 @@ def enrich_query(question, company, ticker, year):
         )
 
     return query
+
+
+def is_explanatory_question(question):
+    import re
+
+    return bool(re.search(
+        r"\b(?:why|what factors|drivers?|causes?|reasons?)\b"
+        r"|\b(?:what drove|what influenced|what contributed)\b",
+        question,
+        re.I
+    ))
+
+
+def narrative_query(query):
+    return (
+        query
+        + " Management discussion and analysis."
+        + " Results of operations. Business performance."
+        + " Reasons for changes, demand, market conditions,"
+        + " and management explanations of growth."
+    )

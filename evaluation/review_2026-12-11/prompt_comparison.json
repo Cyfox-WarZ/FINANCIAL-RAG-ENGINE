@@ -1,0 +1,339 @@
+[
+  {
+    "case": "nvidia-growth",
+    "variant": "deployment",
+    "candidate": "Based on NVIDIA's fiscal year 2024 filing, NVIDIA's Data Center revenue grew by **217%** year over year in fiscal year 2024 [S10]. \n\n### Growth Drivers\nAccording to the filing, the growth was driven by:\n* The launch of AI inference platforms combining full-stack inference software with NVIDIA Ada, NVIDIA Hopper, and NVIDIA Grace Hopper processors optimized for generative AI, large language models (LLMs), and other AI workloads [S10].\n* Estimated that approximately 40% of Data Center revenue in fiscal year 2024 was for AI inference [S10].\n* Large cloud providers representing more than half of Data Center revenue in the fourth quarter of fiscal year 2024, supporting internal workloads and external customers [S10].\n* The announcement of NVIDIA Spectrum-X, an accelerated networking platform for AI [S10].\n\n### Financial Context (Data Center Revenue Comparison)\n| Period | Data Center Revenue | Source |\n| :--- | :--- | :--- |\n| Year Ended Jan 28, 2024 (FY 2024) | $47,525 million ($47.5 billion) | [S8], [S10] |\n| Year Ended Jan 29, 2023 (FY 2023) | $15,005 million | [S8] |\n\n*(Note: The $47.5 billion figure for fiscal year 2024 represents a reported approximate figure [S10], while $47,525 million is the exact figure reported in the specialized market revenue table [S8]).*",
+    "candidate_source_ids": [
+      "NVDA-2024-p77-c5",
+      "NVDA-2024-p78-c3",
+      "NVDA-2024-p78-c4",
+      "NVDA-2024-p79-c0",
+      "NVDA-2024-p79-c3",
+      "NVDA-2024-p79-c4",
+      "NVDA-2024-p79-c5",
+      "NVDA-2024-p79-c6",
+      "NVDA-2024-p80-c0",
+      "NVDA-2024-p36-c4",
+      "NVDA-2024-p40-c2",
+      "NVDA-2024-p36-c3",
+      "NVDA-2024-p71-c0"
+    ],
+    "answer": "Unable to provide a verified financial answer from the retrieved evidence. One or more claims failed validation.",
+    "citation_report": {
+      "citation_count": 10,
+      "unique_citations": 2,
+      "valid_ids": [
+        8,
+        10
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": false,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": false,
+      "numeric_claims_checked": 11,
+      "unsupported_numbers": [
+        {
+          "number": "28",
+          "normalized_value": "28",
+          "kind": "unscaled",
+          "cited_sources": [
+            8,
+            10
+          ],
+          "reason": "not_found_in_cited_evidence"
+        },
+        {
+          "number": "2024",
+          "normalized_value": "2024",
+          "kind": "unscaled",
+          "cited_sources": [
+            8,
+            10
+          ],
+          "reason": "not_found_in_cited_evidence"
+        },
+        {
+          "number": "($47.5 billion)",
+          "normalized_value": "-47500000000.0",
+          "kind": "scaled",
+          "cited_sources": [
+            8,
+            10
+          ],
+          "reason": "not_found_in_cited_evidence"
+        },
+        {
+          "number": "29",
+          "normalized_value": "29",
+          "kind": "unscaled",
+          "cited_sources": [
+            8
+          ],
+          "reason": "not_found_in_cited_evidence"
+        },
+        {
+          "number": "2023",
+          "normalized_value": "2023",
+          "kind": "unscaled",
+          "cited_sources": [
+            8
+          ],
+          "reason": "not_found_in_cited_evidence"
+        },
+        {
+          "number": "$47.5 billion",
+          "normalized_value": "47500000000.0",
+          "kind": "scaled",
+          "cited_sources": [
+            8,
+            10
+          ],
+          "reason": "not_found_in_cited_evidence"
+        },
+        {
+          "number": "$47,525 million",
+          "normalized_value": "47525000000",
+          "kind": "scaled",
+          "cited_sources": [
+            8,
+            10
+          ],
+          "reason": "not_found_in_cited_evidence"
+        }
+      ],
+      "narrative_grounding_passed": false,
+      "unsupported_causal_claims": [
+        {
+          "claim": "According to the filing, the growth was driven by:",
+          "cited_sources": []
+        }
+      ],
+      "answer_rejected": true,
+      "rejection_reasons": [
+        "unsupported_numbers",
+        "unsupported_causal_claims"
+      ]
+    },
+    "missing_numeric_citations": 0,
+    "latency_seconds": 3.578
+  },
+  {
+    "case": "nvidia-growth",
+    "variant": "inline-only",
+    "candidate": "* NVIDIA's Data Center revenue grew by **217%** year over year in fiscal year 2024 [S10].\n* The growth was primarily driven by the launch of AI inference platforms combining full-stack inference software with NVIDIA Ada, NVIDIA Hopper, and NVIDIA Grace Hopper processors optimized for generative AI, large language models (LLMs), and other AI workloads [S10].",
+    "candidate_source_ids": [
+      "NVDA-2024-p77-c5",
+      "NVDA-2024-p78-c3",
+      "NVDA-2024-p78-c4",
+      "NVDA-2024-p79-c0",
+      "NVDA-2024-p79-c3",
+      "NVDA-2024-p79-c4",
+      "NVDA-2024-p79-c5",
+      "NVDA-2024-p79-c6",
+      "NVDA-2024-p80-c0",
+      "NVDA-2024-p36-c4",
+      "NVDA-2024-p40-c2",
+      "NVDA-2024-p36-c3",
+      "NVDA-2024-p71-c0"
+    ],
+    "answer": "Unable to provide a verified financial answer from the retrieved evidence. One or more claims failed validation.",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 1,
+      "valid_ids": [
+        10
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": false,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": false,
+      "unsupported_causal_claims": [
+        {
+          "claim": "* The growth was primarily driven by the launch of AI inference platforms combining full-stack inference software with NVIDIA Ada, NVIDIA Hopper, and NVIDIA Grace Hopper processors optimized for generative AI, large language models (LLMs), and other AI workloads [S10].",
+          "cited_sources": [
+            10
+          ]
+        }
+      ],
+      "answer_rejected": true,
+      "rejection_reasons": [
+        "unsupported_causal_claims"
+      ]
+    },
+    "missing_numeric_citations": 0,
+    "latency_seconds": 2.834
+  },
+  {
+    "case": "nvidia-growth",
+    "variant": "review",
+    "candidate": "* NVIDIA Data Center revenue grew 217% year over year in fiscal year 2024 [S10].\n* The provided excerpts do not explicitly connect the Data Center revenue growth outcome to a specific cause, as product or event highlights alone do not establish a cause.",
+    "candidate_source_ids": [
+      "NVDA-2024-p77-c5",
+      "NVDA-2024-p78-c3",
+      "NVDA-2024-p78-c4",
+      "NVDA-2024-p79-c0",
+      "NVDA-2024-p79-c3",
+      "NVDA-2024-p79-c4",
+      "NVDA-2024-p79-c5",
+      "NVDA-2024-p79-c6",
+      "NVDA-2024-p80-c0",
+      "NVDA-2024-p36-c4",
+      "NVDA-2024-p40-c2",
+      "NVDA-2024-p36-c3",
+      "NVDA-2024-p71-c0"
+    ],
+    "answer": "* NVIDIA Data Center revenue grew 217% year over year in fiscal year 2024 [S10].\n* The provided excerpts do not explicitly connect the Data Center revenue growth outcome to a specific cause, as product or event highlights alone do not establish a cause.",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        10
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "missing_numeric_citations": 0,
+    "latency_seconds": 9.244
+  },
+  {
+    "case": "alphabet-revenue",
+    "variant": "deployment",
+    "candidate": "Alphabet's total revenue in fiscal year 2024 was **$350,018 million** (or $350.018 billion) [S3], [S6]. \n\n**Supporting Evidence:**\n* Total revenues for the Year Ended December 31, 2024, are reported as $350,018 million in the segment reporting table and geographic revenue table [S3], [S6].",
+    "candidate_source_ids": [
+      "GOOGL-2024-p88-c5",
+      "GOOGL-2024-p89-c1",
+      "GOOGL-2024-p89-c2",
+      "GOOGL-2024-p90-c0",
+      "GOOGL-2024-p64-c6",
+      "GOOGL-2024-p65-c3",
+      "GOOGL-2024-p65-c5",
+      "GOOGL-2024-p66-c0",
+      "GOOGL-2024-p38-c4",
+      "GOOGL-2024-p39-c2",
+      "GOOGL-2024-p40-c0",
+      "GOOGL-2024-p40-c6",
+      "GOOGL-2024-p57-c1",
+      "GOOGL-2024-p72-c0",
+      "GOOGL-2024-p3-c0"
+    ],
+    "answer": "Alphabet's total revenue in fiscal year 2024 was **$350,018 million** (or $350.018 billion) [S3], [S6]. \n\n**Supporting Evidence:**\n* Total revenues for the Year Ended December 31, 2024, are reported as $350,018 million in the segment reporting table and geographic revenue table [S3], [S6].",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 2,
+      "valid_ids": [
+        3,
+        6
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 3,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "missing_numeric_citations": 0,
+    "latency_seconds": 8.678
+  },
+  {
+    "case": "alphabet-revenue",
+    "variant": "inline-only",
+    "candidate": "* Alphabet's total revenue for the fiscal year ended December 31, 2024, was $350,018 million [S3], [S6].",
+    "candidate_source_ids": [
+      "GOOGL-2024-p88-c5",
+      "GOOGL-2024-p89-c1",
+      "GOOGL-2024-p89-c2",
+      "GOOGL-2024-p90-c0",
+      "GOOGL-2024-p64-c6",
+      "GOOGL-2024-p65-c3",
+      "GOOGL-2024-p65-c5",
+      "GOOGL-2024-p66-c0",
+      "GOOGL-2024-p38-c4",
+      "GOOGL-2024-p39-c2",
+      "GOOGL-2024-p40-c0",
+      "GOOGL-2024-p40-c6",
+      "GOOGL-2024-p57-c1",
+      "GOOGL-2024-p72-c0",
+      "GOOGL-2024-p3-c0"
+    ],
+    "answer": "* Alphabet's total revenue for the fiscal year ended December 31, 2024, was $350,018 million [S3], [S6].",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        3,
+        6
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "missing_numeric_citations": 0,
+    "latency_seconds": 8.546
+  },
+  {
+    "case": "alphabet-revenue",
+    "variant": "review",
+    "candidate": "* Alphabet, fiscal year 2024, total revenues: $350,018 million [S3]",
+    "candidate_source_ids": [
+      "GOOGL-2024-p88-c5",
+      "GOOGL-2024-p89-c1",
+      "GOOGL-2024-p89-c2",
+      "GOOGL-2024-p90-c0",
+      "GOOGL-2024-p64-c6",
+      "GOOGL-2024-p65-c3",
+      "GOOGL-2024-p65-c5",
+      "GOOGL-2024-p66-c0",
+      "GOOGL-2024-p38-c4",
+      "GOOGL-2024-p39-c2",
+      "GOOGL-2024-p40-c0",
+      "GOOGL-2024-p40-c6",
+      "GOOGL-2024-p57-c1",
+      "GOOGL-2024-p72-c0",
+      "GOOGL-2024-p3-c0"
+    ],
+    "answer": "* Alphabet, fiscal year 2024, total revenues: $350,018 million [S3]",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        3
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "missing_numeric_citations": 0,
+    "latency_seconds": 9.196
+  }
+]

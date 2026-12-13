@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-11",
+  "evaluated_code": {
+    "commit": "5b4addbf79a5a6faf36bb3d62cbf727620418d43",
+    "tree": "bdf31d08de454c92db5f633b02436ebe33c0ecf3"
+  },
+  "comparison": {
+    "prior_review": "../review_2026-12-11/metrics.json",
+    "historical_release": "../end_to_end_v21_expanded.json",
+    "prior_review_passes": 48,
+    "first_followup_run": {
+      "n": 50,
+      "passed": 49,
+      "error_count": 1,
+      "mean_seconds": 524.7089,
+      "median_seconds": 0.011,
+      "p95_seconds_nearest_rank": 2.867
+    },
+    "first_followup_errors": [
+      {
+        "id": "AAPL-2024-total_assets",
+        "error": "ReadError"
+      }
+    ],
+    "decision": "Repeating the entire run after a transport error kept all final results from one uninterrupted run."
+  },
+  "environment": {
+    "os": "Windows with WSL for local Redis",
+    "cpu": "Intel Core Ultra 5 226V; 8 cores / 8 logical CPUs",
+    "python": "3.14.0",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "cross_encoder": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "generation_configured_models": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.8-flash"
+    ],
+    "temperature": 0,
+    "sdk_attempts": 1,
+    "request_timeout_ms": 20000,
+    "retry_rounds": 2,
+    "retry_codes": [
+      429,
+      500,
+      502,
+      503,
+      504
+    ],
+    "delay_before_second_round_seconds": 5,
+    "retrieval_top_k": 20,
+    "scored_evidence_budget": 5,
+    "tables_top_k": 3,
+    "timing": "Model initialization and between-question sleep excluded. Some suites and local integration checks overlapped these runs. Generated-path timings include model API/network time."
+  },
+  "index_sha256": {
+    "storage/index.faiss": "cdc9136d5d839922acec7419196b6ea92eff502548729655a326288aa32f429e",
+    "storage/documents.json": "19eeef5de7d87d57f720af44b22b1bc07601f3e256748961fcfa2021c77d3fb1",
+    "storage/index_info.json": "1c66cfa25f06250496b3e197c11d85c1c350ec54a05adea7177ea00b553fd6c9"
+  },
+  "questions_sha256": "096d01303a6994670eaa4f3c9df3fd608b359411f1948d5627c72430e956333d",
+  "reference_verification": {
+    "located": 50,
+    "n": 50,
+    "same_as_saved": true
+  },
+  "retrieval": {
+    "baseline": {
+      "hit_at_5": 23,
+      "prior_hit_at_5": 23,
+      "mrr_at_5": 0.342,
+      "rank_differences": [],
+      "n": 50,
+      "mean_seconds": 1.2248,
+      "median_seconds": 1.2092,
+      "p95_seconds_nearest_rank": 1.8546,
+      "prior_median_seconds": 0.8359
+    },
+    "hybrid": {
+      "hit_at_5": 24,
+      "prior_hit_at_5": 24,
+      "mrr_at_5": 0.334,
+      "rank_differences": [],
+      "n": 50,
+      "mean_seconds": 2.2968,
+      "median_seconds": 2.1841,
+      "p95_seconds_nearest_rank": 3.4341,
+      "prior_median_seconds": 1.5573
+    },
+    "v2": {
+      "hit_at_5": 50,
+      "prior_hit_at_5": 50,
+      "mrr_at_5": 0.93,
+      "rank_differences": [],
+      "n": 50,
+      "mean_seconds": 2.3115,
+      "median_seconds": 2.1961,
+      "p95_seconds_nearest_rank": 3.4509,
+      "prior_median_seconds": 1.5747
+    }
+  },
+  "reranking": {
+    "hybrid_mixed": {
+      "hit_at_5": 24,
+      "prior_hit_at_5": 24,
+      "mrr_at_5": 0.334,
+      "rank_differences": [],
+      "n": 50,
+      "mean_seconds": 2.0328,
+      "median_seconds": 1.9709,
+      "p95_seconds_nearest_rank": 2.9783,
+      "prior_median_seconds": 1.2157,
+      "legacy_hit_at_5": 23,
+      "prior_legacy_hit_at_5": 23,
+      "legacy_rank_differences": []
+    },
+    "financial_mixed": {
+      "hit_at_5": 50,
+      "prior_hit_at_5": 50,
+      "mrr_at_5": 0.93,
+      "rank_differences": [],
+      "n": 50,
+      "mean_seconds": 2.0492,
+      "median_seconds": 1.984,
+      "p95_seconds_nearest_rank": 2.986,
+      "prior_median_seconds": 1.225,
+      "legacy_hit_at_5": 48,
+      "prior_legacy_hit_at_5": 48,
+      "legacy_rank_differences": []
+    },
+    "hybrid_pure": {
+      "hit_at_5": 23,
+      "prior_hit_at_5": 23,
+      "mrr_at_5": 0.328,
+      "rank_differences": [],
+      "n": 50,
+      "mean_seconds": 2.0029,
+      "median_seconds": 1.9146,
+      "p95_seconds_nearest_rank": 2.7283,
+      "prior_median_seconds": 1.2546,
+      "legacy_hit_at_5": 23,
+      "prior_legacy_hit_at_5": 23,
+      "legacy_rank_differences": []
+    },
+    "financial_pure": {
+      "hit_at_5": 50,
+      "prior_hit_at_5": 50,
+      "mrr_at_5": 0.93,
+      "rank_differences": [],
+      "n": 50,
+      "mean_seconds": 2.0193,
+      "median_seconds": 1.9333,
+      "p95_seconds_nearest_rank": 2.7404,
+      "prior_median_seconds": 1.2618,
+      "legacy_hit_at_5": 48,
+      "prior_legacy_hit_at_5": 48,
+      "legacy_rank_differences": []
+    }
+  },
+  "live": {
+    "n": 50,
+    "passed": 50,
+    "error_count": 0,
+    "mean_seconds": 0.8254,
+    "median_seconds": 0.013,
+    "p95_seconds_nearest_rank": 6.209,
+    "prior_median_seconds": 0.025,
+    "splits": {
+      "development": {
+        "n": 17,
+        "passed": 17,
+        "error_count": 0,
+        "mean_seconds": 0.0077,
+        "median_seconds": 0.006,
+        "p95_seconds_nearest_rank": null
+      },
+      "additional_evaluation": {
+        "n": 13,
+        "passed": 13,
+        "error_count": 0,
+        "mean_seconds": 0.0131,
+        "median_seconds": 0.013,
+        "p95_seconds_nearest_rank": null
+      },
+      "expanded_evaluation": {
+        "n": 20,
+        "passed": 20,
+        "error_count": 0,
+        "mean_seconds": 2.0486,
+        "median_seconds": 0.019,
+        "p95_seconds_nearest_rank": 6.471
+      }
+    },
+    "routes": {
+      "deterministic": {
+        "n": 43,
+        "passed": 43,
+        "error_count": 0,
+        "mean_seconds": 0.0117,
+        "median_seconds": 0.012,
+        "p95_seconds_nearest_rank": 0.021
+      },
+      "generated": {
+        "n": 7,
+        "passed": 7,
+        "error_count": 0,
+        "mean_seconds": 5.824,
+        "median_seconds": 5.911,
+        "p95_seconds_nearest_rank": null
+      }
+    },
+    "failures": [],
+    "new_passes": [
+      "MSFT-2024-operating_cash_flow",
+      "MSFT-2024-total_assets"
+    ],
+    "lost_passes": []
+  },
+  "timing_notes": "Warm catalog and targeted timings exclude index/model loading and network. End-to-end timings omit startup and between-question sleep; the generated route includes Gemini network time. Some follow-up integration, retrieval, and live work overlapped, so elapsed-time deltas are descriptive.",
+  "targeted": {
+    "catalog_build": {
+      "prior": {
+        "n": 9,
+        "median_ms": 50.95,
+        "samples_ms": [
+          50.443,
+          51.556,
+          53.381,
+          49.702,
+          49.753,
+          50.945,
+          52.39,
+          52.069,
+          50.95
+        ]
+      },
+      "review": {
+        "n": 9,
+        "median_ms": 131.654,
+        "samples_ms": [
+          117.638,
+          120.809,
+          131.654,
+          149.186,
+          149.672,
+          145.21,
+          124.86,
+          151.182,
+          114.187
+        ]
+      }
+    },
+    "queries": [
+      {
+        "id": "MSFT-2024-operating_cash_flow",
+        "answer": "- **MSFT FY2024 Operating cash flow:** $118,548 million [S1] [S2] [S12]",
+        "citations": [
+          {
+            "id": 1,
+            "chunk_id": "MSFT-2024-p221-c0",
+            "page": 221,
+            "text": "Refer to accompanying notes.\nCASH FLOWS STATEMENTS\n\n(In millions)"
+          },
+          {
+            "id": 2,
+            "chunk_id": "MSFT-2024-p222-c0",
+            "page": 222,
+            "text": "Year Ended June 30,\n\n\n2024\n\n\n\n2023\n\n\n\n2022\n\n\n\n\n\nOperations"
+          },
+          {
+            "id": 12,
+            "chunk_id": "MSFT-2024-p232-c0",
+            "page": 232,
+            "text": "Net cash from operations\n\n\n\n118,548\n\n\n\n\n\n87,582\n\n\n\n\n\n89,035"
+          }
+        ],
+        "proof_ids": [
+          "MSFT-2024-p221-c0",
+          "MSFT-2024-p222-c0",
+          "MSFT-2024-p223-c0",
+          "MSFT-2024-p224-c0",
+          "MSFT-2024-p225-c0",
+          "MSFT-2024-p226-c0",
+          "MSFT-2024-p227-c0",
+          "MSFT-2024-p228-c0",
+          "MSFT-2024-p229-c0",
+          "MSFT-2024-p230-c0",
+          "MSFT-2024-p231-c0",
+          "MSFT-2024-p232-c0"
+        ],
+        "median_warm_ms": 0.663,
+        "samples_ms": [
+          0.714,
+          0.664,
+          0.66,
+          0.663,
+          0.64,
+          0.636,
+          0.644,
+          0.674,
+          0.647,
+          0.646,
+          0.635,
+          0.688,
+          0.77,
+          0.762,
+          0.701
+        ]
+      },
+      {
+        "id": "MSFT-2024-total_assets",
+        "answer": "- **MSFT FY2024 Total assets:** $512,163 million [S1] [S9]",
+        "citations": [
+          {
+            "id": 1,
+            "chunk_id": "MSFT-2024-p201-c0",
+            "page": 201,
+            "text": "Refer to accompanying notes.\n\nBALANCE SHEETS\n\n(In millions)\n\n\n\n\n\nJune 30,\n\n\n2024\n\n\n\n2023\n\n\n\n\n\nAssets"
+          },
+          {
+            "id": 9,
+            "chunk_id": "MSFT-2024-p209-c0",
+            "page": 209,
+            "text": "Total assets\n\n\n$\n512,163\n\n\n\n$\n411,976"
+          }
+        ],
+        "proof_ids": [
+          "MSFT-2024-p201-c0",
+          "MSFT-2024-p202-c0",
+          "MSFT-2024-p203-c0",
+          "MSFT-2024-p204-c0",
+          "MSFT-2024-p205-c0",
+          "MSFT-2024-p206-c0",
+          "MSFT-2024-p207-c0",
+          "MSFT-2024-p208-c0",
+          "MSFT-2024-p209-c0"
+        ],
+        "median_warm_ms": 0.622,
+        "samples_ms": [
+          0.643,
+          0.647,
+          0.624,
+          0.621,
+          0.627,
+          0.622,
+          0.616,
+          0.622,
+          0.622,
+          0.621,
+          0.633,
+          0.615,
+          0.619,
+          0.637,
+          0.618
+        ]
+      }
+    ]
+  },
+  "tests": {
+    "rag": {
+      "passed": 266,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": 13,
+      "seconds": 8.73
+    },
+    "redis_api_cache": {
+      "passed": 17,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": 1,
+      "seconds": 0.73
+    },
+    "financial_mcp_server": {
+      "passed": 17,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": 0,
+      "seconds": 2.02
+    }
+  },
+  "integration": {
+    "redis_version": "8.0.5",
+    "observed_ttl_seconds": 4,
+    "expiry_next_request_miss": true,
+    "upstream_outage_gateway_status": 503,
+    "upstream_outage_mcp_errors": 2,
+    "redis_outage": "BYPASS with unchanged HTTP 200 payload",
+    "redis_recovery": "MISS then HIT",
+    "microsoft_statements": [
+      {
+        "id": "MSFT-2024-operating_cash_flow",
+        "answer": "- **MSFT FY2024 Operating cash flow:** $118,548 million [S1] [S2] [S12]",
+        "cited_pages": [
+          221,
+          222,
+          232
+        ],
+        "statement_reconstruction_passed": true,
+        "miss_hit_bytes_identical": true,
+        "direct_gateway_payloads_equal": true
+      },
+      {
+        "id": "MSFT-2024-total_assets",
+        "answer": "- **MSFT FY2024 Total assets:** $512,163 million [S1] [S9]",
+        "cited_pages": [
+          201,
+          209
+        ],
+        "statement_reconstruction_passed": true,
+        "miss_hit_bytes_identical": true,
+        "direct_gateway_payloads_equal": true
+      }
+    ],
+    "microsoft_stdio_mcp_payloads_match": true,
+    "microsoft_streamlit_research_payloads_match": true,
+    "benchmark": {
+      "miss_n": 12,
+      "hit_n": 40,
+      "miss_median_ms": 14.97,
+      "hit_median_ms": 5.86,
+      "hit_p95_nearest_rank_ms": 6.56,
+      "upstream_requests_delta": 12,
+      "hits_delta": 40,
+      "identical_payloads": true,
+      "miss_samples_ms": [
+        14.8,
+        16.77,
+        14.53,
+        15.14,
+        14.47,
+        16.33,
+        12.98,
+        13.68,
+        14.77,
+        18.94,
+        15.95,
+        17.35
+      ],
+      "hit_samples_ms": [
+        5.5,
+        5.86,
+        5.13,
+        5.02,
+        7.2,
+        6.03,
+        5.24,
+        5.18,
+        5.06,
+        5.91,
+        5.51,
+        5.43,
+        6.03,
+        6.25,
+        5.42,
+        5.84,
+        5.86,
+        5.65,
+        5.66,
+        6.42,
+        6.54,
+        6.33,
+        5.97,
+        5.98,
+        5.93,
+        5.41,
+        6.25,
+        5.83,
+        5.59,
+        5.71,
+        10.6,
+        5.87,
+        5.89,
+        5.37,
+        5.68,
+        6.56,
+        5.98,
+        6.02,
+        5.96,
+        5.7
+      ]
+    }
+  },
+  "deployment": {
+    "verified_github_deployment_branch_tip": "c2813ff37d58ba22141e66bc2c23a82baede0783",
+    "http_status": 200,
+    "interactive_query_verified": false,
+    "cloud_redis_verified": false
+  }
+}

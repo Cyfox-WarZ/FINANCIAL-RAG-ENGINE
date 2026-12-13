@@ -1,0 +1,2537 @@
+[
+  {
+    "id": "AAPL-2023-revenue",
+    "split": "development",
+    "expected_value": 383285,
+    "answer": "- **AAPL FY2023 Revenue:** $383,285 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      383285
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 1,
+        "page": 31,
+        "chunk_id": "AAPL-2023-p31-c0",
+        "matched_values": [
+          383285
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.006,
+    "error": null
+  },
+  {
+    "id": "AAPL-2024-revenue",
+    "split": "development",
+    "expected_value": 391035,
+    "answer": "- **AAPL FY2024 Revenue:** $391,035 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      391035
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 1,
+        "page": 32,
+        "chunk_id": "AAPL-2024-p32-c0",
+        "matched_values": [
+          391035
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.005,
+    "error": null
+  },
+  {
+    "id": "AAPL-2025-revenue",
+    "split": "development",
+    "expected_value": 416161,
+    "answer": "- **AAPL FY2025 Revenue:** $416,161 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      416161
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 1,
+        "page": 32,
+        "chunk_id": "AAPL-2025-p32-c0",
+        "matched_values": [
+          416161
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.005,
+    "error": null
+  },
+  {
+    "id": "AAPL-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 96995,
+    "answer": "- **AAPL FY2023 Net income:** $96,995 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      96995
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 31,
+        "chunk_id": "AAPL-2023-p31-c2",
+        "matched_values": [
+          96995
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.007,
+    "error": null
+  },
+  {
+    "id": "AAPL-2024-net_income",
+    "split": "development",
+    "expected_value": 93736,
+    "answer": "- **AAPL FY2024 Net income:** $93,736 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      93736
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 32,
+        "chunk_id": "AAPL-2024-p32-c2",
+        "matched_values": [
+          93736
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.007,
+    "error": null
+  },
+  {
+    "id": "AAPL-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 112010,
+    "answer": "- **AAPL FY2025 Net income:** $112,010 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      112010
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 32,
+        "chunk_id": "AAPL-2025-p32-c2",
+        "matched_values": [
+          112010
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.024,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2023-revenue",
+    "split": "development",
+    "expected_value": 307394,
+    "answer": "- **GOOGL FY2023 Revenue:** $307,394 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      307394
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 53,
+        "chunk_id": "GOOGL-2023-p53-c1",
+        "matched_values": [
+          307394
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.002,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2024-revenue",
+    "split": "development",
+    "expected_value": 350018,
+    "answer": "- **GOOGL FY2024 Revenue:** $350,018 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      350018
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 54,
+        "chunk_id": "GOOGL-2024-p54-c1",
+        "matched_values": [
+          350018
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.018,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2025-revenue",
+    "split": "development",
+    "expected_value": 402836,
+    "answer": "- **GOOGL FY2025 Revenue:** $402,836 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      402836
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 50,
+        "chunk_id": "GOOGL-2025-p50-c1",
+        "matched_values": [
+          402836
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.022,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 73795,
+    "answer": "- **GOOGL FY2023 Net income:** $73,795 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      73795
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 53,
+        "chunk_id": "GOOGL-2023-p53-c2",
+        "matched_values": [
+          73795
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.027,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2024-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 100118,
+    "answer": "- **GOOGL FY2024 Net income:** $100,118 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      100118
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 54,
+        "chunk_id": "GOOGL-2024-p54-c2",
+        "matched_values": [
+          100118
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.028,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 132170,
+    "answer": "- **GOOGL FY2025 Net income:** $132,170 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      132170
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 50,
+        "chunk_id": "GOOGL-2025-p50-c2",
+        "matched_values": [
+          132170
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.026,
+    "error": null
+  },
+  {
+    "id": "MSFT-2023-revenue",
+    "split": "development",
+    "expected_value": 211915,
+    "answer": "- **MSFT FY2023 Revenue:** $211,915 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      211915
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 176,
+        "chunk_id": "MSFT-2023-p176-c0",
+        "matched_values": [
+          211915
+        ]
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.022,
+    "error": null
+  },
+  {
+    "id": "MSFT-2024-revenue",
+    "split": "development",
+    "expected_value": 245122,
+    "answer": "- **MSFT FY2024 Revenue:** $245,122 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      245122
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 178,
+        "chunk_id": "MSFT-2024-p178-c0",
+        "matched_values": [
+          245122
+        ]
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.02,
+    "error": null
+  },
+  {
+    "id": "MSFT-2025-revenue",
+    "split": "development",
+    "expected_value": 281724,
+    "answer": "- **MSFT FY2025 Revenue:** $281,724 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      281724
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 160,
+        "chunk_id": "MSFT-2025-p160-c0",
+        "matched_values": [
+          281724
+        ]
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.082,
+    "error": null
+  },
+  {
+    "id": "MSFT-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 72361,
+    "answer": "- **MSFT FY2023 Net income:** $72,361 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      72361
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 14,
+        "page": 186,
+        "chunk_id": "MSFT-2023-p186-c0",
+        "matched_values": [
+          72361
+        ]
+      },
+      {
+        "source_id": 21,
+        "page": 193,
+        "chunk_id": "MSFT-2023-p193-c0",
+        "matched_values": [
+          72361
+        ]
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.026,
+    "error": null
+  },
+  {
+    "id": "MSFT-2024-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 88136,
+    "answer": "- **MSFT FY2024 Net income:** $88,136 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      88136
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 15,
+        "page": 189,
+        "chunk_id": "MSFT-2024-p189-c0",
+        "matched_values": [
+          88136
+        ]
+      },
+      {
+        "source_id": 21,
+        "page": 195,
+        "chunk_id": "MSFT-2024-p195-c0",
+        "matched_values": [
+          88136
+        ]
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.025,
+    "error": null
+  },
+  {
+    "id": "MSFT-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 101832,
+    "answer": "- **MSFT FY2025 Net income:** $101,832 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      101832
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 14,
+        "page": 170,
+        "chunk_id": "MSFT-2025-p170-c0",
+        "matched_values": [
+          101832
+        ]
+      },
+      {
+        "source_id": 21,
+        "page": 177,
+        "chunk_id": "MSFT-2025-p177-c0",
+        "matched_values": [
+          101832
+        ]
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.027,
+    "error": null
+  },
+  {
+    "id": "NVDA-2023-revenue",
+    "split": "development",
+    "expected_value": 26974,
+    "answer": "- **NVDA FY2023 Revenue:** $26,974 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      26974
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 54,
+        "chunk_id": "NVDA-2023-p54-c1",
+        "matched_values": [
+          26974
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.021,
+    "error": null
+  },
+  {
+    "id": "NVDA-2024-revenue",
+    "split": "development",
+    "expected_value": 60922,
+    "answer": "- **NVDA FY2024 Revenue:** $60,922 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      60922
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 50,
+        "chunk_id": "NVDA-2024-p50-c1",
+        "matched_values": [
+          60922
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.017,
+    "error": null
+  },
+  {
+    "id": "NVDA-2025-revenue",
+    "split": "development",
+    "expected_value": 130497,
+    "answer": "- **NVDA FY2025 Revenue:** $130,497 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      130497
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 52,
+        "chunk_id": "NVDA-2025-p52-c1",
+        "matched_values": [
+          130497
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.019,
+    "error": null
+  },
+  {
+    "id": "NVDA-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 4368,
+    "answer": "- **NVDA FY2023 Net income:** $4,368 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      4368
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 54,
+        "chunk_id": "NVDA-2023-p54-c3",
+        "matched_values": [
+          4368
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.027,
+    "error": null
+  },
+  {
+    "id": "NVDA-2024-net_income",
+    "split": "development",
+    "expected_value": 29760,
+    "answer": "- **NVDA FY2024 Net income:** $29,760 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      29760
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 50,
+        "chunk_id": "NVDA-2024-p50-c3",
+        "matched_values": [
+          29760
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.022,
+    "error": null
+  },
+  {
+    "id": "NVDA-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 72880,
+    "answer": "- **NVDA FY2025 Net income:** $72,880 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      72880
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 52,
+        "chunk_id": "NVDA-2025-p52-c3",
+        "matched_values": [
+          72880
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.028,
+    "error": null
+  },
+  {
+    "id": "META-2023-revenue",
+    "split": "development",
+    "expected_value": 134902,
+    "answer": "- **META FY2023 Revenue:** $134,902 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      134902
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 92,
+        "chunk_id": "META-2023-p92-c1",
+        "matched_values": [
+          134902
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.019,
+    "error": null
+  },
+  {
+    "id": "META-2024-revenue",
+    "split": "development",
+    "expected_value": 164501,
+    "answer": "- **META FY2024 Revenue:** $164,501 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      164501
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 89,
+        "chunk_id": "META-2024-p89-c1",
+        "matched_values": [
+          164501
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.018,
+    "error": null
+  },
+  {
+    "id": "META-2025-revenue",
+    "split": "development",
+    "expected_value": 200966,
+    "answer": "- **META FY2025 Revenue:** $200,966 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      200966
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 90,
+        "chunk_id": "META-2025-p90-c1",
+        "matched_values": [
+          200966
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.019,
+    "error": null
+  },
+  {
+    "id": "META-2023-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 39098,
+    "answer": "- **META FY2023 Net income:** $39,098 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      39098
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 92,
+        "chunk_id": "META-2023-p92-c2",
+        "matched_values": [
+          39098
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.028,
+    "error": null
+  },
+  {
+    "id": "META-2024-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 62360,
+    "answer": "- **META FY2024 Net income:** $62,360 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      62360
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 89,
+        "chunk_id": "META-2024-p89-c2",
+        "matched_values": [
+          62360
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.025,
+    "error": null
+  },
+  {
+    "id": "META-2025-net_income",
+    "split": "additional_evaluation",
+    "expected_value": 60458,
+    "answer": "- **META FY2025 Net income:** $60,458 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      60458
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 90,
+        "chunk_id": "META-2025-p90-c2",
+        "matched_values": [
+          60458
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.019,
+    "error": null
+  },
+  {
+    "id": "AAPL-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 180683,
+    "answer": "- **AAPL FY2024 Gross profit:** $180,683 million [S1] [S2] [S3] [S4]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      180683
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 32,
+        "chunk_id": "AAPL-2024-p32-c1",
+        "matched_values": [
+          180683
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.026,
+    "error": null
+  },
+  {
+    "id": "AAPL-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 123216,
+    "answer": "- **AAPL FY2024 Operating income:** $123,216 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      123216
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 32,
+        "chunk_id": "AAPL-2024-p32-c2",
+        "matched_values": [
+          123216
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.024,
+    "error": null
+  },
+  {
+    "id": "AAPL-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 118254,
+    "answer": "* Apple, fiscal year 2024, Cash generated by operating activities: $118,254 million [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      118254
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 36,
+        "chunk_id": "AAPL-2024-p36-c2",
+        "matched_values": [
+          118254
+        ]
+      }
+    ],
+    "source_count": 9,
+    "automated_pass": true,
+    "latency_seconds": 7.19,
+    "error": null
+  },
+  {
+    "id": "AAPL-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 364980,
+    "answer": "* Apple, fiscal year 2024, total assets: $364,980 million [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      364980
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 5,
+        "page": 34,
+        "chunk_id": "AAPL-2024-p34-c3",
+        "matched_values": [
+          364980
+        ]
+      }
+    ],
+    "source_count": 10,
+    "automated_pass": true,
+    "latency_seconds": 10.139,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 203712,
+    "answer": "- **GOOGL FY2024 Gross profit:** $203,712 million [S1] [S2] [S3] [S4]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      350018,
+      146306
+    ],
+    "missing_cited_values": [],
+    "reference_type": "calculated",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 54,
+        "chunk_id": "GOOGL-2024-p54-c1",
+        "matched_values": [
+          350018,
+          146306
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.024,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 112390,
+    "answer": "- **GOOGL FY2024 Operating income:** $112,390 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      112390
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 54,
+        "chunk_id": "GOOGL-2024-p54-c1",
+        "matched_values": [
+          112390
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.022,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 125299,
+    "answer": "* Alphabet, fiscal year 2024, net cash provided by operating activities: $125,299 million [S3], [S6], [S7]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      125299
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 3,
+      "unique_citations": 3,
+      "valid_ids": [
+        3,
+        6,
+        7
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 42,
+        "chunk_id": "GOOGL-2024-p42-c2",
+        "matched_values": [
+          125299
+        ]
+      },
+      {
+        "source_id": 7,
+        "page": 57,
+        "chunk_id": "GOOGL-2024-p57-c2",
+        "matched_values": [
+          125299
+        ]
+      }
+    ],
+    "source_count": 10,
+    "automated_pass": true,
+    "latency_seconds": 9.706,
+    "error": null
+  },
+  {
+    "id": "GOOGL-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 450256,
+    "answer": "* Alphabet, fiscal year 2024, total assets: $450,256 million [S2, S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      450256
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        2,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 53,
+        "chunk_id": "GOOGL-2024-p53-c2",
+        "matched_values": [
+          450256
+        ]
+      }
+    ],
+    "source_count": 10,
+    "automated_pass": true,
+    "latency_seconds": 9.631,
+    "error": null
+  },
+  {
+    "id": "MSFT-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 171008,
+    "answer": "- **MSFT FY2024 Gross profit:** $171,008 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      171008
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 8,
+        "page": 182,
+        "chunk_id": "MSFT-2024-p182-c0",
+        "matched_values": [
+          171008
+        ]
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.028,
+    "error": null
+  },
+  {
+    "id": "MSFT-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 109433,
+    "answer": "- **MSFT FY2024 Operating income:** $109,433 million [S1] [S2] [S3] [S4] [S5] [S6] [S7] [S8] [S9] [S10] [S11] [S12] [S13] [S14] [S15] [S16] [S17] [S18] [S19] [S20] [S21]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      109433
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 21,
+      "unique_citations": 21,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 11,
+        "page": 185,
+        "chunk_id": "MSFT-2024-p185-c0",
+        "matched_values": [
+          109433
+        ]
+      }
+    ],
+    "source_count": 21,
+    "automated_pass": true,
+    "latency_seconds": 0.025,
+    "error": null
+  },
+  {
+    "id": "MSFT-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 118548,
+    "answer": "Unable to provide a verified financial answer from the retrieved evidence. One or more claims failed validation.",
+    "value_found": false,
+    "citation_number_match": true,
+    "required_values": [
+      118548
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        2
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": false,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": false,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [
+        {
+          "number": "$118,548 million",
+          "normalized_value": "118548000000",
+          "kind": "scaled",
+          "cited_sources": [
+            2
+          ],
+          "reason": "not_found_in_cited_evidence"
+        }
+      ],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": true,
+      "rejection_reasons": [
+        "unsupported_numbers"
+      ]
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 232,
+        "chunk_id": "MSFT-2024-p232-c0",
+        "matched_values": [
+          118548
+        ]
+      }
+    ],
+    "source_count": 8,
+    "automated_pass": false,
+    "latency_seconds": 2.235,
+    "error": null,
+    "generated_candidate": "* Microsoft, fiscal year 2024, net cash from operations: $118,548 million [S2]"
+  },
+  {
+    "id": "MSFT-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 512163,
+    "answer": "Unable to provide a verified financial answer from the retrieved evidence. One or more claims failed validation.",
+    "value_found": false,
+    "citation_number_match": true,
+    "required_values": [
+      512163
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        2
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": false,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": false,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [
+        {
+          "number": "$512,163 million",
+          "normalized_value": "512163000000",
+          "kind": "scaled",
+          "cited_sources": [
+            2
+          ],
+          "reason": "not_found_in_cited_evidence"
+        }
+      ],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": true,
+      "rejection_reasons": [
+        "unsupported_numbers"
+      ]
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 209,
+        "chunk_id": "MSFT-2024-p209-c0",
+        "matched_values": [
+          512163
+        ]
+      }
+    ],
+    "source_count": 7,
+    "automated_pass": false,
+    "latency_seconds": 11.77,
+    "error": null,
+    "generated_candidate": "* Microsoft, fiscal year 2024, total assets: $512,163 million [S2]"
+  },
+  {
+    "id": "NVDA-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 44301,
+    "answer": "- **NVDA FY2024 Gross profit:** $44,301 million [S1] [S2] [S3] [S4] [S5]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      44301
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 50,
+        "chunk_id": "NVDA-2024-p50-c1",
+        "matched_values": [
+          44301
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.024,
+    "error": null
+  },
+  {
+    "id": "NVDA-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 32972,
+    "answer": "- **NVDA FY2024 Operating income:** $32,972 million [S1] [S2] [S3] [S4] [S5]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      32972
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 5,
+      "unique_citations": 5,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 50,
+        "chunk_id": "NVDA-2024-p50-c2",
+        "matched_values": [
+          32972
+        ]
+      }
+    ],
+    "source_count": 5,
+    "automated_pass": true,
+    "latency_seconds": 0.005,
+    "error": null
+  },
+  {
+    "id": "NVDA-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 28090,
+    "answer": "* NVIDIA, Fiscal Year 2024, Net cash provided by operating activities: $28,090 million [S3], [S6]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      28090
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        3,
+        6
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 3,
+        "page": 42,
+        "chunk_id": "NVDA-2024-p42-c1",
+        "matched_values": [
+          28090
+        ]
+      }
+    ],
+    "source_count": 13,
+    "automated_pass": true,
+    "latency_seconds": 9.657,
+    "error": null
+  },
+  {
+    "id": "NVDA-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 65728,
+    "answer": "* NVIDIA total assets at fiscal year-end for fiscal year 2024 (January 28, 2024): $65,728 million [S5].",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      65728
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        5
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 5,
+        "page": 52,
+        "chunk_id": "NVDA-2024-p52-c3",
+        "matched_values": [
+          65728
+        ]
+      }
+    ],
+    "source_count": 9,
+    "automated_pass": true,
+    "latency_seconds": 7.461,
+    "error": null
+  },
+  {
+    "id": "META-2024-gross_profit",
+    "split": "expanded_evaluation",
+    "expected_value": 134340,
+    "answer": "- **META FY2024 Gross profit:** $134,340 million [S1] [S2] [S3] [S4]\n\nVerified using revenue minus cost of revenue.",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      164501,
+      30161
+    ],
+    "missing_cited_values": [],
+    "reference_type": "calculated",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 89,
+        "chunk_id": "META-2024-p89-c1",
+        "matched_values": [
+          164501,
+          30161
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.029,
+    "error": null
+  },
+  {
+    "id": "META-2024-operating_income",
+    "split": "expanded_evaluation",
+    "expected_value": 69380,
+    "answer": "- **META FY2024 Operating income:** $69,380 million [S1] [S2] [S3] [S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      69380
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 4,
+      "unique_citations": 4,
+      "valid_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "answer_rejected": false,
+      "validation_method": "deterministic_statement",
+      "statement_reconstruction_passed": true
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 89,
+        "chunk_id": "META-2024-p89-c1",
+        "matched_values": [
+          69380
+        ]
+      }
+    ],
+    "source_count": 4,
+    "automated_pass": true,
+    "latency_seconds": 0.09,
+    "error": null
+  },
+  {
+    "id": "META-2024-operating_cash_flow",
+    "split": "expanded_evaluation",
+    "expected_value": 91328,
+    "answer": "* Meta, fiscal year 2024, net cash provided by operating activities: $91,328 million [S2]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      91328
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 1,
+      "unique_citations": 1,
+      "valid_ids": [
+        2
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 2,
+        "page": 78,
+        "chunk_id": "META-2024-p78-c3",
+        "matched_values": [
+          91328
+        ]
+      }
+    ],
+    "source_count": 13,
+    "automated_pass": true,
+    "latency_seconds": 2.373,
+    "error": null
+  },
+  {
+    "id": "META-2024-total_assets",
+    "split": "expanded_evaluation",
+    "expected_value": 276054,
+    "answer": "* Meta Platforms, Inc. total assets as of December 31, 2024: $276,054 million [S2, S4]",
+    "value_found": true,
+    "citation_number_match": true,
+    "required_values": [
+      276054
+    ],
+    "missing_cited_values": [],
+    "reference_type": "reported",
+    "citation_report": {
+      "citation_count": 2,
+      "unique_citations": 2,
+      "valid_ids": [
+        2,
+        4
+      ],
+      "invalid_ids": [],
+      "malformed_citations": [],
+      "has_citations": true,
+      "all_citations_valid": true,
+      "numeric_grounding_passed": true,
+      "numeric_claims_checked": 1,
+      "unsupported_numbers": [],
+      "narrative_grounding_passed": true,
+      "unsupported_causal_claims": [],
+      "answer_rejected": false
+    },
+    "matching_cited_sources": [
+      {
+        "source_id": 4,
+        "page": 88,
+        "chunk_id": "META-2024-p88-c2",
+        "matched_values": [
+          276054
+        ]
+      }
+    ],
+    "source_count": 10,
+    "automated_pass": true,
+    "latency_seconds": 9.474,
+    "error": null
+  }
+]
